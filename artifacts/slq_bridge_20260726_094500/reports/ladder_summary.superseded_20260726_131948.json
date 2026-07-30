@@ -1,0 +1,1953 @@
+{
+  "diagnostics": [
+    {
+      "candidate_id": "w8_g128_asym",
+      "ear_advantage_over_noise": 0.014144453818354275,
+      "kl_advantage_over_noise": 0.008912189189423225,
+      "matched_noise": {
+        "ear_full": 0.976231291402417,
+        "ear_topk": 0.9582683021520252,
+        "kl_full": 0.010698665023651882,
+        "nll_ratio": 1.0073621949381986,
+        "top1_agree": 0.9726734245236932
+      },
+      "max_relative_weight_error": 0.01812923846156068,
+      "mean_relative_weight_error": 0.00791301412575426,
+      "n_sequences": 64,
+      "quantized": {
+        "ear_full": 0.9903757452207713,
+        "ear_topk": 0.9711282497856987,
+        "kl_full": 0.001786475834228657,
+        "nll_ratio": 0.9995498049647723,
+        "top1_agree": 0.988779311187103
+      },
+      "split": "distribution_valid",
+      "test": "matched_noise_control",
+      "verdict": "quantizer beats matched random noise",
+      "worst_tensors": [
+        [
+          "model.layers.2.mlp.down_proj",
+          0.01812923846156068
+        ],
+        [
+          "model.layers.0.mlp.gate_proj",
+          0.009101562683090633
+        ],
+        [
+          "model.layers.20.self_attn.v_proj",
+          0.009100798779825212
+        ],
+        [
+          "model.layers.0.mlp.up_proj",
+          0.009045446262179967
+        ],
+        [
+          "model.layers.1.mlp.down_proj",
+          0.008953633883045053
+        ],
+        [
+          "model.layers.19.self_attn.v_proj",
+          0.00890995101299841
+        ],
+        [
+          "model.layers.22.self_attn.v_proj",
+          0.008845604696071306
+        ],
+        [
+          "model.layers.21.self_attn.v_proj",
+          0.008762218954554798
+        ]
+      ]
+    },
+    {
+      "candidate_id": "w4_g128_asym",
+      "ear_advantage_over_noise": 0.09252296317537989,
+      "kl_advantage_over_noise": 0.49760469970605337,
+      "matched_noise": {
+        "ear_full": 0.7967166405627946,
+        "ear_topk": 0.7861906651991661,
+        "kl_full": 0.7377966260501108,
+        "nll_ratio": 1.2212680524908246,
+        "top1_agree": 0.7935927576941866
+      },
+      "max_relative_weight_error": 0.1517897238460366,
+      "mean_relative_weight_error": 0.12984583965795646,
+      "n_sequences": 64,
+      "quantized": {
+        "ear_full": 0.8892396037381745,
+        "ear_topk": 0.876885298757828,
+        "kl_full": 0.24019192634405737,
+        "nll_ratio": 1.13408618308079,
+        "top1_agree": 0.8812133610161211
+      },
+      "split": "distribution_valid",
+      "test": "matched_noise_control",
+      "verdict": "quantizer beats matched random noise",
+      "worst_tensors": [
+        [
+          "model.layers.0.mlp.gate_proj",
+          0.1517897238460366
+        ],
+        [
+          "model.layers.0.mlp.up_proj",
+          0.1508884889774935
+        ],
+        [
+          "model.layers.20.self_attn.v_proj",
+          0.1501481155488112
+        ],
+        [
+          "model.layers.1.mlp.down_proj",
+          0.14914771508577396
+        ],
+        [
+          "model.layers.19.self_attn.v_proj",
+          0.1469949240756241
+        ],
+        [
+          "model.layers.25.self_attn.k_proj",
+          0.14485792246769974
+        ],
+        [
+          "model.layers.22.self_attn.v_proj",
+          0.14455079374318194
+        ],
+        [
+          "model.layers.21.self_attn.v_proj",
+          0.14453138335108948
+        ]
+      ]
+    }
+  ],
+  "distribution": [
+    {
+      "act_order": false,
+      "base_model": "/home/green-gpu/bonsai-pilot/models/qwen3-orig",
+      "bits": 8,
+      "by_domain": {
+        "chat": {
+          "ear_full": 0.9866999381229234,
+          "ear_topk": 0.9770353361054287,
+          "kl_full": 0.0022038229370025066,
+          "kl_topk": 0.002148552657976378,
+          "n_sequences": 11,
+          "n_tokens": 22517,
+          "nll_ratio": 1.0010234214797822,
+          "nll_student": 1.1678505134438517,
+          "nll_teacher": 1.1666565320893831,
+          "top1_agree": 0.9850779411111604,
+          "topk_mass": 0.9898617144677537
+        },
+        "code": {
+          "ear_full": 0.9925447711975196,
+          "ear_topk": 0.9885562367212648,
+          "kl_full": 0.0013284022566322357,
+          "kl_topk": 0.0013348651048056253,
+          "n_sequences": 7,
+          "n_tokens": 14329,
+          "nll_ratio": 1.0029261900501414,
+          "nll_student": 0.9860138021249882,
+          "nll_teacher": 0.9831369565448206,
+          "top1_agree": 0.9917649521948496,
+          "topk_mass": 0.9958453663262863
+        },
+        "general": {
+          "ear_full": 0.98247097781302,
+          "ear_topk": 0.8790979744110331,
+          "kl_full": 0.0021903659342176226,
+          "kl_topk": 0.0024460047675896315,
+          "n_sequences": 4,
+          "n_tokens": 8188,
+          "nll_ratio": 0.9998741288074928,
+          "nll_student": 3.2312842603421643,
+          "nll_teacher": 3.231691037146825,
+          "top1_agree": 0.9776502198339033,
+          "topk_mass": 0.8933691780451861
+        },
+        "reasoning": {
+          "ear_full": 0.9925776436437207,
+          "ear_topk": 0.9823118190271539,
+          "kl_full": 0.0023123461611634444,
+          "kl_topk": 0.0025273510691690253,
+          "n_sequences": 4,
+          "n_tokens": 8188,
+          "nll_ratio": 0.9991183757664767,
+          "nll_student": 1.5840787598722204,
+          "nll_teacher": 1.585476554424284,
+          "top1_agree": 0.9912066438690766,
+          "topk_mass": 0.9893696118286311
+        },
+        "tools": {
+          "ear_full": 0.9955122152110145,
+          "ear_topk": 0.9925087234752998,
+          "kl_full": 0.001250797639345934,
+          "kl_topk": 0.0011880339739515683,
+          "n_sequences": 6,
+          "n_tokens": 12282,
+          "nll_ratio": 0.9959040058176098,
+          "nll_student": 1.2034720213443384,
+          "nll_teacher": 1.208421709636885,
+          "top1_agree": 0.9951962221136623,
+          "topk_mass": 0.9967859954908527
+        }
+      },
+      "calib_split": "gptq_calib",
+      "candidate_id": "w8_g128_asym_smoke",
+      "ci": {
+        "ear_full": [
+          0.9883444337187945,
+          0.9914278458780234
+        ],
+        "kl_full": [
+          0.0016539326782277852,
+          0.002045857977394282
+        ],
+        "nll_student": [
+          1.232078417414289,
+          1.6933916985661495
+        ],
+        "top1_agree": [
+          0.9861229848558867,
+          0.9903059355153884
+        ]
+      },
+      "damp_percent": 0.01,
+      "disagree_margin": 0.05925309875359138,
+      "ear_full": 0.9898368904633701,
+      "ear_top10": 0.9708741834004099,
+      "effective_quantized_bpp": 8.1875,
+      "effective_whole_model_bpp": 9.600948430857569,
+      "embedding_policy": "tied embedding/LM head kept BF16 (not quantized)",
+      "eval_split": "distribution_valid",
+      "gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.995,
+          "value": 0.9898368904633701
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 0.002,
+          "value": 0.0018455156975329093
+        }
+      },
+      "gate_name": "w8_sanity",
+      "gate_pass": false,
+      "group_size": 128,
+      "kl_full": 0.0018455156975329093,
+      "kl_top10": 0.0018749925675663616,
+      "n_calib_sequences": 4,
+      "n_eval_sequences": 32,
+      "n_tokens": 65504,
+      "nll_ratio": 0.9999211690276935,
+      "nll_student": 1.4447105147400268,
+      "nll_teacher": 1.4448244116532096,
+      "nominal_quantized_bpp": 8.0,
+      "peak_vram_mb": 10003,
+      "ppl_student": 4.240624366870197,
+      "ppl_teacher": 4.24110738840236,
+      "quantizer": "gptq_asym_g128",
+      "runtime_seconds": 15.1,
+      "serialized_bytes": 2064893952,
+      "status": "near-lossless",
+      "task_scores": {},
+      "teacher_top10_mass": 0.9803458611209275,
+      "top1_agreement": 0.9882755251587689
+    },
+    {
+      "act_order": false,
+      "base_model": "/home/green-gpu/bonsai-pilot/models/qwen3-orig",
+      "bits": 8,
+      "by_domain": {
+        "chat": {
+          "ear_full": 0.9866101176809284,
+          "ear_topk": 0.976669653577147,
+          "kl_full": 0.0022252930912270196,
+          "kl_topk": 0.002157212765251404,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 0.9989688026325494,
+          "nll_student": 1.167379547129445,
+          "nll_teacher": 1.1685845884807298,
+          "top1_agree": 0.9847265726026609,
+          "topk_mass": 0.9895821819120709
+        },
+        "code": {
+          "ear_full": 0.9921370701729223,
+          "ear_topk": 0.9879271482263502,
+          "kl_full": 0.0015075994657451149,
+          "kl_topk": 0.0014586912301159367,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 1.000101348011093,
+          "nll_student": 1.0145096184474147,
+          "nll_teacher": 1.014406810334748,
+          "top1_agree": 0.9914295606641972,
+          "topk_mass": 0.9955868075797584
+        },
+        "general": {
+          "ear_full": 0.9829826388813945,
+          "ear_topk": 0.8844791060105418,
+          "kl_full": 0.00204332967273893,
+          "kl_topk": 0.0019115799240043078,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 0.9999163001090513,
+          "nll_student": 3.2145177629763486,
+          "nll_teacher": 3.2147868402843036,
+          "top1_agree": 0.9793114242486044,
+          "topk_mass": 0.8982458447938039
+        },
+        "reasoning": {
+          "ear_full": 0.9931711630468294,
+          "ear_topk": 0.9827782429318462,
+          "kl_full": 0.002298116520800983,
+          "kl_topk": 0.0022142767531757985,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.0020404739697895,
+          "nll_student": 1.5651302564144933,
+          "nll_teacher": 1.5619431520704028,
+          "top1_agree": 0.9921166317039761,
+          "topk_mass": 0.989171795876228
+        },
+        "tools": {
+          "ear_full": 0.9959676375268928,
+          "ear_topk": 0.9922780491916898,
+          "kl_full": 0.0010250567774981727,
+          "kl_topk": 0.0009790795755715226,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 0.992478464358787,
+          "nll_student": 1.0968113213594788,
+          "nll_teacher": 1.1051235475100192,
+          "top1_agree": 0.9955266913800205,
+          "topk_mass": 0.9960986248774093
+        }
+      },
+      "calib_split": "gptq_calib",
+      "candidate_id": "w8_g128_asym",
+      "ci": {
+        "ear_full": [
+          0.9897438775389499,
+          0.9905671541741492
+        ],
+        "kl_full": [
+          0.0017664468540228811,
+          0.0018763454658919986
+        ],
+        "nll_student": [
+          1.5443696229470267,
+          1.688126161617019
+        ],
+        "top1_agree": [
+          0.9880493939301417,
+          0.9891609672691744
+        ]
+      },
+      "damp_percent": 0.01,
+      "disagree_margin": 0.05712711984957282,
+      "ear_full": 0.990163515028455,
+      "ear_top10": 0.9647146301716202,
+      "effective_quantized_bpp": 8.1875,
+      "effective_whole_model_bpp": 9.600948430857569,
+      "embedding_policy": "tied embedding/LM head kept BF16 (not quantized)",
+      "eval_split": "distribution_valid",
+      "gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.995,
+          "value": 0.990163515028455
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 0.002,
+          "value": 0.0018197056113193877
+        }
+      },
+      "gate_name": "w8_sanity",
+      "gate_pass": false,
+      "group_size": 128,
+      "kl_full": 0.0018197056113193877,
+      "kl_top10": 0.001743937454027842,
+      "n_calib_sequences": 512,
+      "n_eval_sequences": 512,
+      "n_tokens": 1048064,
+      "nll_ratio": 0.9991983942941032,
+      "nll_student": 1.6136339355992113,
+      "nll_teacher": 1.6149284714765622,
+      "nominal_quantized_bpp": 8.0,
+      "peak_vram_mb": 10003,
+      "ppl_student": 5.021024193980984,
+      "ppl_teacher": 5.027528298931432,
+      "quantizer": "gptq_asym_g128",
+      "runtime_seconds": 240.0,
+      "serialized_bytes": 2064893952,
+      "status": "near-lossless",
+      "task_scores": {},
+      "teacher_top10_mass": 0.9736322825515218,
+      "top1_agreement": 0.9886094742305813
+    },
+    {
+      "act_order": true,
+      "base_model": "/home/green-gpu/bonsai-pilot/models/qwen3-orig",
+      "bits": 8,
+      "by_domain": {
+        "chat": {
+          "ear_full": 0.9890472488259352,
+          "ear_topk": 0.9790907112671952,
+          "kl_full": 0.0015543708952343671,
+          "kl_topk": 0.0013810324005383515,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 0.9993643929407985,
+          "nll_student": 1.1678418278670173,
+          "nll_teacher": 1.1685845884807298,
+          "top1_agree": 0.9875810607584509,
+          "topk_mass": 0.9895821819120709
+        },
+        "code": {
+          "ear_full": 0.9936016029444285,
+          "ear_topk": 0.989424885171079,
+          "kl_full": 0.0010641996135830846,
+          "kl_topk": 0.0008951223160156105,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 0.9999446794277205,
+          "nll_student": 1.014350692769476,
+          "nll_teacher": 1.014406810334748,
+          "top1_agree": 0.9930421502459199,
+          "topk_mass": 0.9955868075797584
+        },
+        "general": {
+          "ear_full": 0.9854570335302677,
+          "ear_topk": 0.8866915896796912,
+          "kl_full": 0.0015876481363943937,
+          "kl_topk": 0.001083272802646062,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 1.0004610533596712,
+          "nll_student": 3.2162690285576434,
+          "nll_teacher": 3.2147868402843036,
+          "top1_agree": 0.9821002556428778,
+          "topk_mass": 0.8982458447938039
+        },
+        "reasoning": {
+          "ear_full": 0.9948670731943542,
+          "ear_topk": 0.9844362544345654,
+          "kl_full": 0.0012125053294394597,
+          "kl_topk": 0.0010482977589296688,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 0.9994925775886666,
+          "nll_student": 1.5611505871098135,
+          "nll_teacher": 1.5619431520704028,
+          "top1_agree": 0.9939892908800061,
+          "topk_mass": 0.989171795876228
+        },
+        "tools": {
+          "ear_full": 0.9967509799119296,
+          "ear_topk": 0.9931006769623002,
+          "kl_full": 0.0007347056979354929,
+          "kl_topk": 0.0005558411266905722,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 0.9970590153261236,
+          "nll_student": 1.1018733960940523,
+          "nll_teacher": 1.1051235475100192,
+          "top1_agree": 0.9965995191432704,
+          "topk_mass": 0.9960986248774093
+        }
+      },
+      "calib_split": "gptq_calib",
+      "candidate_id": "w8_g128_asym_actorder",
+      "ci": {
+        "ear_full": [
+          0.991569638361451,
+          0.9922825333602731
+        ],
+        "kl_full": [
+          0.0011940417326416557,
+          0.0012675626626407544
+        ],
+        "nll_student": [
+          1.5449082124290747,
+          1.6889511840773586
+        ],
+        "top1_agree": [
+          0.9901475482413288,
+          0.9911446247557401
+        ]
+      },
+      "damp_percent": 0.01,
+      "disagree_margin": 0.045841548561628635,
+      "ear_full": 0.9919353522538673,
+      "ear_top10": 0.9664375321511006,
+      "effective_quantized_bpp": 8.1875,
+      "effective_whole_model_bpp": 9.600948430857569,
+      "embedding_policy": "tied embedding/LM head kept BF16 (not quantized)",
+      "eval_split": "distribution_valid",
+      "gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.995,
+          "value": 0.9919353522538673
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 0.002,
+          "value": 0.001231057957722326
+        }
+      },
+      "gate_name": "w8_sanity",
+      "gate_pass": false,
+      "group_size": 128,
+      "kl_full": 0.001231057957722326,
+      "kl_top10": 0.0009926995476764232,
+      "n_calib_sequences": 512,
+      "n_eval_sequences": 512,
+      "n_tokens": 1048064,
+      "nll_ratio": 0.9995873059162049,
+      "nll_student": 1.6142620000506316,
+      "nll_teacher": 1.6149284714765622,
+      "nominal_quantized_bpp": 8.0,
+      "peak_vram_mb": 10003,
+      "ppl_student": 5.024178711303344,
+      "ppl_teacher": 5.027528298931432,
+      "quantizer": "gptq_asym_g128_actorder",
+      "runtime_seconds": 248.0,
+      "serialized_bytes": 2064893952,
+      "status": "near-lossless",
+      "task_scores": {},
+      "teacher_top10_mass": 0.9736322825515218,
+      "top1_agreement": 0.9906503801294577
+    },
+    {
+      "act_order": false,
+      "base_model": "/home/green-gpu/bonsai-pilot/models/qwen3-orig",
+      "bits": 6,
+      "by_domain": {
+        "chat": {
+          "ear_full": 0.9582543982919772,
+          "ear_topk": 0.9494373638666431,
+          "kl_full": 0.021848665860568977,
+          "kl_topk": 0.020771076095167363,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.0185738443363874,
+          "nll_student": 1.1902896967210723,
+          "nll_teacher": 1.1685845884807298,
+          "top1_agree": 0.9545149764839986,
+          "topk_mass": 0.9895821819120709
+        },
+        "code": {
+          "ear_full": 0.9744313329732597,
+          "ear_topk": 0.9707498694750094,
+          "kl_full": 0.01599286150622134,
+          "kl_topk": 0.015286936784765505,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 1.017538245955776,
+          "nll_student": 1.032197726473613,
+          "nll_teacher": 1.014406810334748,
+          "top1_agree": 0.9728231226374376,
+          "topk_mass": 0.9955868075797584
+        },
+        "general": {
+          "ear_full": 0.9474636203824617,
+          "ear_topk": 0.8564115596816853,
+          "kl_full": 0.01995021396275804,
+          "kl_topk": 0.015168859285091686,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 1.0116562269206912,
+          "nll_student": 3.2522591251963098,
+          "nll_teacher": 3.2147868402843036,
+          "top1_agree": 0.93841804962033,
+          "topk_mass": 0.8982458447938039
+        },
+        "reasoning": {
+          "ear_full": 0.9807652971192482,
+          "ear_topk": 0.9713663885917413,
+          "kl_full": 0.014734926398928668,
+          "kl_topk": 0.013650616785115265,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.0116510748981957,
+          "nll_student": 1.5801414687218989,
+          "nll_teacher": 1.5619431520704028,
+          "top1_agree": 0.9782848166135042,
+          "topk_mass": 0.989171795876228
+        },
+        "tools": {
+          "ear_full": 0.9872604826943966,
+          "ear_topk": 0.9840294226002191,
+          "kl_full": 0.010671879740769209,
+          "kl_topk": 0.010112082563638651,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.00425698475934,
+          "nll_student": 1.1098280416089572,
+          "nll_teacher": 1.1051235475100192,
+          "top1_agree": 0.9868434916712167,
+          "topk_mass": 0.9960986248774093
+        }
+      },
+      "calib_split": "gptq_calib",
+      "candidate_id": "w6_g128_asym",
+      "ci": {
+        "ear_full": [
+          0.9683035086598347,
+          0.9708735969265205
+        ],
+        "kl_full": [
+          0.01622810096221842,
+          0.017083941168926742
+        ],
+        "nll_student": [
+          1.5649719023778779,
+          1.709753146170754
+        ],
+        "top1_agree": [
+          0.964517434049829,
+          0.9676918585124572
+        ]
+      },
+      "damp_percent": 0.01,
+      "disagree_margin": 0.1468065337895227,
+      "dl_gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.99,
+          "value": 0.9696010905515874
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": false,
+          "threshold": 0.01,
+          "value": 0.01664491194791425
+        },
+        "nll_ratio": {
+          "direction": "<=",
+          "pass": false,
+          "threshold": 1.01,
+          "value": 1.012387010315732
+        }
+      },
+      "dl_gate_pass": false,
+      "ear_full": 0.9696010905515874,
+      "ear_top10": 0.9462707247248381,
+      "effective_quantized_bpp": 6.171875,
+      "effective_whole_model_bpp": 7.949993126018822,
+      "embedding_policy": "tied embedding/LM head kept BF16 (not quantized)",
+      "eval_split": "distribution_valid",
+      "gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.99,
+          "value": 0.9696010905515874
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": false,
+          "threshold": 0.01,
+          "value": 0.01664491194791425
+        },
+        "nll_ratio": {
+          "direction": "<=",
+          "pass": false,
+          "threshold": 1.01,
+          "value": 1.012387010315732
+        }
+      },
+      "gate_name": "dl",
+      "gate_pass": false,
+      "group_size": 128,
+      "kl_full": 0.01664491194791425,
+      "kl_top10": 0.014998812676709494,
+      "n_calib_sequences": 512,
+      "n_eval_sequences": 512,
+      "n_tokens": 1048064,
+      "nll_ratio": 1.012387010315732,
+      "nll_student": 1.6349326071119115,
+      "nll_teacher": 1.6149284714765622,
+      "nominal_quantized_bpp": 6.0,
+      "peak_vram_mb": 10003,
+      "ppl_student": 5.12911231968664,
+      "ppl_teacher": 5.027528298931432,
+      "quantizer": "gptq_asym_g128",
+      "runtime_seconds": 240.1,
+      "serialized_bytes": 1709819904,
+      "status": "lossy",
+      "task_scores": {},
+      "teacher_top10_mass": 0.9736322825515218,
+      "top1_agreement": 0.9661356558378115
+    },
+    {
+      "act_order": false,
+      "base_model": "/home/green-gpu/bonsai-pilot/models/qwen3-orig",
+      "bits": 5,
+      "by_domain": {
+        "chat": {
+          "ear_full": 0.9193068573513411,
+          "ear_topk": 0.9110782312735041,
+          "kl_full": 0.07613544236785012,
+          "kl_topk": 0.07488877301663881,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.0524611856909452,
+          "nll_student": 1.229889921572594,
+          "nll_teacher": 1.1685845884807298,
+          "top1_agree": 0.9121047539680259,
+          "topk_mass": 0.9895821819120709
+        },
+        "code": {
+          "ear_full": 0.953990563658743,
+          "ear_topk": 0.9505024684985053,
+          "kl_full": 0.04917049376685353,
+          "kl_topk": 0.0483199140186983,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 1.0538327557836658,
+          "nll_student": 1.069015124420786,
+          "nll_teacher": 1.014406810334748,
+          "top1_agree": 0.9508587039522673,
+          "topk_mass": 0.9955868075797584
+        },
+        "general": {
+          "ear_full": 0.8969333121874519,
+          "ear_topk": 0.81452815223445,
+          "kl_full": 0.0763303904042145,
+          "kl_topk": 0.06271287874489512,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 1.0265688058470097,
+          "nll_student": 3.3001998876833394,
+          "nll_teacher": 3.2147868402843036,
+          "top1_agree": 0.8821623877708795,
+          "topk_mass": 0.8982458447938039
+        },
+        "reasoning": {
+          "ear_full": 0.9640658573077664,
+          "ear_topk": 0.9551010414657828,
+          "kl_full": 0.05556001274739701,
+          "kl_topk": 0.05447656547977506,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.009905832795168,
+          "nll_student": 1.5774154997703698,
+          "nll_teacher": 1.5619431520704028,
+          "top1_agree": 0.9589643380556913,
+          "topk_mass": 0.989171795876228
+        },
+        "tools": {
+          "ear_full": 0.9770380187477886,
+          "ear_topk": 0.9741122383189221,
+          "kl_full": 0.03517562151563318,
+          "kl_topk": 0.03414075465545973,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.0445908412751392,
+          "nll_student": 1.1544019362064573,
+          "nll_teacher": 1.1051235475100192,
+          "top1_agree": 0.9759619529296819,
+          "topk_mass": 0.9960986248774093
+        }
+      },
+      "calib_split": "gptq_calib",
+      "candidate_id": "w5_g128_asym",
+      "ci": {
+        "ear_full": [
+          0.9395602481447899,
+          0.9447786164068279
+        ],
+        "kl_full": [
+          0.05690682038963034,
+          0.060020681158712834
+        ],
+        "nll_student": [
+          1.5983125614389724,
+          1.7433387999222971
+        ],
+        "top1_agree": [
+          0.9328533372007817,
+          0.9389006778212018
+        ]
+      },
+      "damp_percent": 0.01,
+      "disagree_margin": 0.23949025793945486,
+      "dl_gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.99,
+          "value": 0.9422012773821513
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": false,
+          "threshold": 0.01,
+          "value": 0.05849109548040976
+        },
+        "nll_ratio": {
+          "direction": "<=",
+          "pass": false,
+          "threshold": 1.01,
+          "value": 1.0329928497543022
+        }
+      },
+      "dl_gate_pass": false,
+      "ear_full": 0.9422012773821513,
+      "ear_top10": 0.9209138438738901,
+      "effective_quantized_bpp": 5.1640625,
+      "effective_whole_model_bpp": 7.124515473599448,
+      "embedding_policy": "tied embedding/LM head kept BF16 (not quantized)",
+      "eval_split": "distribution_valid",
+      "gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.99,
+          "value": 0.9422012773821513
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": false,
+          "threshold": 0.01,
+          "value": 0.05849109548040976
+        },
+        "nll_ratio": {
+          "direction": "<=",
+          "pass": false,
+          "threshold": 1.01,
+          "value": 1.0329928497543022
+        }
+      },
+      "gate_name": "dl",
+      "gate_pass": false,
+      "group_size": 128,
+      "kl_full": 0.05849109548040976,
+      "kl_top10": 0.05491015460183834,
+      "n_calib_sequences": 512,
+      "n_eval_sequences": 512,
+      "n_tokens": 1048064,
+      "nll_ratio": 1.0329928497543022,
+      "nll_student": 1.6682095638999332,
+      "nll_teacher": 1.6149284714765622,
+      "nominal_quantized_bpp": 5.0,
+      "peak_vram_mb": 10003,
+      "ppl_student": 5.302665209613901,
+      "ppl_teacher": 5.027528298931432,
+      "quantizer": "gptq_asym_g128",
+      "runtime_seconds": 240.1,
+      "serialized_bytes": 1532282880,
+      "status": "lossy",
+      "task_scores": {},
+      "teacher_top10_mass": 0.9736322825515218,
+      "top1_agreement": 0.9359342559233024
+    },
+    {
+      "act_order": false,
+      "base_model": "/home/green-gpu/bonsai-pilot/models/qwen3-orig",
+      "bits": 4,
+      "by_domain": {
+        "chat": {
+          "ear_full": 0.8487733508992065,
+          "ear_topk": 0.8425495555092837,
+          "kl_full": 0.3156852209644644,
+          "kl_topk": 0.3085684414648574,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.2371704292861063,
+          "nll_student": 1.4457382969878323,
+          "nll_teacher": 1.1685845884807298,
+          "top1_agree": 0.839655354081056,
+          "topk_mass": 0.9895821819120709
+        },
+        "code": {
+          "ear_full": 0.9051427658494801,
+          "ear_topk": 0.902606301210407,
+          "kl_full": 0.24551820301554889,
+          "kl_topk": 0.24177570647959873,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 1.2195971942782202,
+          "nll_student": 1.2371676997409775,
+          "nll_teacher": 1.014406810334748,
+          "top1_agree": 0.9007830545292425,
+          "topk_mass": 0.9955868075797584
+        },
+        "general": {
+          "ear_full": 0.7962271892795062,
+          "ear_topk": 0.7310670588352933,
+          "kl_full": 0.3136385475299924,
+          "kl_topk": 0.26027353918732593,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 1.1125767952351993,
+          "nll_student": 3.576697240127803,
+          "nll_teacher": 3.2147868402843036,
+          "top1_agree": 0.7793028870096423,
+          "topk_mass": 0.8982458447938039
+        },
+        "reasoning": {
+          "ear_full": 0.9352508818316368,
+          "ear_topk": 0.9287773371005431,
+          "kl_full": 0.18046211105508078,
+          "kl_topk": 0.17221619461324775,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.0386974703906589,
+          "nll_student": 1.6223864009495397,
+          "nll_teacher": 1.5619431520704028,
+          "top1_agree": 0.9304290353171069,
+          "topk_mass": 0.989171795876228
+        },
+        "tools": {
+          "ear_full": 0.9557869214909375,
+          "ear_topk": 0.9534840139242895,
+          "kl_full": 0.1372269345726653,
+          "kl_topk": 0.134147447050206,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.024639492421084,
+          "nll_student": 1.1323532307832538,
+          "nll_teacher": 1.1051235475100192,
+          "top1_agree": 0.9534613063593781,
+          "topk_mass": 0.9960986248774093
+        }
+      },
+      "calib_split": "gptq_calib",
+      "candidate_id": "w4_g128_asym",
+      "ci": {
+        "ear_full": [
+          0.8828994633368765,
+          0.8931390572508545
+        ],
+        "kl_full": [
+          0.232081865930708,
+          0.24538783383374763
+        ],
+        "nll_student": [
+          1.7307606640756181,
+          1.885036843872736
+        ],
+        "top1_agree": [
+          0.8748120343795799,
+          0.8861367244748413
+        ]
+      },
+      "damp_percent": 0.01,
+      "disagree_margin": 0.3701913605520984,
+      "dl_gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.99,
+          "value": 0.8880895373220844
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": false,
+          "threshold": 0.01,
+          "value": 0.23866664159882073
+        },
+        "nll_ratio": {
+          "direction": "<=",
+          "pass": false,
+          "threshold": 1.01,
+          "value": 1.117837867247408
+        }
+      },
+      "dl_gate_pass": false,
+      "ear_full": 0.8880895373220844,
+      "ear_top10": 0.8714825557640371,
+      "effective_quantized_bpp": 4.15625,
+      "effective_whole_model_bpp": 6.299037821180075,
+      "embedding_policy": "tied embedding/LM head kept BF16 (not quantized)",
+      "eval_split": "distribution_valid",
+      "gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.99,
+          "value": 0.8880895373220844
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": false,
+          "threshold": 0.01,
+          "value": 0.23866664159882073
+        },
+        "nll_ratio": {
+          "direction": "<=",
+          "pass": false,
+          "threshold": 1.01,
+          "value": 1.117837867247408
+        }
+      },
+      "gate_name": "dl",
+      "gate_pass": false,
+      "group_size": 128,
+      "kl_full": 0.23866664159882073,
+      "kl_top10": 0.2235041890288691,
+      "n_calib_sequences": 512,
+      "n_eval_sequences": 512,
+      "n_tokens": 1048064,
+      "nll_ratio": 1.117837867247408,
+      "nll_student": 1.805228198312477,
+      "nll_teacher": 1.6149284714765622,
+      "nominal_quantized_bpp": 4.0,
+      "peak_vram_mb": 10003,
+      "ppl_student": 6.081359046062486,
+      "ppl_teacher": 5.027528298931432,
+      "quantizer": "gptq_asym_g128",
+      "runtime_seconds": 240.5,
+      "serialized_bytes": 1354745856,
+      "status": "lossy",
+      "task_scores": {},
+      "teacher_top10_mass": 0.9736322825515218,
+      "top1_agreement": 0.8805674080972155
+    },
+    {
+      "act_order": true,
+      "base_model": "/home/green-gpu/bonsai-pilot/models/qwen3-orig",
+      "bits": 7,
+      "by_domain": {
+        "chat": {
+          "ear_full": 0.9839651554548013,
+          "ear_topk": 0.9741113857607394,
+          "kl_full": 0.0031872457909334203,
+          "kl_topk": 0.003156306566198707,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.0015929301432782,
+          "nll_student": 1.170446062096691,
+          "nll_teacher": 1.1685845884807298,
+          "top1_agree": 0.9818720844468711,
+          "topk_mass": 0.9895821819120709
+        },
+        "code": {
+          "ear_full": 0.9907374962276724,
+          "ear_topk": 0.9865735722123229,
+          "kl_full": 0.0021372526263880452,
+          "kl_topk": 0.002080424101178812,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 1.0024807271987117,
+          "nll_student": 1.0169232768997039,
+          "nll_teacher": 1.014406810334748,
+          "top1_agree": 0.9902343472095085,
+          "topk_mass": 0.9955868075797584
+        },
+        "general": {
+          "ear_full": 0.9781549847171634,
+          "ear_topk": 0.8810585201416727,
+          "kl_full": 0.003557865212775691,
+          "kl_topk": 0.0022292303536957194,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 1.001495176550731,
+          "nll_student": 3.2195935141834955,
+          "nll_teacher": 3.2147868402843036,
+          "top1_agree": 0.9741037084817469,
+          "topk_mass": 0.8982458447938039
+        },
+        "reasoning": {
+          "ear_full": 0.9924320949304982,
+          "ear_topk": 0.9821214829646615,
+          "kl_full": 0.002491317506739616,
+          "kl_topk": 0.0023540105161240664,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.003161820717763,
+          "nll_student": 1.5668817362885872,
+          "nll_teacher": 1.5619431520704028,
+          "top1_agree": 0.9914940084485186,
+          "topk_mass": 0.989171795876228
+        },
+        "tools": {
+          "ear_full": 0.9954309685940027,
+          "ear_topk": 0.991780530737601,
+          "kl_full": 0.001332857570360755,
+          "kl_topk": 0.0012862998104855403,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.0018964397932768,
+          "nll_student": 1.1072193477820045,
+          "nll_teacher": 1.1051235475100192,
+          "top1_agree": 0.9950381715949692,
+          "topk_mass": 0.9960986248774093
+        }
+      },
+      "calib_split": "gptq_calib",
+      "candidate_id": "w7_g128_asym_actorder",
+      "ci": {
+        "ear_full": [
+          0.9875683095406251,
+          0.9886869495096705
+        ],
+        "kl_full": [
+          0.0024630690189802024,
+          0.0026263152121931334
+        ],
+        "nll_student": [
+          1.549025816374456,
+          1.6928529661252791
+        ],
+        "top1_agree": [
+          0.9858176599902296,
+          0.9872173836712261
+        ]
+      },
+      "damp_percent": 0.01,
+      "disagree_margin": 0.06407886492307478,
+      "dl_gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.99,
+          "value": 0.9881296950648573
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 0.01,
+          "value": 0.002542504035104124
+        },
+        "nll_ratio": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 1.01,
+          "value": 1.0020096441962996
+        }
+      },
+      "dl_gate_pass": false,
+      "ear_full": 0.9881296950648573,
+      "ear_top10": 0.9630145942532964,
+      "effective_quantized_bpp": 7.1796875,
+      "effective_whole_model_bpp": 8.775470778438196,
+      "embedding_policy": "tied embedding/LM head kept BF16 (not quantized)",
+      "eval_split": "distribution_valid",
+      "gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.99,
+          "value": 0.9881296950648573
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 0.01,
+          "value": 0.002542504035104124
+        },
+        "nll_ratio": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 1.01,
+          "value": 1.0020096441962996
+        }
+      },
+      "gate_name": "dl",
+      "gate_pass": false,
+      "group_size": 128,
+      "kl_full": 0.002542504035104124,
+      "kl_top10": 0.0022209947889033684,
+      "n_calib_sequences": 512,
+      "n_eval_sequences": 512,
+      "n_tokens": 1048064,
+      "nll_ratio": 1.0020096441962996,
+      "nll_student": 1.618173903106704,
+      "nll_teacher": 1.6149284714765622,
+      "nominal_quantized_bpp": 7.0,
+      "peak_vram_mb": 10003,
+      "ppl_student": 5.043871304002177,
+      "ppl_teacher": 5.027528298931432,
+      "quantizer": "gptq_asym_g128_actorder",
+      "runtime_seconds": 239.9,
+      "serialized_bytes": 1887356928,
+      "status": "near-lossless",
+      "task_scores": {},
+      "teacher_top10_mass": 0.9736322825515218,
+      "top1_agreement": 0.986531356863703
+    },
+    {
+      "act_order": false,
+      "base_model": "/home/green-gpu/bonsai-pilot/models/qwen3-orig",
+      "bits": 7,
+      "by_domain": {
+        "chat": {
+          "ear_full": 0.9783434980996778,
+          "ear_topk": 0.9686607490850216,
+          "kl_full": 0.005698503596373981,
+          "kl_topk": 0.005614352562670696,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 0.9948133212546018,
+          "nll_student": 1.1625235156334568,
+          "nll_teacher": 1.1685845884807298,
+          "top1_agree": 0.9764408938954184,
+          "topk_mass": 0.9895821819120709
+        },
+        "code": {
+          "ear_full": 0.9870232455583129,
+          "ear_topk": 0.9829047328342813,
+          "kl_full": 0.004132364790234541,
+          "kl_topk": 0.004097837975122796,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 0.9944877142815574,
+          "nll_student": 1.0088151101614489,
+          "nll_teacher": 1.014406810334748,
+          "top1_agree": 0.9860748146707708,
+          "topk_mass": 0.9955868075797584
+        },
+        "general": {
+          "ear_full": 0.9716558862105985,
+          "ear_topk": 0.8756273382108919,
+          "kl_full": 0.005788228284305055,
+          "kl_topk": 0.00445536723545614,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 1.0027315525685099,
+          "nll_student": 3.223568199535094,
+          "nll_teacher": 3.2147868402843036,
+          "top1_agree": 0.9664107075948226,
+          "topk_mass": 0.8982458447938039
+        },
+        "reasoning": {
+          "ear_full": 0.9904292919732216,
+          "ear_topk": 0.9801716825834792,
+          "kl_full": 0.003956822928361909,
+          "kl_topk": 0.003915541375658423,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 0.9984112708924041,
+          "nll_student": 1.5594616475202985,
+          "nll_teacher": 1.5619431520704028,
+          "top1_agree": 0.9890274624749753,
+          "topk_mass": 0.989171795876228
+        },
+        "tools": {
+          "ear_full": 0.9935568453944793,
+          "ear_topk": 0.9899597301706233,
+          "kl_full": 0.0026996276222839392,
+          "kl_topk": 0.0026556925339014143,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 0.9963889489315232,
+          "nll_student": 1.1011328899429842,
+          "nll_teacher": 1.1051235475100192,
+          "top1_agree": 0.993069724225792,
+          "topk_mass": 0.9960986248774093
+        }
+      },
+      "calib_split": "gptq_calib",
+      "candidate_id": "w7_g128_asym",
+      "ci": {
+        "ear_full": [
+          0.983475572046968,
+          0.9848747439773478
+        ],
+        "kl_full": [
+          0.004334829234201347,
+          0.004575373514407204
+        ],
+        "nll_student": [
+          1.5438994999007136,
+          1.6881250198932478
+        ],
+        "top1_agree": [
+          0.9812874022960429,
+          0.9830334788715193
+        ]
+      },
+      "damp_percent": 0.01,
+      "disagree_margin": 0.08273080797669,
+      "dl_gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.99,
+          "value": 0.9841827605270909
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 0.01,
+          "value": 0.004457082831393752
+        },
+        "nll_ratio": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 1.01,
+          "value": 0.9988512273214549
+        }
+      },
+      "dl_gate_pass": false,
+      "ear_full": 0.9841827605270909,
+      "ear_top10": 0.9593468824711787,
+      "effective_quantized_bpp": 7.1796875,
+      "effective_whole_model_bpp": 8.775470778438196,
+      "embedding_policy": "tied embedding/LM head kept BF16 (not quantized)",
+      "eval_split": "distribution_valid",
+      "gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.99,
+          "value": 0.9841827605270909
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 0.01,
+          "value": 0.004457082831393752
+        },
+        "nll_ratio": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 1.01,
+          "value": 0.9988512273214549
+        }
+      },
+      "gate_name": "dl",
+      "gate_pass": false,
+      "group_size": 128,
+      "kl_full": 0.004457082831393752,
+      "kl_top10": 0.004148261634486611,
+      "n_calib_sequences": 512,
+      "n_eval_sequences": 512,
+      "n_tokens": 1048064,
+      "nll_ratio": 0.9988512273214549,
+      "nll_student": 1.6130732857707253,
+      "nll_teacher": 1.6149284714765622,
+      "nominal_quantized_bpp": 7.0,
+      "peak_vram_mb": 10003,
+      "ppl_student": 5.018209946605174,
+      "ppl_teacher": 5.027528298931432,
+      "quantizer": "gptq_asym_g128",
+      "runtime_seconds": 239.9,
+      "serialized_bytes": 1887356928,
+      "status": "near-lossless",
+      "task_scores": {},
+      "teacher_top10_mass": 0.9736322825515218,
+      "top1_agreement": 0.9821814316682951
+    },
+    {
+      "act_order": true,
+      "base_model": "/home/green-gpu/bonsai-pilot/models/qwen3-orig",
+      "bits": 6,
+      "by_domain": {
+        "chat": {
+          "ear_full": 0.9724950119616792,
+          "ear_topk": 0.9631187810725814,
+          "kl_full": 0.009322834702363988,
+          "kl_topk": 0.00887440998217351,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.0162646819215202,
+          "nll_student": 1.1875912451107593,
+          "nll_teacher": 1.1685845884807298,
+          "top1_agree": 0.9695393545791545,
+          "topk_mass": 0.9895821819120709
+        },
+        "code": {
+          "ear_full": 0.9841142213742445,
+          "ear_topk": 0.9801738056789675,
+          "kl_full": 0.006342548894015785,
+          "kl_topk": 0.005959336328319238,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 1.0136390012371794,
+          "nll_student": 1.028242306075907,
+          "nll_teacher": 1.014406810334748,
+          "top1_agree": 0.9827547772966359,
+          "topk_mass": 0.9955868075797584
+        },
+        "general": {
+          "ear_full": 0.96160892522016,
+          "ear_topk": 0.8676503707898262,
+          "kl_full": 0.011206800460393643,
+          "kl_topk": 0.008458477282054433,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 1.004629289201235,
+          "nll_student": 3.229669018288304,
+          "nll_teacher": 3.2147868402843036,
+          "top1_agree": 0.9537234219150924,
+          "topk_mass": 0.8982458447938039
+        },
+        "reasoning": {
+          "ear_full": 0.9885511755040068,
+          "ear_topk": 0.9787106196578906,
+          "kl_full": 0.005311215557397432,
+          "kl_topk": 0.004617236154483662,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.0147426915952544,
+          "nll_student": 1.5849703982506962,
+          "nll_teacher": 1.5619431520704028,
+          "top1_agree": 0.9867908081649855,
+          "topk_mass": 0.989171795876228
+        },
+        "tools": {
+          "ear_full": 0.9922400588307416,
+          "ear_topk": 0.9888170347673514,
+          "kl_full": 0.00369058116596235,
+          "kl_topk": 0.0033194044966847747,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.0159207257068512,
+          "nll_student": 1.1227179163821086,
+          "nll_teacher": 1.1051235475100192,
+          "top1_agree": 0.9919490023659684,
+          "topk_mass": 0.9960986248774093
+        }
+      },
+      "calib_split": "gptq_calib",
+      "candidate_id": "w6_g128_asym_actorder",
+      "ci": {
+        "ear_full": [
+          0.9787511594946581,
+          0.9807752268775591
+        ],
+        "kl_full": [
+          0.006927942958939789,
+          0.007449561300828983
+        ],
+        "nll_student": [
+          1.5634193392572566,
+          1.7071977607043696
+        ],
+        "top1_agree": [
+          0.9756121763556425,
+          0.9781282440766976
+        ]
+      },
+      "damp_percent": 0.01,
+      "disagree_margin": 0.09779662089641009,
+      "dl_gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.99,
+          "value": 0.9797747680106627
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 0.01,
+          "value": 0.0071810456814999915
+        },
+        "nll_ratio": {
+          "direction": "<=",
+          "pass": false,
+          "threshold": 1.01,
+          "value": 1.01093315173646
+        }
+      },
+      "dl_gate_pass": false,
+      "ear_full": 0.9797747680106627,
+      "ear_top10": 0.9555699738223901,
+      "effective_quantized_bpp": 6.171875,
+      "effective_whole_model_bpp": 7.949993126018822,
+      "embedding_policy": "tied embedding/LM head kept BF16 (not quantized)",
+      "eval_split": "distribution_valid",
+      "gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.99,
+          "value": 0.9797747680106627
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 0.01,
+          "value": 0.0071810456814999915
+        },
+        "nll_ratio": {
+          "direction": "<=",
+          "pass": false,
+          "threshold": 1.01,
+          "value": 1.01093315173646
+        }
+      },
+      "gate_name": "dl",
+      "gate_pass": false,
+      "group_size": 128,
+      "kl_full": 0.0071810456814999915,
+      "kl_top10": 0.006249535090760481,
+      "n_calib_sequences": 512,
+      "n_eval_sequences": 512,
+      "n_tokens": 1048064,
+      "nll_ratio": 1.01093315173646,
+      "nll_student": 1.6325847294987448,
+      "nll_teacher": 1.6149284714765622,
+      "nominal_quantized_bpp": 6.0,
+      "peak_vram_mb": 10003,
+      "ppl_student": 5.117083917829128,
+      "ppl_teacher": 5.027528298931432,
+      "quantizer": "gptq_asym_g128_actorder",
+      "runtime_seconds": 240.2,
+      "serialized_bytes": 1709819904,
+      "status": "near-lossless",
+      "task_scores": {},
+      "teacher_top10_mass": 0.9736322825515218,
+      "top1_agreement": 0.9769174401563263
+    },
+    {
+      "act_order": true,
+      "base_model": "/home/green-gpu/bonsai-pilot/models/qwen3-orig",
+      "bits": 7,
+      "by_domain": {
+        "chat": {
+          "ear_full": 0.983047569650025,
+          "ear_topk": 0.9732174714904193,
+          "kl_full": 0.0034835520640279804,
+          "kl_topk": 0.0034571887347955525,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 0.9992007131921873,
+          "nll_student": 1.167650554235344,
+          "nll_teacher": 1.1685845884807298,
+          "top1_agree": 0.9811297259499794,
+          "topk_mass": 0.9895821819120709
+        },
+        "code": {
+          "ear_full": 0.9903192957217641,
+          "ear_topk": 0.9861660788978698,
+          "kl_full": 0.002329513814563156,
+          "kl_topk": 0.0022701937998137406,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 0.9997319087058681,
+          "nll_student": 1.0141348567001893,
+          "nll_teacher": 1.014406810334748,
+          "top1_agree": 0.9896889124980436,
+          "topk_mass": 0.9955868075797584
+        },
+        "general": {
+          "ear_full": 0.9769246827998521,
+          "ear_topk": 0.8800835549435894,
+          "kl_full": 0.003946816016072744,
+          "kl_topk": 0.002533995834206304,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 1.0011881450419047,
+          "nll_student": 3.218606473329368,
+          "nll_teacher": 3.2147868402843036,
+          "top1_agree": 0.9728800375638514,
+          "topk_mass": 0.8982458447938039
+        },
+        "reasoning": {
+          "ear_full": 0.9923193584711696,
+          "ear_topk": 0.9820038980465574,
+          "kl_full": 0.0024121589258706095,
+          "kl_topk": 0.0023456313965429317,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.0000893456250692,
+          "nll_student": 1.562082704857647,
+          "nll_teacher": 1.5619431520704028,
+          "top1_agree": 0.9914221673036582,
+          "topk_mass": 0.989171795876228
+        },
+        "tools": {
+          "ear_full": 0.9950081607576671,
+          "ear_topk": 0.9913731745865495,
+          "kl_full": 0.001611637588944015,
+          "kl_topk": 0.0015563030881312607,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 1.000941142633325,
+          "nll_student": 1.1061636263956722,
+          "nll_teacher": 1.1051235475100192,
+          "top1_agree": 0.9948322269797025,
+          "topk_mass": 0.9960986248774093
+        }
+      },
+      "calib_split": "gptq_calib",
+      "candidate_id": "w7_g128_asym_actorder_damp0.05",
+      "ci": {
+        "ear_full": [
+          0.9869245272994216,
+          0.9880906250427919
+        ],
+        "kl_full": [
+          0.002675202733999782,
+          0.0028442614465265265
+        ],
+        "nll_student": [
+          1.5467042774705095,
+          1.6904240858476067
+        ],
+        "top1_agree": [
+          0.9852280013434294,
+          0.986686881717147
+        ]
+      },
+      "damp_percent": 0.05,
+      "disagree_margin": 0.06447471590499695,
+      "dl_gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.99,
+          "value": 0.987508571979239
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 0.01,
+          "value": 0.0027582256398387566
+        },
+        "nll_ratio": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 1.01,
+          "value": 1.0004722320182546
+        }
+      },
+      "dl_gate_pass": false,
+      "ear_full": 0.987508571979239,
+      "ear_top10": 0.9624538198950585,
+      "effective_quantized_bpp": 7.1796875,
+      "effective_whole_model_bpp": 8.775470778438196,
+      "embedding_policy": "tied embedding/LM head kept BF16 (not quantized)",
+      "eval_split": "distribution_valid",
+      "gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.99,
+          "value": 0.987508571979239
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 0.01,
+          "value": 0.0027582256398387566
+        },
+        "nll_ratio": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 1.01,
+          "value": 1.0004722320182546
+        }
+      },
+      "gate_name": "dl",
+      "gate_pass": false,
+      "group_size": 128,
+      "kl_full": 0.0027582256398387566,
+      "kl_top10": 0.0024325431654101145,
+      "n_calib_sequences": 512,
+      "n_eval_sequences": 512,
+      "n_tokens": 1048064,
+      "nll_ratio": 1.0004722320182546,
+      "nll_student": 1.6156910924079844,
+      "nll_teacher": 1.6149284714765622,
+      "nominal_quantized_bpp": 7.0,
+      "peak_vram_mb": 10003,
+      "ppl_student": 5.031363859599045,
+      "ppl_teacher": 5.027528298931432,
+      "quantizer": "gptq_asym_g128_actorder",
+      "runtime_seconds": 240.0,
+      "serialized_bytes": 1887356928,
+      "status": "near-lossless",
+      "task_scores": {},
+      "teacher_top10_mass": 0.9736322825515218,
+      "top1_agreement": 0.9859722307034685
+    },
+    {
+      "act_order": true,
+      "base_model": "/home/green-gpu/bonsai-pilot/models/qwen3-orig",
+      "bits": 7,
+      "by_domain": {
+        "chat": {
+          "ear_full": 0.982083775169821,
+          "ear_topk": 0.9722700337620874,
+          "kl_full": 0.003906329304431774,
+          "kl_topk": 0.003900280848709433,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 0.999177811042415,
+          "nll_student": 1.167623791136077,
+          "nll_teacher": 1.1685845884807298,
+          "top1_agree": 0.9799227947163233,
+          "topk_mass": 0.9895821819120709
+        },
+        "code": {
+          "ear_full": 0.9897879384139923,
+          "ear_topk": 0.9856303364097693,
+          "kl_full": 0.0025974986832715506,
+          "kl_topk": 0.0025637970507309885,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 0.9983634623202267,
+          "nll_student": 1.0127466953670166,
+          "nll_teacher": 1.014406810334748,
+          "top1_agree": 0.9890106762916131,
+          "topk_mass": 0.9955868075797584
+        },
+        "general": {
+          "ear_full": 0.975984439577286,
+          "ear_topk": 0.8792247183930451,
+          "kl_full": 0.004227957505016467,
+          "kl_topk": 0.0029796805372960156,
+          "n_sequences": 103,
+          "n_tokens": 210841,
+          "nll_ratio": 1.0011165652839376,
+          "nll_student": 3.2183763596654247,
+          "nll_teacher": 3.2147868402843036,
+          "top1_agree": 0.9718603117989385,
+          "topk_mass": 0.8982458447938039
+        },
+        "reasoning": {
+          "ear_full": 0.9919722950871774,
+          "ear_topk": 0.9816911224684158,
+          "kl_full": 0.0025389360839270453,
+          "kl_topk": 0.002456934141244379,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 0.999630105118851,
+          "nll_student": 1.5613653972938062,
+          "nll_teacher": 1.5619431520704028,
+          "top1_agree": 0.9908857534220332,
+          "topk_mass": 0.989171795876228
+        },
+        "tools": {
+          "ear_full": 0.9947683740550785,
+          "ear_topk": 0.9911388125101214,
+          "kl_full": 0.001737242062678559,
+          "kl_topk": 0.00169011828094796,
+          "n_sequences": 102,
+          "n_tokens": 208794,
+          "nll_ratio": 0.9997519562830054,
+          "nll_student": 1.1048494285575565,
+          "nll_teacher": 1.1051235475100192,
+          "top1_agree": 0.9945209153519737,
+          "topk_mass": 0.9960986248774093
+        }
+      },
+      "calib_split": "gptq_calib",
+      "candidate_id": "w7_g128_asym_actorder_damp0.1",
+      "ci": {
+        "ear_full": [
+          0.9862914006696658,
+          0.9875021449271563
+        ],
+        "kl_full": [
+          0.002911429510551852,
+          0.0030977170711766334
+        ],
+        "nll_student": [
+          1.5455119453064567,
+          1.6897090819178444
+        ],
+        "top1_agree": [
+          0.984455147777235,
+          0.9859722307034685
+        ]
+      },
+      "damp_percent": 0.1,
+      "disagree_margin": 0.06789225125364852,
+      "dl_gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.99,
+          "value": 0.9869036098690107
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 0.01,
+          "value": 0.0030031987253896063
+        },
+        "nll_ratio": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 1.01,
+          "value": 1.0000167337677712
+        }
+      },
+      "dl_gate_pass": false,
+      "ear_full": 0.9869036098690107,
+      "ear_top10": 0.9618755223754563,
+      "effective_quantized_bpp": 7.1796875,
+      "effective_whole_model_bpp": 8.775470778438196,
+      "embedding_policy": "tied embedding/LM head kept BF16 (not quantized)",
+      "eval_split": "distribution_valid",
+      "gate_detail": {
+        "ear_full": {
+          "direction": ">=",
+          "pass": false,
+          "threshold": 0.99,
+          "value": 0.9869036098690107
+        },
+        "kl_full": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 0.01,
+          "value": 0.0030031987253896063
+        },
+        "nll_ratio": {
+          "direction": "<=",
+          "pass": true,
+          "threshold": 1.01,
+          "value": 1.0000167337677712
+        }
+      },
+      "gate_name": "dl",
+      "gate_pass": false,
+      "group_size": 128,
+      "kl_full": 0.0030031987253896063,
+      "kl_top10": 0.0027183714554663324,
+      "n_calib_sequences": 512,
+      "n_eval_sequences": 512,
+      "n_tokens": 1048064,
+      "nll_ratio": 1.0000167337677712,
+      "nll_student": 1.6149554953145708,
+      "nll_teacher": 1.6149284714765622,
+      "nominal_quantized_bpp": 7.0,
+      "peak_vram_mb": 10003,
+      "ppl_student": 5.027664163877555,
+      "ppl_teacher": 5.027528298931432,
+      "quantizer": "gptq_asym_g128_actorder",
+      "runtime_seconds": 240.2,
+      "serialized_bytes": 1887356928,
+      "status": "near-lossless",
+      "task_scores": {},
+      "teacher_top10_mass": 0.9736322825515218,
+      "top1_agreement": 0.9852213223619931
+    }
+  ],
+  "dl_gate": {
+    "ear_full": 0.99,
+    "kl_full": 0.01,
+    "nll_ratio": 1.01
+  },
+  "run": "artifacts/slq_bridge_20260726_094500",
+  "tasks": [
+    {
+      "base_model": "/home/green-gpu/bonsai-pilot/models/qwen3-orig",
+      "benchmark_blockers": {
+        "arc_challenge": "no local copy under bench/ or ~/.cache/huggingface/datasets; requires a dataset download (network/approval)",
+        "ifeval": "no local copy under bench/ or ~/.cache/huggingface/datasets; requires a dataset download (network/approval)",
+        "mmlu_pro": "no local copy under bench/ or ~/.cache/huggingface/datasets; requires a dataset download (network/approval)"
+      },
+      "benchmarks_available": {
+        "arc_challenge": false,
+        "gsm8k": true,
+        "humaneval": true,
+        "humaneval_plus": true,
+        "ifeval": false,
+        "mmlu_pro": false
+      },
+      "candidate_id": "smoke_bf16",
+      "label": "smoke_bf16",
+      "mean_scores": {
+        "gsm8k": 0.5,
+        "humaneval_plus": 0.75
+      },
+      "outputs_dir": "logs/task_outputs_smoke_bf16",
+      "peak_vram_mb": 3584,
+      "per_seed": {
+        "43": {
+          "gsm8k": {
+            "correct": 4,
+            "n": 8,
+            "score": 0.5,
+            "truncation_rate": 0.0
+          },
+          "humaneval_plus": {
+            "correct": 3,
+            "n": 4,
+            "score": 0.75
+          }
+        }
+      },
+      "runtime_seconds": 36.8,
+      "sampling": {
+        "do_sample": true,
+        "enable_thinking": false,
+        "max_new_tokens": 512,
+        "min_p": 0,
+        "temperature": 0.7,
+        "top_k": 20,
+        "top_p": 0.8
+      },
+      "seeds": [
+        43
+      ]
+    },
+    {
+      "base_model": "/home/green-gpu/bonsai-pilot/models/qwen3-orig",
+      "benchmark_blockers": {
+        "ifeval": "prompts downloaded to bench/ifeval.jsonl, but the official strict scorer needs uninstalled packages: ['langdetect', 'immutabledict', 'nltk']. Package installation needs approval, so IFEval is excluded from the frozen TL list rather than scored approximately."
+      },
+      "benchmarks_available": {
+        "arc_challenge": true,
+        "gsm8k": true,
+        "humaneval": true,
+        "humaneval_plus": true,
+        "ifeval": false,
+        "mmlu_pro": true
+      },
+      "candidate_id": "smoke_mc",
+      "label": "smoke_mc",
+      "mean_scores": {
+        "arc_challenge": 0.75,
+        "mmlu_pro": 0.375
+      },
+      "outputs_dir": "logs/task_outputs_smoke_mc",
+      "peak_vram_mb": 3916,
+      "per_seed": {
+        "43": {
+          "arc_challenge": {
+            "correct": 6,
+            "n": 8,
+            "score": 0.75,
+            "unparsed_rate": 0.0
+          },
+          "mmlu_pro": {
+            "correct": 3,
+            "n": 8,
+            "score": 0.375,
+            "subset_n": 8,
+            "subset_seed": 20260726,
+            "unparsed_rate": 0.0
+          }
+        }
+      },
+      "runtime_seconds": 20.0,
+      "sampling": {
+        "do_sample": true,
+        "enable_thinking": false,
+        "max_new_tokens": 512,
+        "min_p": 0,
+        "temperature": 0.7,
+        "top_k": 20,
+        "top_p": 0.8
+      },
+      "seeds": [
+        43
+      ]
+    }
+  ],
+  "w8_sanity_gate": {
+    "ear_full": 0.995,
+    "kl_full": 0.002
+  }
+}

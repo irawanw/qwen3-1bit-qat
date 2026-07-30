@@ -1,0 +1,92 @@
+{
+  "benchmarks_checked": {
+    "arc_challenge_test": 1172,
+    "gsm8k_test": 1319,
+    "humaneval": 164,
+    "humaneval_plus": 164,
+    "ifeval": 541,
+    "mmlu_pro_test": 12032
+  },
+  "examples": [
+    {
+      "_reason": "13gram_overlap",
+      "cat": "science",
+      "q": "Some nonnative plants can adapt to their environments more quickly than some native plants or crops can. Which adaptation would least likely help a nonnative plant to survive in a new environment?\nA. ",
+      "tools": "None"
+    },
+    {
+      "_reason": "13gram_overlap",
+      "cat": "science",
+      "q": "How much time is required for a bicycle to travel a distance of 100 m at an average speed of 2 m/s?\nA. 0.0\nB. s B 50 s\nC. 100 s\nD. 200 s\n\nAnswer with the letter of the correct option, then explain bri",
+      "tools": "None"
+    },
+    {
+      "_reason": "13gram_overlap",
+      "cat": "science",
+      "q": "Students watched a bird fly to and from a large bush every few minutes. The students told their teacher, \"The bird has a nest in that bush.\" This statement is an example of\nA. an inference made from o",
+      "tools": "None"
+    },
+    {
+      "_reason": "13gram_overlap",
+      "cat": "science",
+      "q": "Students made lemonade using the following recipe: 100 grams of lemon juice 100 grams of sugar 1,000 grams of water The students combined the lemon juice, sugar, and water in a container. They stirred",
+      "tools": "None"
+    },
+    {
+      "_reason": "13gram_overlap",
+      "cat": "science",
+      "q": "In order to produce light, the atoms inside a light bulb transform electrical energy into\nA. kinetic energy.\nB. electromagnetic radiation.\nC. chemical energy.\nD. heat energy.\n\nAnswer with the letter o",
+      "tools": "None"
+    }
+  ],
+  "field": "q",
+  "guard_selftest": [
+    {
+      "case": "gsm8k_test_verbatim",
+      "expected_flag": true,
+      "flagged_as": "exact_match",
+      "pass": true
+    },
+    {
+      "case": "gsm8k_test_recased_padded",
+      "expected_flag": true,
+      "flagged_as": "13gram_overlap",
+      "pass": true
+    },
+    {
+      "case": "gsm8k_test_embedded_in_chat",
+      "expected_flag": true,
+      "flagged_as": "13gram_overlap",
+      "pass": true
+    },
+    {
+      "case": "humaneval_verbatim",
+      "expected_flag": true,
+      "flagged_as": "exact_match",
+      "pass": true
+    },
+    {
+      "case": "clean_negative_control",
+      "expected_flag": false,
+      "flagged_as": null,
+      "pass": true
+    },
+    {
+      "case": "arc_challenge_test_verbatim",
+      "expected_flag": true,
+      "flagged_as": "exact_match",
+      "pass": true
+    }
+  ],
+  "hit_rate": 8.3e-05,
+  "hits_by_category": {
+    "science": 5
+  },
+  "prompts_file": "prompts_v6.jsonl",
+  "reasons": {
+    "13gram_overlap": 5
+  },
+  "rows_checked": 60000,
+  "total_hits": 5,
+  "verdict": "HITS FOUND -- drop them before generating"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "ckpt": "ckpt/binary_pilot.ckpt.step3000",
+    "step": 3000,
+    "phase": 0.030426941418816838,
+    "n_tensors": 40,
+    "cv": 0.7748553499579429,
+    "rel_err": 0.610101567208767,
+    "kurtosis": 4.144451159238815
+  },
+  {
+    "ckpt": "ckpt/binary_pilot.ckpt.step6000",
+    "step": 6000,
+    "phase": 0.26002466675513347,
+    "n_tensors": 40,
+    "cv": 0.774861891567707,
+    "rel_err": 0.610106973350048,
+    "kurtosis": 4.144550913572312
+  },
+  {
+    "ckpt": "ckpt/binary_pilot.ckpt.step9000",
+    "step": 9000,
+    "phase": 1.8973329194569006,
+    "n_tensors": 40,
+    "cv": 0.774872612953186,
+    "rel_err": 0.6101630315184593,
+    "kurtosis": 4.1440940499305725
+  },
+  {
+    "ckpt": "ckpt/binary_pilot.ckpt.step12000",
+    "step": 12000,
+    "phase": 7.811515630581228,
+    "n_tensors": 40,
+    "cv": 0.7749391943216324,
+    "rel_err": 0.6102822661399842,
+    "kurtosis": 4.142723631858826
+  },
+  {
+    "ckpt": "ckpt/binary_pilot.ckpt.step15000",
+    "step": 15000,
+    "phase": 16.873091851262043,
+    "n_tensors": 40,
+    "cv": 0.774799869954586,
+    "rel_err": 0.6102484539151192,
+    "kurtosis": 4.143911653757096
+  }
+]

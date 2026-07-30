@@ -1,0 +1,30 @@
+{
+  "benchmarks_checked": {
+    "arc_challenge_test": 1172,
+    "ifeval": 541,
+    "mmlu_pro_test": 12032
+  },
+  "checked_documents": 34297,
+  "hits": [],
+  "ngram": 13,
+  "per_split": {
+    "allocation_calib": {
+      "documents": 4886,
+      "hits": 0
+    },
+    "distribution_test": {
+      "documents": 19536,
+      "hits": 0
+    },
+    "distribution_valid": {
+      "documents": 4903,
+      "hits": 0
+    },
+    "gptq_calib": {
+      "documents": 4972,
+      "hits": 0
+    }
+  },
+  "total_hits": 0,
+  "verdict": "CLEAN"
+}

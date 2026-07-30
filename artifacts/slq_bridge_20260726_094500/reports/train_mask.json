@@ -1,0 +1,22 @@
+{
+  "corpus": "/home/green-gpu/bonsai-pilot/corpus_v5.jsonl",
+  "corpus_lines": 235008,
+  "excluded_docs": 18120,
+  "excluded_splits": [
+    "distribution_test",
+    "distribution_valid"
+  ],
+  "per_domain": {
+    "chat": 3314,
+    "code": 2831,
+    "reasoning": 7853,
+    "tools": 4122
+  },
+  "per_split": {
+    "distribution_test": 14504,
+    "distribution_valid": 3616
+  },
+  "sha256_corpus": "10fa59fa3b3c1579933396d5e9a87931ba2a26ef4ef763f2659deb7b3f50bb0d",
+  "trainable_docs": 216888,
+  "trainable_fraction": 0.922896
+}

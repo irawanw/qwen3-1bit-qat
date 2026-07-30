@@ -1,0 +1,130 @@
+{
+  "bf16_comparison_floor": {
+    "description": "any weight change makes two BF16 passes diverge in low activation bits; that divergence is amplified by the remaining layers and bounds measurement resolution",
+    "dl_gate_headroom_kl": "gate 0.010 is 47x the floor",
+    "floor_ear_full": 0.9967290431508566,
+    "floor_kl_full": 0.0002131056097599839,
+    "probe_sigma_rel": 1e-05,
+    "probe_tensor": "model.layers.14.mlp.down_proj.weight"
+  },
+  "env": {
+    "cuda_visible_devices": "2",
+    "cudnn": 91002,
+    "driver": "580.126.09",
+    "git_commit": "9f9283fc5b07a5da77e89ba1d5fc4007da60bd09",
+    "gpu_capability": [
+      8,
+      6
+    ],
+    "gpu_name": "NVIDIA GeForce RTX 3090",
+    "gpu_total_mb": 24124,
+    "numpy": "2.2.6",
+    "platform": "Linux-5.15.0-164-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12",
+    "scipy": "1.15.3",
+    "torch": "2.8.0+cu126",
+    "torch_cuda": "12.6",
+    "transformers": "5.7.0"
+  },
+  "identity": {
+    "ear_full": 1.0000000298168814,
+    "ear_topk": 0.9800052202557376,
+    "kl_full": 0.0,
+    "kl_topk": 0.0,
+    "n_sequences": 64,
+    "n_tokens": 131008,
+    "nll_ratio": 1.0,
+    "nll_teacher": 1.4605488856745652,
+    "pass": true,
+    "thresholds": {
+      "ear_full": ">= 1-1e-6",
+      "kl_full": "< 1e-6",
+      "nll_ratio": "|x-1| < 1e-6",
+      "top1_agree": "== 1.0"
+    },
+    "top1_agree": 1.0
+  },
+  "monotonicity": {
+    "curves": {
+      "floor": [
+        {
+          "ear_full": 0.9967290431508566,
+          "kl_full": 0.0002131056097599839,
+          "nll_ratio": 0.9999677712688856,
+          "rel_weight_delta": 9.350171694677556e-07,
+          "sigma_rel": 1e-05,
+          "top1_agree": 0.9961223742061553
+        }
+      ],
+      "late": [
+        {
+          "ear_full": 0.999586183383049,
+          "kl_full": 2.6594780399383437e-06,
+          "nll_ratio": 1.0000536388470582,
+          "rel_weight_delta": 0.0008387709967792034,
+          "sigma_rel": 0.001,
+          "top1_agree": 0.9992977528089888
+        },
+        {
+          "ear_full": 0.9980233555371201,
+          "kl_full": 5.94698091823397e-05,
+          "nll_ratio": 1.00010040591554,
+          "rel_weight_delta": 0.010135139338672161,
+          "sigma_rel": 0.01,
+          "top1_agree": 0.9979543234000977
+        },
+        {
+          "ear_full": 0.9816211428826299,
+          "kl_full": 0.005141335713049777,
+          "nll_ratio": 1.00041533684758,
+          "rel_weight_delta": 0.1000313013792038,
+          "sigma_rel": 0.1,
+          "top1_agree": 0.9785967269174402
+        }
+      ],
+      "mid": [
+        {
+          "ear_full": 0.9957439663006028,
+          "kl_full": 0.0003967334670424499,
+          "nll_ratio": 0.9990158714721041,
+          "rel_weight_delta": 0.030050594359636307,
+          "sigma_rel": 0.03,
+          "top1_agree": 0.9950537371763556
+        },
+        {
+          "ear_full": 0.9917570497562201,
+          "kl_full": 0.0015134099753464293,
+          "nll_ratio": 0.996459305834626,
+          "rel_weight_delta": 0.1000305786728859,
+          "sigma_rel": 0.1,
+          "top1_agree": 0.9908402540302882
+        },
+        {
+          "ear_full": 0.9777177839554049,
+          "kl_full": 0.011227141780236342,
+          "nll_ratio": 0.992135706010888,
+          "rel_weight_delta": 0.3000568747520447,
+          "sigma_rel": 0.3,
+          "top1_agree": 0.9749938935026868
+        },
+        {
+          "ear_full": 0.9260602584395341,
+          "kl_full": 0.1258005849632849,
+          "nll_ratio": 1.0199924276077639,
+          "rel_weight_delta": 1.0001760721206665,
+          "sigma_rel": 1.0,
+          "top1_agree": 0.9207376648754274
+        }
+      ]
+    },
+    "late_monotone": true,
+    "late_tensor": "model.layers.27.mlp.down_proj.weight",
+    "mid_monotone": true,
+    "mid_tensor": "model.layers.14.mlp.down_proj.weight",
+    "n_signal_points_above_2x_floor": 3,
+    "pass": true,
+    "saturates": true,
+    "signal_above_floor": true
+  },
+  "phase0_pass": true
+}

@@ -1,0 +1,39 @@
+{
+  "allocation_agreement": 0.8035714285714286,
+  "min_quartile_spearman": 0.8772385509227615,
+  "n_groups": 112,
+  "per_bit": {
+    "2": {
+      "spearman_all": 0.9532237673830595,
+      "spearman_quartiles": 0.9090909090909091
+    },
+    "3": {
+      "spearman_all": 0.9837359483377183,
+      "spearman_quartiles": 0.9828434723171565
+    },
+    "4": {
+      "spearman_all": 0.9766375098233505,
+      "spearman_quartiles": 0.9640464798359535
+    },
+    "5": {
+      "spearman_all": 0.9336368606280111,
+      "spearman_quartiles": 0.9414217361585783
+    },
+    "6": {
+      "spearman_all": 0.849284176717805,
+      "spearman_quartiles": 0.9278195488721804
+    },
+    "7": {
+      "spearman_all": 0.7897973827177367,
+      "spearman_quartiles": 0.8772385509227615
+    }
+  },
+  "permutations_compared": [
+    8,
+    16
+  ],
+  "probe_budget": 4.5,
+  "recommendation": "escalate to 32 permutations",
+  "rule": "stable if >=90% of group assignments agree AND quartile Spearman >=0.90",
+  "stable": false
+}

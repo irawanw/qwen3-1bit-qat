@@ -1,0 +1,58 @@
+{
+  "candidate_id": "w4_g128_asym",
+  "ear_advantage_over_noise": 0.09252296317537989,
+  "kl_advantage_over_noise": 0.49760469970605337,
+  "matched_noise": {
+    "ear_full": 0.7967166405627946,
+    "ear_topk": 0.7861906651991661,
+    "kl_full": 0.7377966260501108,
+    "nll_ratio": 1.2212680524908246,
+    "top1_agree": 0.7935927576941866
+  },
+  "max_relative_weight_error": 0.1517897238460366,
+  "mean_relative_weight_error": 0.12984583965795646,
+  "n_sequences": 64,
+  "quantized": {
+    "ear_full": 0.8892396037381745,
+    "ear_topk": 0.876885298757828,
+    "kl_full": 0.24019192634405737,
+    "nll_ratio": 1.13408618308079,
+    "top1_agree": 0.8812133610161211
+  },
+  "split": "distribution_valid",
+  "verdict": "quantizer beats matched random noise",
+  "worst_tensors": [
+    [
+      "model.layers.0.mlp.gate_proj",
+      0.1517897238460366
+    ],
+    [
+      "model.layers.0.mlp.up_proj",
+      0.1508884889774935
+    ],
+    [
+      "model.layers.20.self_attn.v_proj",
+      0.1501481155488112
+    ],
+    [
+      "model.layers.1.mlp.down_proj",
+      0.14914771508577396
+    ],
+    [
+      "model.layers.19.self_attn.v_proj",
+      0.1469949240756241
+    ],
+    [
+      "model.layers.25.self_attn.k_proj",
+      0.14485792246769974
+    ],
+    [
+      "model.layers.22.self_attn.v_proj",
+      0.14455079374318194
+    ],
+    [
+      "model.layers.21.self_attn.v_proj",
+      0.14453138335108948
+    ]
+  ]
+}

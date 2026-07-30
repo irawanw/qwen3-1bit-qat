@@ -1,0 +1,109 @@
+{
+  "TL_pass": true,
+  "baseline": "bf16_baseline",
+  "benchmarks": {
+    "arc_challenge": {
+      "baseline_score": 0.787542662116041,
+      "candidate_score": 0.7818543799772468,
+      "delta_ci95_pp": [
+        -1.4220705346985214,
+        0.2844141069397041
+      ],
+      "delta_pp": -0.5688282138794085,
+      "n_examples": 1172,
+      "n_flipped_to_right": 3,
+      "n_flipped_to_wrong": 5,
+      "recovery": 0.9927771758757674,
+      "seeds": [
+        43,
+        44,
+        45
+      ]
+    },
+    "gsm8k": {
+      "baseline_score": 0.8046499873641647,
+      "candidate_score": 0.8134950720242609,
+      "delta_ci95_pp": [
+        0.02527167045741731,
+        1.7437452615617892
+      ],
+      "delta_pp": 0.8845084660096031,
+      "n_examples": 1319,
+      "n_flipped_to_right": 0,
+      "n_flipped_to_wrong": 1,
+      "recovery": 1.010992462311558,
+      "seeds": [
+        43,
+        44,
+        45
+      ]
+    },
+    "humaneval_plus": {
+      "baseline_score": 0.6788617886178863,
+      "candidate_score": 0.6747967479674796,
+      "delta_ci95_pp": [
+        -2.642276422764227,
+        1.4227642276422767
+      ],
+      "delta_pp": -0.40650406504065034,
+      "n_examples": 164,
+      "n_flipped_to_right": 0,
+      "n_flipped_to_wrong": 1,
+      "recovery": 0.9940119760479039,
+      "seeds": [
+        43,
+        44,
+        45
+      ]
+    },
+    "mmlu_pro": {
+      "baseline_score": 0.327,
+      "candidate_score": 0.327,
+      "delta_ci95_pp": [
+        -1.1333333333333333,
+        1.1666666666666665
+      ],
+      "delta_pp": 0.0,
+      "n_examples": 1000,
+      "n_flipped_to_right": 1,
+      "n_flipped_to_wrong": 2,
+      "recovery": 1.0,
+      "seeds": [
+        43,
+        44,
+        45
+      ]
+    }
+  },
+  "candidate": "w8_g128_asym_actorder",
+  "conditions": {
+    "mean_recovery_ge_0.990": {
+      "pass": true,
+      "value": 0.9994454035588074
+    },
+    "no_benchmark_below_0.970": {
+      "benchmark": "arc_challenge",
+      "pass": true,
+      "value": 0.9927771758757674
+    },
+    "paired_bootstrap_lower_bound_ge_-1.0pp": {
+      "pass": true,
+      "value": -0.7046035153013516
+    }
+  },
+  "excluded_benchmarks": {
+    "ifeval": "prompts downloaded to bench/ifeval.jsonl, but the official strict scorer needs uninstalled packages: ['langdetect', 'immutabledict', 'nltk']. Package installation needs approval, so IFEval is excluded from the frozen TL list rather than scored approximately."
+  },
+  "mean_delta_ci95_pp": [
+    -0.7046035153013516,
+    0.614163959423454
+  ],
+  "mean_delta_pp": -0.022705953227613943,
+  "mean_recovery": 0.9994454035588074,
+  "n_boot": 10000,
+  "seeds": [
+    43,
+    44,
+    45
+  ]
+}

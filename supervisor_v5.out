@@ -1,0 +1,4 @@
+[supervisor 09:01:54] === 9h supervised run start; budget 32400s; cache teacher_cache_v5.npz ===
+[supervisor 09:01:54] launching full_train (32400s left, fails=0)
+[supervisor 09:26:14] full_train exited (code 0, fail #1); resuming in 30s
+[supervisor 09:26:45] launching full_train (30909s left, fails=1)

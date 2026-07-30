@@ -1,0 +1,121 @@
+{
+  "benchmark_guard": {
+    "n_exact": 1484,
+    "n_grams": 54289,
+    "ngram": 13,
+    "selftest": [
+      {
+        "case": "gsm8k_test_verbatim",
+        "expected_flag": true,
+        "flagged_as": "exact_match",
+        "pass": true
+      },
+      {
+        "case": "gsm8k_test_recased_padded",
+        "expected_flag": true,
+        "flagged_as": "13gram_overlap",
+        "pass": true
+      },
+      {
+        "case": "gsm8k_test_embedded_in_chat",
+        "expected_flag": true,
+        "flagged_as": "13gram_overlap",
+        "pass": true
+      },
+      {
+        "case": "humaneval_verbatim",
+        "expected_flag": true,
+        "flagged_as": "exact_match",
+        "pass": true
+      },
+      {
+        "case": "clean_negative_control",
+        "expected_flag": false,
+        "flagged_as": null,
+        "pass": true
+      }
+    ],
+    "sources": {
+      "gsm8k_test": 1319,
+      "humaneval": 164,
+      "humaneval_plus": 164
+    }
+  },
+  "contamination_examples": {},
+  "domains": [
+    "general",
+    "code",
+    "reasoning",
+    "chat",
+    "tools"
+  ],
+  "notes": [
+    "packed sequences concatenate same-domain documents to reach 2048 tokens",
+    "corpus_v5/prompts_v5 are teacher-generated self-distillation data; general domain is wikitext-103 via bench/cpt_text.jsonl"
+  ],
+  "rejected_contaminated": {},
+  "rejected_duplicates": 0,
+  "rejected_too_short": 0,
+  "seed": 20260726,
+  "seq_len": 2048,
+  "sources": {
+    "corpus": "/home/green-gpu/bonsai-pilot/corpus_v5.jsonl",
+    "cpt": "/home/green-gpu/bonsai-pilot/bench/cpt_text.jsonl",
+    "prompts": "/home/green-gpu/bonsai-pilot/prompts_v5.jsonl"
+  },
+  "splits": {
+    "allocation_calib": {
+      "by_domain": {
+        "chat": 102,
+        "code": 103,
+        "general": 103,
+        "reasoning": 102,
+        "tools": 102
+      },
+      "n_sequences": 512,
+      "seq_len": 2048,
+      "sha256": "c6c3d6db29e33e2f2694811a20880682c17154214c5211493fe17e85850fe7b2",
+      "tokens_npy": "splits/allocation_calib.npy"
+    },
+    "distribution_test": {
+      "by_domain": {
+        "chat": 409,
+        "code": 410,
+        "general": 410,
+        "reasoning": 410,
+        "tools": 409
+      },
+      "n_sequences": 2048,
+      "seq_len": 2048,
+      "sha256": "8e567fd11614322304a8e294bd619182d86db0c4d4be08ee89729221119e7dc0",
+      "tokens_npy": "splits/distribution_test.npy"
+    },
+    "distribution_valid": {
+      "by_domain": {
+        "chat": 102,
+        "code": 103,
+        "general": 103,
+        "reasoning": 102,
+        "tools": 102
+      },
+      "n_sequences": 512,
+      "seq_len": 2048,
+      "sha256": "fb22fe55896082d1b365c2dd966b52a1d47b8ceb1f49c4196bca085616c03223",
+      "tokens_npy": "splits/distribution_valid.npy"
+    },
+    "gptq_calib": {
+      "by_domain": {
+        "chat": 102,
+        "code": 103,
+        "general": 103,
+        "reasoning": 102,
+        "tools": 102
+      },
+      "n_sequences": 512,
+      "seq_len": 2048,
+      "sha256": "026523336f474f113b51fe68fdef9f5ddc31a9ca49e0218ce5bd2f25f93f06b6",
+      "tokens_npy": "splits/gptq_calib.npy"
+    }
+  },
+  "unique_documents_used": 34297
+}

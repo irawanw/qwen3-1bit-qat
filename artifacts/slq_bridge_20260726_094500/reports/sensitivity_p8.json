@@ -1,0 +1,4616 @@
+{
+  "bits": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "groups": {
+    "L00.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.00446553349145349,
+          "delta_kl_mean": 0.04549972283292496,
+          "delta_kl_std": 0.02832419881852109,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0008778641999991482,
+          "delta_kl_mean": 0.001541784563022629,
+          "delta_kl_std": 0.0018508730540368946,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0003729094974223024,
+          "delta_kl_mean": 0.0007125371639213518,
+          "delta_kl_std": 0.0005145102553825315,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00015316913787449815,
+          "delta_kl_mean": 2.595089113782028e-05,
+          "delta_kl_std": 0.0002889859021605634,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 4.6785509364918876e-05,
+          "delta_kl_mean": 4.900783575335679e-05,
+          "delta_kl_std": 0.0001444011316974166,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 3.284722828794662e-05,
+          "delta_kl_mean": 3.797706318536698e-05,
+          "delta_kl_std": 6.671999902886388e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L00.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.004630985614258301,
+          "delta_kl_mean": 0.015521698158857053,
+          "delta_kl_std": 0.03238082447336541,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0011025854802434593,
+          "delta_kl_mean": 0.0033874525119598695,
+          "delta_kl_std": 0.001444191439071187,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0004138009639080148,
+          "delta_kl_mean": 0.0008825372798934559,
+          "delta_kl_std": 0.0010224725924637904,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0002558844296930013,
+          "delta_kl_mean": 0.000312885888583617,
+          "delta_kl_std": 0.0003261786574151805,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00018423766567794708,
+          "delta_kl_mean": 5.590652874903063e-05,
+          "delta_kl_std": 4.4876873496279914e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 0.00012349383222744204,
+          "delta_kl_mean": 4.426240197265433e-05,
+          "delta_kl_std": 0.00010349657567476838,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L00.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0031775724386772924,
+          "delta_kl_mean": 0.014784626072802516,
+          "delta_kl_std": 0.04631654458618307,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0005220206252291026,
+          "delta_kl_mean": 0.0013169517061461036,
+          "delta_kl_std": 0.0012897180265821564,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0005357659340836929,
+          "delta_kl_mean": 0.0010294982492523174,
+          "delta_kl_std": 0.0006737141313624894,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 8.334908434140531e-05,
+          "delta_kl_mean": 0.00011988190837561297,
+          "delta_kl_std": 0.0002128546331030738,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 2.012318063925045e-05,
+          "delta_kl_mean": -5.141374375580108e-05,
+          "delta_kl_std": 0.00013892777843409174,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -3.4613343627559745e-05,
+          "delta_kl_mean": -2.15339382658853e-05,
+          "delta_kl_std": 0.0001354416388809251,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L00.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.002179623815437702,
+          "delta_kl_mean": 0.001546356670434631,
+          "delta_kl_std": 0.01784654779966835,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0002336464785876874,
+          "delta_kl_mean": -0.0002616067013665978,
+          "delta_kl_std": 0.0014357481151507088,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00013534018254585112,
+          "delta_kl_mean": 0.00031619961805940495,
+          "delta_kl_std": 0.0006728602899363996,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 6.240320811638778e-05,
+          "delta_kl_mean": 9.819231235503136e-05,
+          "delta_kl_std": 0.0002744330681856535,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": -1.307969452234159e-05,
+          "delta_kl_mean": 6.0903784688762247e-05,
+          "delta_kl_std": 0.00010607448894784119,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -4.119257773124718e-05,
+          "delta_kl_mean": -3.823666958063698e-05,
+          "delta_kl_std": 0.00012980671834332444,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L01.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": -0.0001782448061050934,
+          "delta_kl_mean": -0.010023874257083957,
+          "delta_kl_std": 0.031592704375951526,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": -8.691534152362179e-05,
+          "delta_kl_mean": -0.00026708078786423853,
+          "delta_kl_std": 0.0007292865718619818,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00011818057048121333,
+          "delta_kl_mean": 0.00020461432537462616,
+          "delta_kl_std": 0.0008219244432830763,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": -3.752424104001839e-05,
+          "delta_kl_mean": 2.8919901076124928e-05,
+          "delta_kl_std": 0.00021714439897056804,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 3.592499540001903e-05,
+          "delta_kl_mean": 2.4043407995810896e-05,
+          "delta_kl_std": 0.0002198082236903762,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -1.5189337707111061e-05,
+          "delta_kl_mean": -2.3879801111618076e-05,
+          "delta_kl_std": 0.00013255851347383999,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L01.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0009878779436486296,
+          "delta_kl_mean": 0.014788319871106334,
+          "delta_kl_std": 0.03122321158825639,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00013351626876276224,
+          "delta_kl_mean": -0.00032853297998478893,
+          "delta_kl_std": 0.0013400608673609174,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 7.632331065067499e-05,
+          "delta_kl_mean": -0.0001508704990235948,
+          "delta_kl_std": 0.0007263331163641529,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": -2.1501953184899225e-06,
+          "delta_kl_mean": 2.2302739475129436e-05,
+          "delta_kl_std": 0.000262748025279354,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": -1.4335878433718863e-05,
+          "delta_kl_mean": -2.738549706334011e-05,
+          "delta_kl_std": 4.8368300745187185e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 8.28242371858634e-06,
+          "delta_kl_mean": 3.929674613561737e-05,
+          "delta_kl_std": 0.00012742937983818578,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L01.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.003545665554520197,
+          "delta_kl_mean": 0.023454044352878244,
+          "delta_kl_std": 0.021838872471001976,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0008646064489817723,
+          "delta_kl_mean": 0.0024332347255881133,
+          "delta_kl_std": 0.0010672963364860941,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0002482624930253974,
+          "delta_kl_mean": 0.00065569263880204,
+          "delta_kl_std": 0.001097581296575389,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 5.659586290227003e-05,
+          "delta_kl_mean": 0.0001880403304015555,
+          "delta_kl_std": 0.00021615004309788867,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 4.634363094267735e-05,
+          "delta_kl_mean": -6.321505158648024e-05,
+          "delta_kl_std": 6.908578437327656e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -6.947466122203538e-06,
+          "delta_kl_mean": -3.92084204767515e-05,
+          "delta_kl_std": 9.031447891348526e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L01.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.002610251584244147,
+          "delta_kl_mean": 0.015852001434663632,
+          "delta_kl_std": 0.026842209942889567,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0006325690044801935,
+          "delta_kl_mean": 0.0008649675727240135,
+          "delta_kl_std": 0.0015851409167730681,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0009349891051052966,
+          "delta_kl_mean": 0.0014720214703798466,
+          "delta_kl_std": 0.0006609484063868433,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00034212017338991485,
+          "delta_kl_mean": 0.0001364094594389719,
+          "delta_kl_std": 0.00012451665643786885,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00011185630209166464,
+          "delta_kl_mean": 2.1220405403076794e-05,
+          "delta_kl_std": 0.00011306566004801408,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 6.957627461452731e-05,
+          "delta_kl_mean": 2.3547625638005578e-05,
+          "delta_kl_std": 7.791774670427147e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L02.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0007272249093153715,
+          "delta_kl_mean": 0.0002918098329449184,
+          "delta_kl_std": 0.010025341297036363,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0001562921182850785,
+          "delta_kl_mean": 0.001012433760909623,
+          "delta_kl_std": 0.000712538842395474,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 3.8556689041457926e-05,
+          "delta_kl_mean": 0.0003873299796385509,
+          "delta_kl_std": 0.0003777648884931562,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 4.127601258098468e-05,
+          "delta_kl_mean": 6.717078948533959e-06,
+          "delta_kl_std": 0.0003512631495862736,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": -1.4942295973138786e-05,
+          "delta_kl_mean": 9.007984863362937e-05,
+          "delta_kl_std": 0.00017179532656519817,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -1.84106686947072e-05,
+          "delta_kl_mean": -1.9554113186276753e-05,
+          "delta_kl_std": 5.009108266110213e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L02.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.000778220149662015,
+          "delta_kl_mean": 0.00650711854298909,
+          "delta_kl_std": 0.017705116494643302,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00037174793515622195,
+          "delta_kl_mean": 0.0019134623913471295,
+          "delta_kl_std": 0.0006147078898211704,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 6.869438223591762e-05,
+          "delta_kl_mean": -0.0003149633515236521,
+          "delta_kl_std": 0.0010085714444725156,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00016266299832251585,
+          "delta_kl_mean": 0.0003102532754545701,
+          "delta_kl_std": 0.0001935064517578961,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 5.146392046644077e-05,
+          "delta_kl_mean": 5.466270261423212e-05,
+          "delta_kl_std": 0.00010330131327213666,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -3.5604773378772325e-05,
+          "delta_kl_mean": 1.2603028971457856e-05,
+          "delta_kl_std": 0.00011674775275075914,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L02.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": -0.0038729312948933975,
+          "delta_kl_mean": 0.03495053974647559,
+          "delta_kl_std": 0.028235291802696898,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.009472539347987016,
+          "delta_kl_mean": 0.03928320978714457,
+          "delta_kl_std": 0.0056373577469949095,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0029004596661729026,
+          "delta_kl_mean": 0.004208420946800812,
+          "delta_kl_std": 0.005210759810767076,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.002796181951916235,
+          "delta_kl_mean": 0.0026800050422957104,
+          "delta_kl_std": 0.0006018694239491077,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.0007226073264143124,
+          "delta_kl_mean": 0.0006068046020393061,
+          "delta_kl_std": 7.672808119659914e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 0.0005982166860809685,
+          "delta_kl_mean": 0.0003491699630039528,
+          "delta_kl_std": 0.00012116560679799912,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L02.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005177425848773488,
+          "delta_kl_mean": 0.02918393931780379,
+          "delta_kl_std": 0.020827884484447962,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0007120059732118322,
+          "delta_kl_mean": 0.002710519648017773,
+          "delta_kl_std": 0.001718064165543322,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0002540782283361326,
+          "delta_kl_mean": 0.0005066474701185967,
+          "delta_kl_std": 0.0010570529389862199,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0003903072950077746,
+          "delta_kl_mean": 0.0003204028821301775,
+          "delta_kl_std": 0.00027044201225300685,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 1.0979839783598067e-05,
+          "delta_kl_mean": -3.223787521613886e-05,
+          "delta_kl_std": 0.00016180735011301552,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 0.00017953221982057455,
+          "delta_kl_mean": 0.00012608768645116833,
+          "delta_kl_std": 0.00013776495347204455,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L03.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0016306481403339512,
+          "delta_kl_mean": 0.014534667323644742,
+          "delta_kl_std": 0.036891824032122995,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0002900078849009391,
+          "delta_kl_mean": 0.0006992603822421003,
+          "delta_kl_std": 0.001244378575910862,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00011162184550266019,
+          "delta_kl_mean": 0.00027417938815810754,
+          "delta_kl_std": 0.00048746656983855935,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": -2.311145338727838e-05,
+          "delta_kl_mean": -4.790622999532759e-05,
+          "delta_kl_std": 0.00031907101957328135,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 2.9975018543279552e-05,
+          "delta_kl_mean": 3.957750643526059e-06,
+          "delta_kl_std": 0.00012478311100776602,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 4.886159216319075e-05,
+          "delta_kl_mean": -7.375776640276995e-07,
+          "delta_kl_std": 9.074563378586553e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L03.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": -0.0002565040150229528,
+          "delta_kl_mean": -0.031608051078745425,
+          "delta_kl_std": 0.05194947980698984,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0012409153338867468,
+          "delta_kl_mean": 0.0029729020910179167,
+          "delta_kl_std": 0.004820650317783613,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0008763227528024997,
+          "delta_kl_mean": 0.0015337177910063663,
+          "delta_kl_std": 0.0013762165806976735,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0004740488494246464,
+          "delta_kl_mean": 0.0004811165881646335,
+          "delta_kl_std": 0.0003302402823141205,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00014223124857407066,
+          "delta_kl_mean": 4.098793985149156e-05,
+          "delta_kl_std": 0.00018059517285525602,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 2.209951451097314e-05,
+          "delta_kl_mean": -2.9371496934520267e-06,
+          "delta_kl_std": 0.00011899873727423839,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L03.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.002494387729193581,
+          "delta_kl_mean": 0.030080325675733183,
+          "delta_kl_std": 0.041741359830427774,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0012888516848388182,
+          "delta_kl_mean": 0.0038897489085575124,
+          "delta_kl_std": 0.0013931169441365767,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0003872253328474351,
+          "delta_kl_mean": 0.0007182453956567842,
+          "delta_kl_std": 0.0005437798702336422,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00014175907258064113,
+          "delta_kl_mean": 0.0002313008457276596,
+          "delta_kl_std": 0.0005027813176812893,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00015279065129342184,
+          "delta_kl_mean": 6.795019177193665e-06,
+          "delta_kl_std": 0.0001223040945245426,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 9.727850920529524e-06,
+          "delta_kl_mean": -3.645109638156609e-05,
+          "delta_kl_std": 4.667432439471016e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L03.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.006192748614187227,
+          "delta_kl_mean": 0.06789868892346193,
+          "delta_kl_std": 0.05588466237107725,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.001762939688047721,
+          "delta_kl_mean": 0.0029419139009387732,
+          "delta_kl_std": 0.0009739992833655164,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0007209101963136233,
+          "delta_kl_mean": 0.00040968869223768385,
+          "delta_kl_std": 0.0008556655247470176,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00013879317342362085,
+          "delta_kl_mean": 0.0002359391271135789,
+          "delta_kl_std": 0.00030965481802577285,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 7.435676522503376e-05,
+          "delta_kl_mean": 6.423170841276225e-05,
+          "delta_kl_std": 0.0001689647694492101,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 9.544713755856027e-05,
+          "delta_kl_mean": -8.465488007035465e-06,
+          "delta_kl_std": 6.81809329712321e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L04.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0010902308299045038,
+          "delta_kl_mean": 0.005091467298720252,
+          "delta_kl_std": 0.025043335423000922,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00033865319901779656,
+          "delta_kl_mean": 0.0009924004824863042,
+          "delta_kl_std": 0.0007396573562051769,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00016936062601184687,
+          "delta_kl_mean": 0.0005255597984948151,
+          "delta_kl_std": 0.0006642954616366548,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 4.033538952601112e-05,
+          "delta_kl_mean": 7.486515264240801e-05,
+          "delta_kl_std": 0.00019968350209360983,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 7.012116477869701e-05,
+          "delta_kl_mean": -4.606503075606038e-06,
+          "delta_kl_std": 0.00012364366445729032,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 4.046730048962166e-05,
+          "delta_kl_mean": 3.599996208773151e-05,
+          "delta_kl_std": 9.889743965336765e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L04.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.001183725172473539,
+          "delta_kl_mean": -0.011602123461860334,
+          "delta_kl_std": 0.0330054256610749,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.000816203049317607,
+          "delta_kl_mean": 0.0018509094578779348,
+          "delta_kl_std": 0.0029789716239806514,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0008052931270058489,
+          "delta_kl_mean": 0.0016807565030406055,
+          "delta_kl_std": 0.0006391435064173849,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00035212023633432454,
+          "delta_kl_mean": 0.00044796126644297356,
+          "delta_kl_std": 0.00033602692392788213,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.0001320619853477506,
+          "delta_kl_mean": -8.150799036524902e-05,
+          "delta_kl_std": 0.0001437632924153493,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 1.7831285911110162e-05,
+          "delta_kl_mean": -3.877880765472915e-05,
+          "delta_kl_std": 8.751638875172017e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L04.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0049573304249977135,
+          "delta_kl_mean": 0.047494428306963654,
+          "delta_kl_std": 0.015631404670670066,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0011480411592932893,
+          "delta_kl_mean": 0.0038395633707997423,
+          "delta_kl_std": 0.0005573203087658489,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00030416803742203125,
+          "delta_kl_mean": 0.0008653545732139277,
+          "delta_kl_std": 0.0011066525048176133,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00024959232334051396,
+          "delta_kl_mean": 0.00033568545724406526,
+          "delta_kl_std": 0.00021058907018922123,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 9.203982609576333e-05,
+          "delta_kl_mean": 8.110378214311979e-05,
+          "delta_kl_std": 0.00016066168798828446,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 7.486623053677699e-05,
+          "delta_kl_mean": 3.7467161799805635e-05,
+          "delta_kl_std": 0.00011882416884617104,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L04.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.007096521432565228,
+          "delta_kl_mean": 0.05238926294145933,
+          "delta_kl_std": 0.0539331709830375,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0010181512767385298,
+          "delta_kl_mean": 0.0030001296296730305,
+          "delta_kl_std": 0.001240612153240175,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0006206089217409005,
+          "delta_kl_mean": 0.0020358616801184537,
+          "delta_kl_std": 0.0008375660734911088,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0003477662423022887,
+          "delta_kl_mean": 0.00047508253736871283,
+          "delta_kl_std": 0.0002691989867447999,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00023578641934365874,
+          "delta_kl_mean": 0.00019432888056751505,
+          "delta_kl_std": 0.00010773346857845075,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 6.999997449411155e-05,
+          "delta_kl_mean": 2.73079530792065e-05,
+          "delta_kl_std": 8.296893888730904e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L05.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0021086519880844923,
+          "delta_kl_mean": 0.006502288862523877,
+          "delta_kl_std": 0.010739576446626188,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0004514692349401328,
+          "delta_kl_mean": 0.00103301974241044,
+          "delta_kl_std": 0.001088828893660787,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 5.849855037032281e-05,
+          "delta_kl_mean": 0.00028141729992505523,
+          "delta_kl_std": 0.0003876749994952058,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 9.867126524504277e-05,
+          "delta_kl_mean": -1.9731685470968362e-05,
+          "delta_kl_std": 0.0003250191165286081,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 5.9893170876040847e-05,
+          "delta_kl_mean": 0.00011231999012221948,
+          "delta_kl_std": 0.0001458299189304037,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -9.730181502951019e-06,
+          "delta_kl_mean": 1.2003009722823905e-05,
+          "delta_kl_std": 6.388598316162285e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L05.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0033801846490227883,
+          "delta_kl_mean": 0.035899829742146366,
+          "delta_kl_std": 0.03293797499701455,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0017271582565233229,
+          "delta_kl_mean": 0.006622859496233633,
+          "delta_kl_std": 0.0014543844878326386,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0027361512766788526,
+          "delta_kl_mean": 0.008862736171524773,
+          "delta_kl_std": 0.0010273902579757493,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0007137995894237331,
+          "delta_kl_mean": 0.0006020322208996505,
+          "delta_kl_std": 0.0005505327380152396,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.0003311906741861048,
+          "delta_kl_mean": 0.00014648308673871727,
+          "delta_kl_std": 0.00012358478012165238,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 0.00014527638753254746,
+          "delta_kl_mean": 3.959087906214143e-05,
+          "delta_kl_std": 0.00016692569801378577,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L05.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.004379693247589057,
+          "delta_kl_mean": 0.11736926328634822,
+          "delta_kl_std": 0.048633355807056834,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0014940245060626883,
+          "delta_kl_mean": 0.001974503737296228,
+          "delta_kl_std": 0.0016163963769328812,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00022063996435259248,
+          "delta_kl_mean": 0.00013649724023316774,
+          "delta_kl_std": 0.00043878901529838536,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 3.298892769762474e-05,
+          "delta_kl_mean": -2.626207395878147e-05,
+          "delta_kl_std": 0.00020695633271929344,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 5.477521193457402e-05,
+          "delta_kl_mean": 9.69130561331101e-06,
+          "delta_kl_std": 0.0001137700422357603,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 0.00010097434676870076,
+          "delta_kl_mean": 4.017507094791558e-05,
+          "delta_kl_std": 0.00011144047013439051,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L05.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.007528849827345967,
+          "delta_kl_mean": 0.05898634429551288,
+          "delta_kl_std": 0.03359573932426156,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.001451558964226829,
+          "delta_kl_mean": 0.006122161595119887,
+          "delta_kl_std": 0.001931042631116045,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0005934352632375739,
+          "delta_kl_mean": 0.002416425163357834,
+          "delta_kl_std": 0.001208704629469158,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0003388121447372022,
+          "delta_kl_mean": 0.0004554407749386945,
+          "delta_kl_std": 0.00028793145781276443,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 7.676705353887314e-05,
+          "delta_kl_mean": 3.4747152286103606e-05,
+          "delta_kl_std": 5.6604698052207775e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -4.188476070281222e-05,
+          "delta_kl_mean": -9.0230694327427e-05,
+          "delta_kl_std": 0.00013971930537082255,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L06.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0017517679248038182,
+          "delta_kl_mean": 0.01204697212399161,
+          "delta_kl_std": 0.006274595618550613,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00017565739352916332,
+          "delta_kl_mean": 0.001528642030172455,
+          "delta_kl_std": 0.0007551571477520247,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 1.2897442978956897e-05,
+          "delta_kl_mean": -0.00025524908379958786,
+          "delta_kl_std": 0.00052832989449282,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00010438165823152545,
+          "delta_kl_mean": -7.5251816517934674e-06,
+          "delta_kl_std": 0.00026082680251816637,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 2.4691588251704588e-05,
+          "delta_kl_mean": 3.660820562935085e-05,
+          "delta_kl_std": 0.00014411828195314683,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -3.9062425421357294e-05,
+          "delta_kl_mean": -1.849608544992213e-05,
+          "delta_kl_std": 9.907239638459991e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L06.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.00715483854709599,
+          "delta_kl_mean": 0.031077664902657683,
+          "delta_kl_std": 0.024707293074306556,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0026207538876948377,
+          "delta_kl_mean": 0.006796229823710049,
+          "delta_kl_std": 0.004735518832743216,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.004358454300627798,
+          "delta_kl_mean": 0.010890320655348127,
+          "delta_kl_std": 0.00227204051628802,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0003026969738137153,
+          "delta_kl_mean": -2.733539363855477e-05,
+          "delta_kl_std": 0.00047661485308765037,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.0004213935352374021,
+          "delta_kl_mean": 0.0002694793055990194,
+          "delta_kl_std": 0.0001358696451214745,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 0.00020086683718921472,
+          "delta_kl_mean": 0.00013197516523600207,
+          "delta_kl_std": 5.4925851822761016e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L06.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005696196709909729,
+          "delta_kl_mean": 0.0507234109461832,
+          "delta_kl_std": 0.04570758567206871,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0012566933767070576,
+          "delta_kl_mean": 0.001603860846872666,
+          "delta_kl_std": 0.0020159822019941128,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0004210211081705356,
+          "delta_kl_mean": 0.0009866633460668527,
+          "delta_kl_std": 0.0008638222072878253,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00017745939983766779,
+          "delta_kl_mean": 0.00022870899412056364,
+          "delta_kl_std": 0.00021050197498753654,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00016684033420893973,
+          "delta_kl_mean": 0.00013268208868604946,
+          "delta_kl_std": 0.0001389912070816606,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 5.0662200122300605e-05,
+          "delta_kl_mean": 3.511953155782335e-05,
+          "delta_kl_std": 0.00016021551223961,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L06.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.013533412303160117,
+          "delta_kl_mean": 0.06254898259672952,
+          "delta_kl_std": 0.031295124467591695,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0039430321836052135,
+          "delta_kl_mean": 0.00683289914157967,
+          "delta_kl_std": 0.0026181411971702953,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0007277858804980858,
+          "delta_kl_mean": 0.0018734060526476803,
+          "delta_kl_std": 0.0008943600663668062,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 7.682531809855009e-06,
+          "delta_kl_mean": -0.00016828246582172002,
+          "delta_kl_std": 0.00031549368195570547,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00011464554310311459,
+          "delta_kl_mean": -3.6111632830855786e-05,
+          "delta_kl_std": 0.00011708204188201492,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 7.615597483463799e-05,
+          "delta_kl_mean": 6.506989304001787e-05,
+          "delta_kl_std": 8.547059583039053e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L07.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0016652768658053513,
+          "delta_kl_mean": 0.027357657284331115,
+          "delta_kl_std": 0.03400959230272399,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00034326029429805616,
+          "delta_kl_mean": 0.0007230694226388907,
+          "delta_kl_std": 0.001339823923742966,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0001629766947129907,
+          "delta_kl_mean": 0.00016740472934491672,
+          "delta_kl_std": 0.0006178314407143193,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": -4.9444703878645524e-05,
+          "delta_kl_mean": -6.014789260727236e-05,
+          "delta_kl_std": 0.00025361180922741814,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 9.784717130978393e-06,
+          "delta_kl_mean": -1.2476721192224789e-05,
+          "delta_kl_std": 0.00011357067062853077,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -6.668728467634777e-06,
+          "delta_kl_mean": -2.557885758433108e-06,
+          "delta_kl_std": 4.7357130369724775e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L07.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0012482911610533082,
+          "delta_kl_mean": -0.008880363444079413,
+          "delta_kl_std": 0.05764196179712325,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0016705125191577713,
+          "delta_kl_mean": 0.002795247646469257,
+          "delta_kl_std": 0.0020050473260271894,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0017212721376241996,
+          "delta_kl_mean": 0.003930579378421647,
+          "delta_kl_std": 0.001002008192102463,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00020440792408155106,
+          "delta_kl_mean": 0.00024012751687948054,
+          "delta_kl_std": 0.0005110921837764482,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00036576439791292936,
+          "delta_kl_mean": 0.00018325490801470438,
+          "delta_kl_std": 8.513188133948986e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 2.7188108114181708e-05,
+          "delta_kl_mean": -3.1752563068025924e-05,
+          "delta_kl_std": 7.905868973418389e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L07.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.006699399165044431,
+          "delta_kl_mean": 0.028935406801317235,
+          "delta_kl_std": 0.01585915555094316,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0011880064523348,
+          "delta_kl_mean": 0.00327178640682559,
+          "delta_kl_std": 0.0010781327993934738,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.000396506644180894,
+          "delta_kl_mean": 0.000709188362822038,
+          "delta_kl_std": 0.0006576735175566898,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 8.414567740434864e-05,
+          "delta_kl_mean": -3.193243281990419e-05,
+          "delta_kl_std": 0.0002587547336759961,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 8.684495793527536e-05,
+          "delta_kl_mean": 9.592814495712365e-05,
+          "delta_kl_std": 8.575287824758852e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 3.603126995724293e-05,
+          "delta_kl_mean": 3.345292548622615e-05,
+          "delta_kl_std": 7.214974079060281e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L07.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.008151137351057491,
+          "delta_kl_mean": 0.06398990409465134,
+          "delta_kl_std": 0.02744701376104589,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.001906505428101668,
+          "delta_kl_mean": 0.004445510557720677,
+          "delta_kl_std": 0.0023862154561645407,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00016199785010673207,
+          "delta_kl_mean": -0.00024896047332070197,
+          "delta_kl_std": 0.0013128845127799143,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00017179841519798789,
+          "delta_kl_mean": -7.149824947264385e-05,
+          "delta_kl_std": 0.00022440438380912997,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00013945319435812453,
+          "delta_kl_mean": 4.713341160399458e-07,
+          "delta_kl_std": 0.00011648249340699697,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 3.196953095764565e-05,
+          "delta_kl_mean": 2.9760581634224954e-05,
+          "delta_kl_std": 7.196494046196211e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L08.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0017884453487303081,
+          "delta_kl_mean": 0.008896822433914993,
+          "delta_kl_std": 0.02685127284098064,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00034513501477734243,
+          "delta_kl_mean": 0.0015972958894069633,
+          "delta_kl_std": 0.0007931593281420418,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00017917657294697076,
+          "delta_kl_mean": 0.0010479885214468168,
+          "delta_kl_std": 0.00048704180666551896,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 4.115808511187535e-06,
+          "delta_kl_mean": -2.649964132907961e-05,
+          "delta_kl_std": 0.0001808825655805319,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 8.406876818523035e-05,
+          "delta_kl_mean": 6.480263691770606e-05,
+          "delta_kl_std": 8.650333928659962e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -2.0763158565195727e-05,
+          "delta_kl_mean": 1.0185105951898363e-06,
+          "delta_kl_std": 0.00010365944167827415,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L08.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0032600079347194777,
+          "delta_kl_mean": 0.019523373330676486,
+          "delta_kl_std": 0.011484138681708328,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0016612531152988275,
+          "delta_kl_mean": 0.008631848097430183,
+          "delta_kl_std": 0.0036740760489473875,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0019063441517998686,
+          "delta_kl_mean": 0.0024194749971653213,
+          "delta_kl_std": 0.0019073603281380466,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0008427777481452015,
+          "delta_kl_mean": 0.0009689641190567143,
+          "delta_kl_std": 0.00019188541523566514,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00018925028229505036,
+          "delta_kl_mean": -4.862304089567224e-05,
+          "delta_kl_std": 0.00011896455563621536,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -0.00012937016268048385,
+          "delta_kl_mean": -6.911599449176093e-05,
+          "delta_kl_std": 8.889068047102729e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L08.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005221891379892429,
+          "delta_kl_mean": 0.060365886457504805,
+          "delta_kl_std": 0.061307577768389576,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.001331797792764683,
+          "delta_kl_mean": 0.002759230713690483,
+          "delta_kl_std": 0.0013307267809202293,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0004920278942596723,
+          "delta_kl_mean": 0.00043100347575838116,
+          "delta_kl_std": 0.0007806443138259997,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 7.525124274862516e-05,
+          "delta_kl_mean": -0.00013490272699541258,
+          "delta_kl_std": 0.000258872884845213,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 4.164843964786502e-05,
+          "delta_kl_mean": 5.316314627056842e-05,
+          "delta_kl_std": 0.00014702648233217748,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 1.5239212170392591e-05,
+          "delta_kl_mean": 2.6570009668507868e-05,
+          "delta_kl_std": 0.00012125864121117476,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L08.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.009855618574752138,
+          "delta_kl_mean": 0.09816713341286917,
+          "delta_kl_std": 0.06408594416391208,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0020565944682817694,
+          "delta_kl_mean": 0.00458801926486013,
+          "delta_kl_std": 0.001325145452152638,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0005188361174433415,
+          "delta_kl_mean": 0.0019817670965649164,
+          "delta_kl_std": 0.0008951737627450493,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00022687380614520858,
+          "delta_kl_mean": 0.00029826917315042205,
+          "delta_kl_std": 0.0001696330987156438,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00017438209884212963,
+          "delta_kl_mean": 0.00010264921969372714,
+          "delta_kl_std": 0.0001240051100356155,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 4.8233267149269676e-05,
+          "delta_kl_mean": -1.798744289748918e-06,
+          "delta_kl_std": 0.00011354108604337437,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L09.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0024816071649217536,
+          "delta_kl_mean": 0.02487435287277949,
+          "delta_kl_std": 0.010735880240820745,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0008842737677043494,
+          "delta_kl_mean": 0.0013176761421931154,
+          "delta_kl_std": 0.0007223100547267085,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00044055977874489505,
+          "delta_kl_mean": 0.0009189421240010955,
+          "delta_kl_std": 0.0003955804828561491,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 7.729329904387905e-05,
+          "delta_kl_mean": 0.00014281224455768202,
+          "delta_kl_std": 0.0003051846990436209,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 2.4099154206688733e-05,
+          "delta_kl_mean": -8.295676174808651e-07,
+          "delta_kl_std": 6.376366717731931e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -2.0236913060162065e-05,
+          "delta_kl_mean": -4.052304954542063e-05,
+          "delta_kl_std": 5.955972630426605e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L09.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0005593807932684908,
+          "delta_kl_mean": -0.03532199662102281,
+          "delta_kl_std": 0.08871207349516524,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.006702110797662059,
+          "delta_kl_mean": 0.016871819509337138,
+          "delta_kl_std": 0.004536744825119133,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.004698025749109602,
+          "delta_kl_mean": 0.008464447818951407,
+          "delta_kl_std": 0.0037995717746854432,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.004039325322573478,
+          "delta_kl_mean": 0.004173895026414217,
+          "delta_kl_std": 0.00040962288676868436,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.0009033901367485608,
+          "delta_kl_mean": 0.0006066090816528131,
+          "delta_kl_std": 0.00011171055969784235,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 0.00012500498185291642,
+          "delta_kl_mean": -1.8633898545169527e-05,
+          "delta_kl_std": 7.28352398625645e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L09.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.004157892769732441,
+          "delta_kl_mean": 0.04655000657746278,
+          "delta_kl_std": 0.02852631352050689,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0009952248715934947,
+          "delta_kl_mean": 0.0027052796976540783,
+          "delta_kl_std": 0.0014268596402426917,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0008162431353348071,
+          "delta_kl_mean": 0.0007759307261705668,
+          "delta_kl_std": 0.0006639779113120208,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00015670975865039738,
+          "delta_kl_mean": -4.851430522975365e-05,
+          "delta_kl_std": 0.00018963245778886914,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 7.530577837662478e-05,
+          "delta_kl_mean": 7.085431228780561e-05,
+          "delta_kl_std": 0.0001196782999349965,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 3.040244735465214e-05,
+          "delta_kl_mean": -1.2146902246945032e-05,
+          "delta_kl_std": 6.520646869687023e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L09.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.008462281986881676,
+          "delta_kl_mean": 0.07803186359118852,
+          "delta_kl_std": 0.0592402825540065,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0011229398546563907,
+          "delta_kl_mean": 0.003974608414217415,
+          "delta_kl_std": 0.0020910965805367027,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0001693881268841485,
+          "delta_kl_mean": 4.206242027055083e-05,
+          "delta_kl_std": 0.0007191598343008845,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00015609495101437387,
+          "delta_kl_mean": 0.00017839077885607626,
+          "delta_kl_std": 0.00018333877890970546,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 7.157544819372252e-05,
+          "delta_kl_mean": 3.3679808934245544e-05,
+          "delta_kl_std": 9.902865071086705e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -6.368083338578745e-06,
+          "delta_kl_mean": -2.625872784331507e-05,
+          "delta_kl_std": 0.00011560475909140452,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L10.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.003301585757720729,
+          "delta_kl_mean": 0.02975947197202598,
+          "delta_kl_std": 0.022516835765132207,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00028118663053243453,
+          "delta_kl_mean": 0.0011546402324795826,
+          "delta_kl_std": 0.0012748459452933095,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00024040609976877514,
+          "delta_kl_mean": 0.000370506377925297,
+          "delta_kl_std": 0.0005018160393035761,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 8.578500906156195e-05,
+          "delta_kl_mean": 0.00011993234522844585,
+          "delta_kl_std": 0.00013037002048282926,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": -2.6737373478843973e-05,
+          "delta_kl_mean": -2.8490263218549923e-05,
+          "delta_kl_std": 0.00010023191732685204,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -7.457863673843157e-09,
+          "delta_kl_mean": 6.255023275890758e-05,
+          "delta_kl_std": 0.00013757682382567008,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L10.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.007995273943404185,
+          "delta_kl_mean": 0.012092443234956323,
+          "delta_kl_std": 0.020899439255551978,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0014915088754245548,
+          "delta_kl_mean": 0.004305136824283431,
+          "delta_kl_std": 0.0009529263008158557,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0008636662920432636,
+          "delta_kl_mean": 0.005048430793329653,
+          "delta_kl_std": 0.0022859451633932696,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0006385203796864108,
+          "delta_kl_mean": 0.00038887898233752854,
+          "delta_kl_std": 0.0004309325004269973,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 7.423743940633554e-05,
+          "delta_kl_mean": -4.772716980219933e-05,
+          "delta_kl_std": 0.00017531885618286695,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 9.042053744709455e-05,
+          "delta_kl_mean": 3.4014686426823385e-05,
+          "delta_kl_std": 9.108360735802837e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L10.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005769606559507326,
+          "delta_kl_mean": 0.05693800119593925,
+          "delta_kl_std": 0.01566008358183367,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0009801758349466116,
+          "delta_kl_mean": 0.002734249532368411,
+          "delta_kl_std": 0.0011742947848853331,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00034375018271763647,
+          "delta_kl_mean": 0.00036915907324934234,
+          "delta_kl_std": 0.0006733931707593373,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 9.72985522138814e-05,
+          "delta_kl_mean": 8.36682849120298e-05,
+          "delta_kl_std": 0.00022513814880582804,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.0001286439532059147,
+          "delta_kl_mean": 3.919232785082685e-05,
+          "delta_kl_std": 0.00010268070878852733,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -3.5331629121962416e-05,
+          "delta_kl_mean": -3.7822230807337155e-05,
+          "delta_kl_std": 7.416198828867251e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L10.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.012069759364235336,
+          "delta_kl_mean": 0.11667715034876398,
+          "delta_kl_std": 0.07289499251063519,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.002187822105131784,
+          "delta_kl_mean": 0.005807122282997025,
+          "delta_kl_std": 0.002172541493685366,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0004732252216059357,
+          "delta_kl_mean": 0.001637193799484975,
+          "delta_kl_std": 0.0006617937130797683,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00018365595231191467,
+          "delta_kl_mean": 0.0001711378689720596,
+          "delta_kl_std": 0.00034088804577254485,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00019858379867418452,
+          "delta_kl_mean": 0.00012480338693087535,
+          "delta_kl_std": 0.00010614964715757593,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 2.2201127903298534e-06,
+          "delta_kl_mean": -3.4931102377941555e-06,
+          "delta_kl_std": 0.00010941809720086642,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L11.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005651669301828227,
+          "delta_kl_mean": 0.017321030819608313,
+          "delta_kl_std": 0.007734561486294825,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00034278205879038903,
+          "delta_kl_mean": 0.0011050268672661533,
+          "delta_kl_std": 0.0011983281196656312,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00025794792734634697,
+          "delta_kl_mean": 0.0008134182873942132,
+          "delta_kl_std": 0.0005749050302306355,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0002131951519471209,
+          "delta_kl_mean": 0.00033115055744344134,
+          "delta_kl_std": 0.00017422749227466848,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 1.466821948337138e-05,
+          "delta_kl_mean": 2.3054408627805312e-05,
+          "delta_kl_std": 8.850315906593165e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 1.3063846562036407e-05,
+          "delta_kl_mean": 2.0365270568405706e-05,
+          "delta_kl_std": 8.12954491867401e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L11.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.009295895418929695,
+          "delta_kl_mean": 0.059318803476564826,
+          "delta_kl_std": 0.06843538341133995,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0024734960390092736,
+          "delta_kl_mean": 0.013806586886664179,
+          "delta_kl_std": 0.0042334692612519985,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.007745142905942859,
+          "delta_kl_mean": 0.015977836515342972,
+          "delta_kl_std": 0.0025820652985593957,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0040969018945479635,
+          "delta_kl_mean": 0.005030885703164359,
+          "delta_kl_std": 0.000849302607232807,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00028924625057397124,
+          "delta_kl_mean": 0.0001501564700283902,
+          "delta_kl_std": 7.828293142482939e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 4.812279754372317e-05,
+          "delta_kl_mean": 4.475711576753497e-05,
+          "delta_kl_std": 6.41493020036303e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L11.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.006608806980203871,
+          "delta_kl_mean": 0.043558372313908716,
+          "delta_kl_std": 0.020349124071171776,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0007463624866593799,
+          "delta_kl_mean": 0.001613885251657711,
+          "delta_kl_std": 0.0012331626360062953,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0002129387878835598,
+          "delta_kl_mean": 0.00015096716721153293,
+          "delta_kl_std": 0.0006338929429312517,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 5.4427489041108945e-05,
+          "delta_kl_mean": 5.09426019583278e-05,
+          "delta_kl_std": 0.00014257388571718967,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 3.7296310081744166e-05,
+          "delta_kl_mean": 6.736427823669715e-05,
+          "delta_kl_std": 7.529585412168114e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 4.310225694641179e-05,
+          "delta_kl_mean": 2.3691378304423405e-05,
+          "delta_kl_std": 9.327203628167003e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L11.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.007229288535616843,
+          "delta_kl_mean": 0.07073000845438339,
+          "delta_kl_std": 0.048265399377931666,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0010618054155962925,
+          "delta_kl_mean": 0.004305612685510248,
+          "delta_kl_std": 0.0011336279067392417,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0007166690024695832,
+          "delta_kl_mean": 0.0012960244891464072,
+          "delta_kl_std": 0.000948062123068373,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 1.6286575899110423e-05,
+          "delta_kl_mean": 0.00014399139543782007,
+          "delta_kl_std": 0.00028267362210559896,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 6.490671972608775e-05,
+          "delta_kl_mean": 6.238100340158508e-06,
+          "delta_kl_std": 3.838299895691806e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 0.00010803414696239355,
+          "delta_kl_mean": 5.542068675757622e-05,
+          "delta_kl_std": 3.567936880115457e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L12.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0021587012450366497,
+          "delta_kl_mean": 0.03380888244565045,
+          "delta_kl_std": 0.022280750189172964,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0003529433980365704,
+          "delta_kl_mean": 5.41555983827424e-05,
+          "delta_kl_std": 0.0013830162161485504,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00016076963318407966,
+          "delta_kl_mean": 0.0005149988010106893,
+          "delta_kl_std": 0.0004043587635792743,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 3.805281712747355e-05,
+          "delta_kl_mean": -2.1953836724321243e-05,
+          "delta_kl_std": 0.00018008406368086948,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": -4.534054827945444e-05,
+          "delta_kl_mean": 7.594244159532174e-06,
+          "delta_kl_std": 6.230733430610847e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 8.099519612153605e-05,
+          "delta_kl_mean": 3.448380034449687e-05,
+          "delta_kl_std": 5.165249606526025e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L12.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005076126036173197,
+          "delta_kl_mean": 0.06338673783420701,
+          "delta_kl_std": 0.03665419306271922,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0014114333271164764,
+          "delta_kl_mean": 0.005934683065260607,
+          "delta_kl_std": 0.002460783625463446,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0025864118238581313,
+          "delta_kl_mean": 0.007774672033092261,
+          "delta_kl_std": 0.0017440880377494264,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0014752861574830883,
+          "delta_kl_mean": 0.002353638376884039,
+          "delta_kl_std": 0.0004223122618645104,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.0001299733174045109,
+          "delta_kl_mean": 2.3718530499719693e-05,
+          "delta_kl_std": 0.00010662587250431945,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 9.032032240403887e-05,
+          "delta_kl_mean": 8.44422107851925e-05,
+          "delta_kl_std": 5.54328440812513e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L12.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.006359291915669835,
+          "delta_kl_mean": 0.037226458507082894,
+          "delta_kl_std": 0.01104780293302712,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.001159208844018017,
+          "delta_kl_mean": 0.0038156923769680994,
+          "delta_kl_std": 0.000995115953232227,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0002903910326468445,
+          "delta_kl_mean": 0.0003822449510980765,
+          "delta_kl_std": 0.0005787894771831077,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 5.508098434484077e-06,
+          "delta_kl_mean": 1.593470893880393e-05,
+          "delta_kl_std": 0.00012020962607032618,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00010170242070921265,
+          "delta_kl_mean": 4.348605459251925e-05,
+          "delta_kl_std": 7.255846206098346e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 5.206521072192993e-07,
+          "delta_kl_mean": 8.037111372345582e-06,
+          "delta_kl_std": 5.0096720685425e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L12.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.007468300131409034,
+          "delta_kl_mean": 0.058891899257403076,
+          "delta_kl_std": 0.05500995647808231,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0012448642726984038,
+          "delta_kl_mean": 0.0028915430909843927,
+          "delta_kl_std": 0.0012626450694780472,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0004611383551842846,
+          "delta_kl_mean": 0.001485434358071025,
+          "delta_kl_std": 0.0007624903227033753,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00015159366417491493,
+          "delta_kl_mean": 0.00015433433052345282,
+          "delta_kl_std": 0.0001645922950634726,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 9.389357133340881e-05,
+          "delta_kl_mean": 7.290765620360213e-05,
+          "delta_kl_std": 5.280616674905217e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -9.727384804036898e-06,
+          "delta_kl_mean": 1.0139242184229098e-05,
+          "delta_kl_std": 6.766335284615679e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L13.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.003522601878072025,
+          "delta_kl_mean": 0.040476337322857894,
+          "delta_kl_std": 0.02587266534858982,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00038969155513876585,
+          "delta_kl_mean": 0.0008228984720575333,
+          "delta_kl_std": 0.0007697014302333795,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 7.810713841635564e-06,
+          "delta_kl_mean": 0.00018834274258548744,
+          "delta_kl_std": 0.0008035046925710714,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": -2.7020772298172457e-05,
+          "delta_kl_mean": -5.547331023837362e-05,
+          "delta_kl_std": 0.00023116021496917682,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 2.362278316486721e-06,
+          "delta_kl_mean": 7.809658251695399e-06,
+          "delta_kl_std": 8.67959875158514e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 8.306801610445669e-05,
+          "delta_kl_mean": 3.8642810547464e-05,
+          "delta_kl_std": 5.433433134027095e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L13.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005420271718723446,
+          "delta_kl_mean": 0.03339909592448556,
+          "delta_kl_std": 0.034391905716698506,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0011448580498569644,
+          "delta_kl_mean": 0.0038325170442855307,
+          "delta_kl_std": 0.0031503054054907134,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.004038758058818301,
+          "delta_kl_mean": 0.00953620992134801,
+          "delta_kl_std": 0.0017769804937648659,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.001703383519386148,
+          "delta_kl_mean": 0.0022410379608006096,
+          "delta_kl_std": 0.0007376798722726018,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00032802014989470607,
+          "delta_kl_mean": 0.00018489695147757773,
+          "delta_kl_std": 7.407885126749995e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -5.399772964731486e-05,
+          "delta_kl_mean": -0.00010269736249331212,
+          "delta_kl_std": 5.8578472143811095e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L13.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0048463549665225675,
+          "delta_kl_mean": 0.026387693828385152,
+          "delta_kl_std": 0.006682461460519224,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0007858910285598875,
+          "delta_kl_mean": 0.002265070427576933,
+          "delta_kl_std": 0.0009733388278718685,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0001271155572706295,
+          "delta_kl_mean": 0.0005845420812698159,
+          "delta_kl_std": 0.0005583656982055551,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 1.2079408557991167e-05,
+          "delta_kl_mean": 1.8498535292587855e-05,
+          "delta_kl_std": 0.00018910131922732562,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 4.976679036575171e-05,
+          "delta_kl_mean": 2.4054591832564263e-05,
+          "delta_kl_std": 9.356655141336104e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 3.378458852756894e-05,
+          "delta_kl_mean": 1.136133085867115e-05,
+          "delta_kl_std": 4.950846103017552e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L13.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.008572799252857782,
+          "delta_kl_mean": 0.013741833785091761,
+          "delta_kl_std": 0.029573186664904758,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0012101404594652282,
+          "delta_kl_mean": 0.0029424650053824055,
+          "delta_kl_std": 0.0009866761362062148,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0001998190073440459,
+          "delta_kl_mean": 0.0012441714488166528,
+          "delta_kl_std": 0.0005900857695415976,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 8.613459642099752e-05,
+          "delta_kl_mean": 1.541591401440492e-05,
+          "delta_kl_std": 0.00018614381625829823,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00010781507221720166,
+          "delta_kl_mean": 5.272787564114577e-06,
+          "delta_kl_std": 0.00013103882646891147,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -8.731293888050717e-06,
+          "delta_kl_mean": -1.3371478886373567e-05,
+          "delta_kl_std": 9.31464558892586e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L14.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0013818202480193192,
+          "delta_kl_mean": 0.004799378058078372,
+          "delta_kl_std": 0.02682787170863783,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0007698859870142322,
+          "delta_kl_mean": 0.0013691988789120476,
+          "delta_kl_std": 0.0005582085360907068,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00012603276868951296,
+          "delta_kl_mean": 0.000180605526754989,
+          "delta_kl_std": 0.0006975756383860824,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 3.0457915215678644e-05,
+          "delta_kl_mean": -5.112907324415937e-05,
+          "delta_kl_std": 0.00023464257773930133,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 4.991548152265268e-05,
+          "delta_kl_mean": 4.2640162428853664e-05,
+          "delta_kl_std": 7.783936393999728e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 1.7502673793634571e-06,
+          "delta_kl_mean": -1.2587851963988337e-05,
+          "delta_kl_std": 6.678187923848016e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L14.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005234821684083159,
+          "delta_kl_mean": 0.007671662148375863,
+          "delta_kl_std": 0.0341780944725839,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0015058587373526638,
+          "delta_kl_mean": 0.006085308255920893,
+          "delta_kl_std": 0.002335227404344181,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.006591918065284558,
+          "delta_kl_mean": 0.019093521576618755,
+          "delta_kl_std": 0.00770769167619205,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0033539868053686084,
+          "delta_kl_mean": 0.004739701933612573,
+          "delta_kl_std": 0.0004419368281377599,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.000296812719380507,
+          "delta_kl_mean": 0.00023675995390909583,
+          "delta_kl_std": 0.00012287403534889675,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 3.512094447338798e-05,
+          "delta_kl_mean": -7.390746057492372e-05,
+          "delta_kl_std": 7.002108014784126e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L14.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.007928143615014177,
+          "delta_kl_mean": 0.01939169025250717,
+          "delta_kl_std": 0.016003503582515916,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0011180959722046774,
+          "delta_kl_mean": 0.00370477169810385,
+          "delta_kl_std": 0.0008820219780747089,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0002259094111497495,
+          "delta_kl_mean": 0.0005259026836090426,
+          "delta_kl_std": 0.0010107584032910488,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00011970756806702065,
+          "delta_kl_mean": 8.286563688679715e-05,
+          "delta_kl_std": 0.0001538855464805416,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 1.445893318424707e-05,
+          "delta_kl_mean": -7.498175573088256e-06,
+          "delta_kl_std": 5.6264340509862625e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -3.220958094445059e-05,
+          "delta_kl_mean": -2.5381918250968257e-05,
+          "delta_kl_std": 4.128517722416251e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L14.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.008158989782324065,
+          "delta_kl_mean": 0.04786376926031981,
+          "delta_kl_std": 0.029621557887912882,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0012833035003870785,
+          "delta_kl_mean": 0.003260018968570498,
+          "delta_kl_std": 0.0007661923259711661,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0005886487131127882,
+          "delta_kl_mean": 0.001443776515979808,
+          "delta_kl_std": 0.0005695177516371904,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00020512108229471526,
+          "delta_kl_mean": 0.0003078239073181202,
+          "delta_kl_std": 0.00020848464666882867,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 8.191391170202234e-05,
+          "delta_kl_mean": -8.168043787222431e-06,
+          "delta_kl_std": 6.285344054089547e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -1.5726770007801205e-06,
+          "delta_kl_mean": 1.3830879009451728e-05,
+          "delta_kl_std": 6.187248328380446e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L15.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0029394475129576048,
+          "delta_kl_mean": 0.020733081234049065,
+          "delta_kl_std": 0.02552437439006865,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0006396973237963316,
+          "delta_kl_mean": 0.001212362281956286,
+          "delta_kl_std": 0.0010807585936820992,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00016438250201424032,
+          "delta_kl_mean": 0.000582870747803014,
+          "delta_kl_std": 0.0003456663436721424,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 6.347387766907076e-05,
+          "delta_kl_mean": 7.468864015819669e-05,
+          "delta_kl_std": 0.00018834344133220355,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 3.763191394673404e-05,
+          "delta_kl_mean": 2.5536673929167213e-05,
+          "delta_kl_std": 5.9303542950646036e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 6.848323147086444e-05,
+          "delta_kl_mean": 5.677358574167495e-05,
+          "delta_kl_std": 4.022788975338133e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L15.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.00545393057233079,
+          "delta_kl_mean": -0.026537053862391802,
+          "delta_kl_std": 0.05303720758658731,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.002947074110789996,
+          "delta_kl_mean": 0.0034951228404441342,
+          "delta_kl_std": 0.002947552259677558,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0034170770691753366,
+          "delta_kl_mean": 0.008197343098919178,
+          "delta_kl_std": 0.009005381905904195,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0037145451483255876,
+          "delta_kl_mean": 0.004010186387719414,
+          "delta_kl_std": 0.0005993415785760224,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00035846128491716367,
+          "delta_kl_mean": 0.0003140766304696409,
+          "delta_kl_std": 9.306822227679765e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 4.85982363524623e-05,
+          "delta_kl_mean": -9.015462379939016e-05,
+          "delta_kl_std": 7.44384385892065e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L15.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.00707486158242325,
+          "delta_kl_mean": 0.023450814274923504,
+          "delta_kl_std": 0.014772707812200187,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0009221075100866311,
+          "delta_kl_mean": 0.0039018791820762994,
+          "delta_kl_std": 0.0007700805849237802,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00013833917597287637,
+          "delta_kl_mean": 0.0008547880695013079,
+          "delta_kl_std": 0.00043197364746633217,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00012945779257855783,
+          "delta_kl_mean": 0.0002621571066355081,
+          "delta_kl_std": 0.00014575952850990993,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 4.1695517412274063e-05,
+          "delta_kl_mean": 3.011434685843076e-05,
+          "delta_kl_std": 2.8107237848844624e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 3.304998895641009e-05,
+          "delta_kl_mean": 4.298800924831125e-05,
+          "delta_kl_std": 3.527485944967635e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L15.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.008661449946033392,
+          "delta_kl_mean": 0.057456325670432906,
+          "delta_kl_std": 0.05838066995356348,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00137832926864849,
+          "delta_kl_mean": 0.0032192779593861616,
+          "delta_kl_std": 0.001384957012440433,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0007278241020493292,
+          "delta_kl_mean": 0.0014508077683599097,
+          "delta_kl_std": 0.0007102511113891619,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0002115693376677219,
+          "delta_kl_mean": 0.00021373740279499078,
+          "delta_kl_std": 0.0002672772142584063,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 6.590560734094641e-05,
+          "delta_kl_mean": 1.905112787225409e-05,
+          "delta_kl_std": 5.757645167971015e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 1.0359904866294456e-05,
+          "delta_kl_mean": 9.63215786737933e-06,
+          "delta_kl_std": 4.159333383577931e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L16.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.003012913063474426,
+          "delta_kl_mean": 0.00346062197654938,
+          "delta_kl_std": 0.01075054251671466,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0005039959009791317,
+          "delta_kl_mean": 0.0002735013648401413,
+          "delta_kl_std": 0.0009723523320692198,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00020463492280693718,
+          "delta_kl_mean": 0.0006896416462761198,
+          "delta_kl_std": 0.0005622004986641159,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 9.531289601258375e-05,
+          "delta_kl_mean": 0.00012276106070679678,
+          "delta_kl_std": 8.846974760846935e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 3.194902183255299e-05,
+          "delta_kl_mean": 9.389697981008983e-08,
+          "delta_kl_std": 4.123634224247795e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 2.7755371869359058e-05,
+          "delta_kl_mean": 1.5954363327345928e-05,
+          "delta_kl_std": 3.8137201359193565e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L16.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.006781049254819191,
+          "delta_kl_mean": 0.029219530253349793,
+          "delta_kl_std": 0.0126623938542142,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.002284773866685144,
+          "delta_kl_mean": 0.006559500144840101,
+          "delta_kl_std": 0.004136981979095025,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.005288996654521691,
+          "delta_kl_mean": 0.010850551245936202,
+          "delta_kl_std": 0.002768867495047484,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.001602418961063501,
+          "delta_kl_mean": 0.002877299341565236,
+          "delta_kl_std": 0.0006418034987656976,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00041376460682261695,
+          "delta_kl_mean": 0.0001864672941406088,
+          "delta_kl_std": 4.993770770219366e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 0.0001521450799697871,
+          "delta_kl_mean": 3.3948893220922256e-05,
+          "delta_kl_std": 5.398354608771351e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L16.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.008478982474214289,
+          "delta_kl_mean": 0.031234077723261706,
+          "delta_kl_std": 0.005714589750402364,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0011819240983979712,
+          "delta_kl_mean": 0.0027016963543896617,
+          "delta_kl_std": 0.0011082860835565313,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0003327032221610571,
+          "delta_kl_mean": 0.0017628749561216586,
+          "delta_kl_std": 0.0005018889896249643,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00025013162010688317,
+          "delta_kl_mean": 0.00023407377266231315,
+          "delta_kl_std": 0.00011019983207564769,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 6.790431480370451e-05,
+          "delta_kl_mean": 4.099934582187922e-05,
+          "delta_kl_std": 5.75690596677321e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 3.713969494471836e-05,
+          "delta_kl_mean": 3.974326831158447e-05,
+          "delta_kl_std": 4.6468271144770756e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L16.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.010490047850100728,
+          "delta_kl_mean": 0.038749031919188555,
+          "delta_kl_std": 0.02322180260346324,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0013968918913154216,
+          "delta_kl_mean": 0.004781009103166975,
+          "delta_kl_std": 0.0014931632196510298,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0007612949941864372,
+          "delta_kl_mean": 0.0008223837338031034,
+          "delta_kl_std": 0.0007900524891735032,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00019270606987170646,
+          "delta_kl_mean": 0.00010593970718621583,
+          "delta_kl_std": 0.0001079175938008455,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 6.254304306012315e-05,
+          "delta_kl_mean": -1.4974433543635788e-05,
+          "delta_kl_std": 8.974361894756975e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -5.79643808851088e-05,
+          "delta_kl_mean": -5.2998331876131147e-05,
+          "delta_kl_std": 4.408732456948762e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L17.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0037137139461140695,
+          "delta_kl_mean": 0.014507587238024665,
+          "delta_kl_std": 0.007175768982537751,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0007058168786012453,
+          "delta_kl_mean": 0.001314704019652781,
+          "delta_kl_std": 0.0011927385597827835,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00013429235270064066,
+          "delta_kl_mean": 0.0004556897011670164,
+          "delta_kl_std": 0.0004185983968248784,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00014681550414680222,
+          "delta_kl_mean": 0.00015062633660582758,
+          "delta_kl_std": 0.00016913529759526196,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 6.505913981474931e-05,
+          "delta_kl_mean": 6.039832734146874e-05,
+          "delta_kl_std": 4.3718119104866077e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 1.3185036846635745e-05,
+          "delta_kl_mean": 1.2062538236758298e-05,
+          "delta_kl_std": 5.217713923011849e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L17.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.006483116574068318,
+          "delta_kl_mean": 0.034177591228531735,
+          "delta_kl_std": 0.04842827913442707,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0033369651637818604,
+          "delta_kl_mean": 0.010113282733663322,
+          "delta_kl_std": 0.004419436183571381,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.003506165445724879,
+          "delta_kl_mean": 0.010450170481921641,
+          "delta_kl_std": 0.00311340967077976,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.002175693754343469,
+          "delta_kl_mean": 0.0034047675329030194,
+          "delta_kl_std": 0.0008584280955221364,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00027030700579183664,
+          "delta_kl_mean": 0.0001263285705770565,
+          "delta_kl_std": 6.345754662457797e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 0.00010852403538200162,
+          "delta_kl_mean": 7.870881479116968e-05,
+          "delta_kl_std": 5.4052668238110656e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L17.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005466351644268036,
+          "delta_kl_mean": 0.031496152849840565,
+          "delta_kl_std": 0.015564460209730673,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00135761272173128,
+          "delta_kl_mean": 0.0026433927463121853,
+          "delta_kl_std": 0.0006455802583210277,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": -7.638763472482546e-05,
+          "delta_kl_mean": -0.0006943629109614751,
+          "delta_kl_std": 0.0009050236703704439,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00010202916836110631,
+          "delta_kl_mean": 4.604691093312391e-05,
+          "delta_kl_std": 8.04315406880452e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": -1.193258186704682e-07,
+          "delta_kl_mean": -2.4355655738159294e-06,
+          "delta_kl_std": 7.003118885415616e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 3.0213204064100108e-05,
+          "delta_kl_mean": -4.652098052473132e-06,
+          "delta_kl_std": 3.087323481287423e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L17.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.009588250083774175,
+          "delta_kl_mean": 0.057014368161311446,
+          "delta_kl_std": 0.025882598079062465,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.001318202573416416,
+          "delta_kl_mean": 0.0031629875229484006,
+          "delta_kl_std": 0.0012172151560676367,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00043205594969866756,
+          "delta_kl_mean": 0.001592532120725165,
+          "delta_kl_std": 0.0007832250906126961,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0001336952574907957,
+          "delta_kl_mean": 0.00027092545496287075,
+          "delta_kl_std": 8.682977913494698e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 4.886905002689235e-05,
+          "delta_kl_mean": -4.447534050380959e-05,
+          "delta_kl_std": 6.125954691079159e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -9.260802208393981e-06,
+          "delta_kl_mean": -2.4476136378616246e-05,
+          "delta_kl_std": 3.742456762107259e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L18.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0016715203795148459,
+          "delta_kl_mean": 0.0021385951359134438,
+          "delta_kl_std": 0.014060460982354205,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00028508522876430353,
+          "delta_kl_mean": 0.0007934369882413978,
+          "delta_kl_std": 0.0008436380232411879,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00010521973566109122,
+          "delta_kl_mean": 0.0002982308059377289,
+          "delta_kl_std": 0.0002670369521599257,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 6.711517960446278e-05,
+          "delta_kl_mean": 5.787971997606433e-05,
+          "delta_kl_std": 0.00010509199656708871,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": -9.453774430775996e-06,
+          "delta_kl_mean": 9.136206291994719e-06,
+          "delta_kl_std": 2.748605848221483e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -2.8320305042142668e-05,
+          "delta_kl_mean": -2.2822112720805677e-05,
+          "delta_kl_std": 3.886754011057064e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L18.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.006779905754566662,
+          "delta_kl_mean": -0.017054721232383475,
+          "delta_kl_std": 0.07941008570692791,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0022687902664975113,
+          "delta_kl_mean": 0.0037357654433446113,
+          "delta_kl_std": 0.003053172944288692,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0022273375957709146,
+          "delta_kl_mean": 0.004030707045544747,
+          "delta_kl_std": 0.0018034780550944924,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0015450195133511202,
+          "delta_kl_mean": 0.0012895774819095232,
+          "delta_kl_std": 0.00022994051777003985,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 5.826595824717784e-05,
+          "delta_kl_mean": 9.875392262711851e-06,
+          "delta_kl_std": 4.0092391992399317e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 8.497909366908529e-05,
+          "delta_kl_mean": 1.7591702609795473e-05,
+          "delta_kl_std": 4.7180667485477696e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L18.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005638664185942596,
+          "delta_kl_mean": 0.02240613933182884,
+          "delta_kl_std": 0.005626657206396674,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0008436563777084599,
+          "delta_kl_mean": 0.002564211890378189,
+          "delta_kl_std": 0.0006167315530874148,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00017435646243577074,
+          "delta_kl_mean": 0.00048794229592278963,
+          "delta_kl_std": 0.0005455696972873732,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 8.419508575112367e-05,
+          "delta_kl_mean": 4.3201294180481904e-05,
+          "delta_kl_std": 0.00014736138183480172,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 3.4443677229129e-05,
+          "delta_kl_mean": -1.4569863443967233e-06,
+          "delta_kl_std": 5.7307551693709195e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -7.935633058078762e-06,
+          "delta_kl_mean": -7.525941367030747e-06,
+          "delta_kl_std": 3.507890038921072e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L18.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0072745976210340235,
+          "delta_kl_mean": 0.05573791597595664,
+          "delta_kl_std": 0.023823329306401807,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.001242533224186007,
+          "delta_kl_mean": 0.0026981859510711716,
+          "delta_kl_std": 0.00173588135785163,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00030576262189729864,
+          "delta_kl_mean": 0.0005585805240760052,
+          "delta_kl_std": 0.0003940200520917275,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0003581932679416061,
+          "delta_kl_mean": 0.0003150349848413016,
+          "delta_kl_std": 0.0001494549067269843,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 4.2382573102572874e-05,
+          "delta_kl_mean": -2.4970870315737474e-07,
+          "delta_kl_std": 7.501917356156723e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 4.6507703943335366e-05,
+          "delta_kl_mean": 2.18427123252452e-05,
+          "delta_kl_std": 3.734109625541455e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L19.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0019429821888838766,
+          "delta_kl_mean": 0.012949412898001196,
+          "delta_kl_std": 0.01671777281225669,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00039814970477000666,
+          "delta_kl_mean": 0.0007912999425057957,
+          "delta_kl_std": 0.0009595851887312535,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": -2.580560663695275e-05,
+          "delta_kl_mean": 2.4358934030036406e-05,
+          "delta_kl_std": 0.0002588326773395322,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 2.6185957683971806e-05,
+          "delta_kl_mean": 3.704934561659688e-05,
+          "delta_kl_std": 8.104297931455542e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 5.085750292706248e-05,
+          "delta_kl_mean": 3.826950029456387e-05,
+          "delta_kl_std": 4.400609028560716e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -1.7185714587433787e-05,
+          "delta_kl_mean": -2.2989947199530188e-05,
+          "delta_kl_std": 2.5388770766999526e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L19.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005766288509350251,
+          "delta_kl_mean": 0.024797333067579797,
+          "delta_kl_std": 0.015613534486580712,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0012638473324295407,
+          "delta_kl_mean": 0.0035117305123328266,
+          "delta_kl_std": 0.0016519342166001134,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.002538782177549423,
+          "delta_kl_mean": 0.005958859668999094,
+          "delta_kl_std": 0.0023763494796533364,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0008777029236973211,
+          "delta_kl_mean": 0.0008122205519402371,
+          "delta_kl_std": 0.0002160104716317783,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00014178470898698614,
+          "delta_kl_mean": 7.242658769553452e-05,
+          "delta_kl_std": 5.673394754922507e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 5.165409599000581e-05,
+          "delta_kl_mean": 3.334575761491956e-05,
+          "delta_kl_std": 2.5443469039563533e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L19.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005408108059611831,
+          "delta_kl_mean": 0.026253298697000854,
+          "delta_kl_std": 0.017828614193422056,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0018100635979765162,
+          "delta_kl_mean": 0.003235895379664019,
+          "delta_kl_std": 0.0005359114980576652,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0003013130739870362,
+          "delta_kl_mean": 0.0007116335461449649,
+          "delta_kl_std": 0.0005694624336501506,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0001512809000173837,
+          "delta_kl_mean": 0.00010484043997644214,
+          "delta_kl_std": 9.784559700606664e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 7.823718491421772e-05,
+          "delta_kl_mean": 3.8839913522305746e-05,
+          "delta_kl_std": 3.7665015280443034e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -2.209112441435568e-05,
+          "delta_kl_mean": -1.3674734427046418e-05,
+          "delta_kl_std": 2.131273056271368e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L19.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.007558270633395439,
+          "delta_kl_mean": 0.0308393022356844,
+          "delta_kl_std": 0.020142536019541288,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.002160465728968608,
+          "delta_kl_mean": 0.0033803791001635773,
+          "delta_kl_std": 0.001540866484660413,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0004267990880464645,
+          "delta_kl_mean": 0.0011212638927985932,
+          "delta_kl_std": 0.00039120950039747286,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00018567843171507503,
+          "delta_kl_mean": 0.0001229377971454093,
+          "delta_kl_std": 0.00014257215973731934,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00011879537811729235,
+          "delta_kl_mean": 3.5339616146211724e-05,
+          "delta_kl_std": 5.0783328392503354e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 6.482747992461735e-06,
+          "delta_kl_mean": -5.155404675060023e-06,
+          "delta_kl_std": 1.6530266960576877e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L20.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0018429192163610802,
+          "delta_kl_mean": 0.00867904618178526,
+          "delta_kl_std": 0.007538900887728746,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0003864851398785035,
+          "delta_kl_mean": 0.0010648644069539259,
+          "delta_kl_std": 0.0006583019285506677,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 5.290095757179425e-05,
+          "delta_kl_mean": 0.000276791017396943,
+          "delta_kl_std": 0.00024039363255736176,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 1.1149506182001057e-05,
+          "delta_kl_mean": -2.1382297807075786e-05,
+          "delta_kl_std": 0.00010650512499531047,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 2.822008999911474e-05,
+          "delta_kl_mean": 1.6600004181571644e-05,
+          "delta_kl_std": 2.9916815721674398e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -2.4102417022012212e-05,
+          "delta_kl_mean": -1.9337528682007076e-05,
+          "delta_kl_std": 1.729917399205449e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L20.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": -0.003132772818571883,
+          "delta_kl_mean": 0.2530718412639924,
+          "delta_kl_std": 0.30777265674194976,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0032830583268479707,
+          "delta_kl_mean": 0.01639765677090555,
+          "delta_kl_std": 0.00436767177089803,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.004661677053830027,
+          "delta_kl_mean": 0.025845980357273108,
+          "delta_kl_std": 0.008672210137884774,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.000777051129532233,
+          "delta_kl_mean": 0.0016631547758539644,
+          "delta_kl_std": 0.00031799349617703027,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.0003098266914792758,
+          "delta_kl_mean": 0.00012466450766246046,
+          "delta_kl_std": 8.032726879264308e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 0.00011248416098913472,
+          "delta_kl_mean": 4.5742568508052846e-05,
+          "delta_kl_std": 2.0605926033334883e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L20.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.007156888993487903,
+          "delta_kl_mean": 0.017525272469381334,
+          "delta_kl_std": 0.0025058206743879133,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0007774897451391372,
+          "delta_kl_mean": 0.0019843004796861567,
+          "delta_kl_std": 0.0005192802708122617,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0003733583675917945,
+          "delta_kl_mean": 0.0006881831241143345,
+          "delta_kl_std": 0.00014951318856940213,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00012828923856524066,
+          "delta_kl_mean": 0.0001620313722571093,
+          "delta_kl_std": 4.693634931518256e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 4.3589348667216754e-05,
+          "delta_kl_mean": -3.8772947969732945e-06,
+          "delta_kl_std": 2.4539094135982456e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 2.8150638643711923e-05,
+          "delta_kl_mean": 9.197007522409413e-06,
+          "delta_kl_std": 1.795896211400369e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L20.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005201415232549286,
+          "delta_kl_mean": 0.03480955538861561,
+          "delta_kl_std": 0.015759029109606127,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.001037421464220839,
+          "delta_kl_mean": 0.0036500889228935386,
+          "delta_kl_std": 0.0007382823397292648,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0004955363529984408,
+          "delta_kl_mean": 0.0007427110312140604,
+          "delta_kl_std": 0.0002572201399560224,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 2.7657021292273876e-05,
+          "delta_kl_mean": 5.1169546060665216e-05,
+          "delta_kl_std": 0.0001340237616538377,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 8.073836594148232e-05,
+          "delta_kl_mean": 3.901761883682217e-05,
+          "delta_kl_std": 4.2772677887584916e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 3.937146064707242e-05,
+          "delta_kl_mean": 3.31834726079293e-05,
+          "delta_kl_std": 2.6008537786837133e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L21.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0025850488992730306,
+          "delta_kl_mean": 0.011246189272043938,
+          "delta_kl_std": 0.0055438072071663114,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00012552050667891113,
+          "delta_kl_mean": 0.0006906068496923151,
+          "delta_kl_std": 0.0005554775245240294,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00011803980330450659,
+          "delta_kl_mean": 0.0001320632744511315,
+          "delta_kl_std": 0.0002443640451618557,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": -1.7423900108295975e-05,
+          "delta_kl_mean": -1.6934219256175198e-05,
+          "delta_kl_std": 4.684444147025135e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 2.1017192046446365e-06,
+          "delta_kl_mean": 1.6817022825090964e-06,
+          "delta_kl_std": 3.2861022936681115e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -5.663315222073639e-06,
+          "delta_kl_mean": 4.1487416432744507e-07,
+          "delta_kl_std": 1.3168332873008752e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L21.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.00712422774567513,
+          "delta_kl_mean": 0.09335602413524277,
+          "delta_kl_std": 0.06131687425768354,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.003012092698471025,
+          "delta_kl_mean": 0.007630249068417741,
+          "delta_kl_std": 0.0019641014625590347,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.004595427918643896,
+          "delta_kl_mean": 0.006698704607792033,
+          "delta_kl_std": 0.0010297553081125492,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0012195755892368682,
+          "delta_kl_mean": 0.0010725253781454882,
+          "delta_kl_std": 0.000326845838729483,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.0003940506764521373,
+          "delta_kl_mean": 0.00021604760966463087,
+          "delta_kl_std": 4.922947328977378e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 0.0001224529941294128,
+          "delta_kl_mean": 3.3132615271602405e-05,
+          "delta_kl_std": 4.084379658017119e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L21.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0028059803029542307,
+          "delta_kl_mean": 0.019638374054536757,
+          "delta_kl_std": 0.00777530846767155,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0009467277825170456,
+          "delta_kl_mean": 0.002356883360551832,
+          "delta_kl_std": 0.000659782788027544,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00037773473521481027,
+          "delta_kl_mean": 0.0006614333621334585,
+          "delta_kl_std": 0.0002246839209737003,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 5.7381269169723415e-05,
+          "delta_kl_mean": 9.737836737786507e-05,
+          "delta_kl_std": 5.957910438698966e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 9.07892355820894e-05,
+          "delta_kl_mean": 2.2873159758346034e-05,
+          "delta_kl_std": 2.274581926491442e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 2.2526943322373483e-05,
+          "delta_kl_mean": 1.1874125443784905e-05,
+          "delta_kl_std": 1.4004582226628123e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L21.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0045009210545529504,
+          "delta_kl_mean": 0.020679925951673422,
+          "delta_kl_std": 0.004911949925258647,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0033043430697533294,
+          "delta_kl_mean": 0.002806402668211227,
+          "delta_kl_std": 0.0006906441712908763,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00043970025995725137,
+          "delta_kl_mean": 0.000414232180826186,
+          "delta_kl_std": 0.0001557559719974753,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00013489970247301808,
+          "delta_kl_mean": 0.00014852196568093407,
+          "delta_kl_std": 8.392258274093835e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 9.4331254707411e-05,
+          "delta_kl_mean": 4.076876450887163e-05,
+          "delta_kl_std": 1.6952388866540625e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 3.6106780826827833e-05,
+          "delta_kl_mean": 1.689949061972821e-05,
+          "delta_kl_std": 1.3933163566890084e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L22.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0012734652963901291,
+          "delta_kl_mean": 0.0031233497495642693,
+          "delta_kl_std": 0.004625145671397787,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00022415494872209119,
+          "delta_kl_mean": 0.000687617899618772,
+          "delta_kl_std": 0.00023161559872040093,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 4.7224124971823045e-05,
+          "delta_kl_mean": -4.465108143779069e-05,
+          "delta_kl_std": 0.00020619492571540362,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 1.954845902042701e-05,
+          "delta_kl_mean": 2.268640431898612e-05,
+          "delta_kl_std": 5.166495734793297e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 1.8604107033567963e-05,
+          "delta_kl_mean": -4.726538083216434e-06,
+          "delta_kl_std": 1.9065936778284858e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -1.76760691235206e-05,
+          "delta_kl_mean": -1.0948342099086653e-05,
+          "delta_kl_std": 1.954802346434876e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L22.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0036459006405529376,
+          "delta_kl_mean": 0.03501730405690032,
+          "delta_kl_std": 0.03853760902124003,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.002398590188571803,
+          "delta_kl_mean": 0.0097223391077269,
+          "delta_kl_std": 0.002618236130079265,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0011740080422320415,
+          "delta_kl_mean": 0.003595477955111777,
+          "delta_kl_std": 0.0016020197831736595,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0004585658583356328,
+          "delta_kl_mean": 0.0006144252603005106,
+          "delta_kl_std": 0.00020434412475536776,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00033644334078999916,
+          "delta_kl_mean": 0.00023342691655958098,
+          "delta_kl_std": 6.405630328529396e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 0.00012066217461639828,
+          "delta_kl_mean": 5.962487395747205e-05,
+          "delta_kl_std": 2.3972700056673177e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L22.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0032819613217142246,
+          "delta_kl_mean": 0.017096261241685375,
+          "delta_kl_std": 0.0034496721505126453,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0009525150847225355,
+          "delta_kl_mean": 0.0029096591121581723,
+          "delta_kl_std": 0.000643724925086828,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00024635467827609225,
+          "delta_kl_mean": 0.0004870029328389173,
+          "delta_kl_std": 0.00031042517364020413,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 7.48881380113059e-05,
+          "delta_kl_mean": 3.269006976564542e-05,
+          "delta_kl_std": 5.819689674219242e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 2.562195674415957e-05,
+          "delta_kl_mean": 8.404430617394766e-07,
+          "delta_kl_std": 1.760351107998171e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -1.3932221562762415e-05,
+          "delta_kl_mean": -6.810589242846733e-06,
+          "delta_kl_std": 1.695359323190427e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L22.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.004385697643544795,
+          "delta_kl_mean": 0.022866942971682618,
+          "delta_kl_std": 0.004655013286286946,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.000929072688635027,
+          "delta_kl_mean": 0.004321486005452143,
+          "delta_kl_std": 0.0010534816059153168,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0001947294815078382,
+          "delta_kl_mean": 0.00025065167500243346,
+          "delta_kl_std": 0.0004302584549998096,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 9.690794660430213e-05,
+          "delta_kl_mean": -4.300056981288092e-06,
+          "delta_kl_std": 0.00010401660501303093,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 4.3830330886909796e-05,
+          "delta_kl_mean": 1.944983043486689e-05,
+          "delta_kl_std": 3.4879472082296366e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 1.2005762154335131e-05,
+          "delta_kl_mean": 2.1129324012604718e-06,
+          "delta_kl_std": 2.1568872790971885e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L23.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.000848783309392101,
+          "delta_kl_mean": 0.004547517786743889,
+          "delta_kl_std": 0.00600038314076141,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0002591449144648539,
+          "delta_kl_mean": 0.0002916023892624493,
+          "delta_kl_std": 0.000365457329506884,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 4.078985309324823e-06,
+          "delta_kl_mean": 0.00014356769191671212,
+          "delta_kl_std": 0.0001549166574475405,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": -5.304405533090861e-06,
+          "delta_kl_mean": -3.062108875719386e-05,
+          "delta_kl_std": 4.7106085545886306e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": -1.4864454521118509e-05,
+          "delta_kl_mean": -7.245238990553031e-06,
+          "delta_kl_std": 1.2973698956847008e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 1.1507017521561469e-05,
+          "delta_kl_mean": 3.3805048719543406e-06,
+          "delta_kl_std": 9.368581407134984e-06,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L23.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005511723189293327,
+          "delta_kl_mean": 0.03192943585117075,
+          "delta_kl_std": 0.011644985051043066,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.006128974440976445,
+          "delta_kl_mean": 0.00944665742570122,
+          "delta_kl_std": 0.0030105275986599114,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0045185382764709875,
+          "delta_kl_mean": 0.007273221227776473,
+          "delta_kl_std": 0.00047240892881863307,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0020372371170178233,
+          "delta_kl_mean": 0.00180009167863535,
+          "delta_kl_std": 0.00015869943328244868,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.0002922564307965142,
+          "delta_kl_mean": 0.00018055321883595906,
+          "delta_kl_std": 4.878550353390584e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 0.00011884571869703875,
+          "delta_kl_mean": 2.45535212731897e-05,
+          "delta_kl_std": 3.1790201582120305e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L23.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0026472129896356056,
+          "delta_kl_mean": 0.012122698543358394,
+          "delta_kl_std": 0.0036161060497603746,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0007592123857574767,
+          "delta_kl_mean": 0.0018136886586658145,
+          "delta_kl_std": 0.0005662970542304493,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00016394342029081577,
+          "delta_kl_mean": 0.0004825168093511639,
+          "delta_kl_std": 0.00021301650942670553,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00013493419509244542,
+          "delta_kl_mean": 9.566828763733312e-05,
+          "delta_kl_std": 5.725782193521422e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 4.987679385487498e-05,
+          "delta_kl_mean": 2.9763319499550385e-05,
+          "delta_kl_std": 2.1881568247870494e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 1.973910066040141e-05,
+          "delta_kl_mean": 5.068636739686611e-06,
+          "delta_kl_std": 1.0851713882474065e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L23.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.004234977947768365,
+          "delta_kl_mean": 0.02183241724152256,
+          "delta_kl_std": 0.009326393067327361,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0009897922840286372,
+          "delta_kl_mean": 0.003186427603019647,
+          "delta_kl_std": 0.0009462964154377967,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00036422015401745,
+          "delta_kl_mean": 0.0005150638868484177,
+          "delta_kl_std": 0.00013195652476707907,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00019078566997748903,
+          "delta_kl_mean": 0.00017532744041606708,
+          "delta_kl_std": 5.119198629813098e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 9.652806167409489e-06,
+          "delta_kl_mean": -2.664473260100106e-05,
+          "delta_kl_std": 3.873811572645925e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 9.361483367900658e-06,
+          "delta_kl_mean": 1.5136282590608478e-06,
+          "delta_kl_std": 1.7037193776005936e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L24.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0007129927417982712,
+          "delta_kl_mean": 0.00026447280061561024,
+          "delta_kl_std": 0.0023846288736259205,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00014925003051755037,
+          "delta_kl_mean": 0.00011893802432602976,
+          "delta_kl_std": 0.00010436875385345588,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 2.988319359684133e-05,
+          "delta_kl_mean": 8.614617650226902e-05,
+          "delta_kl_std": 0.00015010121729928564,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 3.823320420487386e-05,
+          "delta_kl_mean": 3.8533122392548806e-05,
+          "delta_kl_std": 3.2885166677208996e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 7.618207735746174e-06,
+          "delta_kl_mean": 7.2253488126198466e-06,
+          "delta_kl_std": 2.048873702915393e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 2.187950753282375e-06,
+          "delta_kl_mean": -4.071232139925821e-06,
+          "delta_kl_std": 1.0334665950061026e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L24.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0051709517239358765,
+          "delta_kl_mean": 0.05742203991201039,
+          "delta_kl_std": 0.043441029727359755,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0020383329568603725,
+          "delta_kl_mean": 0.005600432576729983,
+          "delta_kl_std": 0.0015335222708602807,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00080806558782405,
+          "delta_kl_mean": 0.0022145907812454136,
+          "delta_kl_std": 0.0008894534654525525,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0006872780278747159,
+          "delta_kl_mean": 0.0005051880257380789,
+          "delta_kl_std": 0.0001479461690022277,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00031063726803656766,
+          "delta_kl_mean": 0.00010087685866640088,
+          "delta_kl_std": 3.314125500669778e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 9.02387520201886e-05,
+          "delta_kl_mean": 2.783104000778777e-05,
+          "delta_kl_std": 2.68498312035014e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L24.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0021851758453503498,
+          "delta_kl_mean": 0.009358996884098005,
+          "delta_kl_std": 0.004682829779422481,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.000676921851940307,
+          "delta_kl_mean": 0.0016957386556142452,
+          "delta_kl_std": 0.00022820160664129905,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0002059847961306538,
+          "delta_kl_mean": 0.0005867068718605345,
+          "delta_kl_std": 0.00020977414955249777,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00014440148690111898,
+          "delta_kl_mean": 0.00013500717691603806,
+          "delta_kl_std": 6.101887672847378e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 3.549337154025445e-05,
+          "delta_kl_mean": 2.216875670570616e-05,
+          "delta_kl_std": 1.7580596618575105e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 1.2524083679146814e-05,
+          "delta_kl_mean": 1.5764858187672815e-06,
+          "delta_kl_std": 8.066915508159505e-06,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L24.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005869272983435453,
+          "delta_kl_mean": 0.01823968678450654,
+          "delta_kl_std": 0.005710986526756619,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.000852030626373429,
+          "delta_kl_mean": 0.0024304942155979753,
+          "delta_kl_std": 0.0013120547466136969,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00033756248645651354,
+          "delta_kl_mean": 0.0006265810099981175,
+          "delta_kl_std": 0.000247933511841083,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00014766663283780068,
+          "delta_kl_mean": 0.00018130531143087565,
+          "delta_kl_std": 3.573670459596326e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 5.743580479775079e-05,
+          "delta_kl_mean": 2.470616736464782e-05,
+          "delta_kl_std": 2.2954210936262144e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -5.220504563363537e-08,
+          "delta_kl_mean": -4.307530093883446e-06,
+          "delta_kl_std": 5.99713846210612e-06,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L25.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.000936662696323802,
+          "delta_kl_mean": -0.0008445200624120977,
+          "delta_kl_std": 0.0028482156347578278,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 4.8223012586723346e-05,
+          "delta_kl_mean": -8.018536243736135e-05,
+          "delta_kl_std": 0.00021668267244153304,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 3.154909389341265e-05,
+          "delta_kl_mean": -4.899024759452784e-05,
+          "delta_kl_std": 0.00015859507389163268,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 2.734705383361513e-05,
+          "delta_kl_mean": 3.743092852661928e-05,
+          "delta_kl_std": 1.1895179584229527e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 1.2472344749936415e-05,
+          "delta_kl_mean": 9.337812935239628e-06,
+          "delta_kl_std": 1.0700534903806916e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 3.5325103491259946e-05,
+          "delta_kl_mean": 1.2494451712310832e-05,
+          "delta_kl_std": 1.2152281732997898e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L25.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0014308200437185906,
+          "delta_kl_mean": 0.02295468816076677,
+          "delta_kl_std": 0.01411558573278441,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00115269626457086,
+          "delta_kl_mean": 0.008460857695148824,
+          "delta_kl_std": 0.0016232644550906365,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0010300913164692366,
+          "delta_kl_mean": 0.002056698827391615,
+          "delta_kl_std": 0.0004397946621483404,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0006093191144986437,
+          "delta_kl_mean": 0.0005051586804283336,
+          "delta_kl_std": 7.28220969321538e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00010733683670952066,
+          "delta_kl_mean": 1.2464143557952914e-05,
+          "delta_kl_std": 2.0984326745761637e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 5.864491094476065e-05,
+          "delta_kl_mean": 1.512785243709821e-05,
+          "delta_kl_std": 1.1743279086239542e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L25.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.001862142792195487,
+          "delta_kl_mean": 0.00951568134136331,
+          "delta_kl_std": 0.005345857745222081,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0009012986721065042,
+          "delta_kl_mean": 0.0015966336507776233,
+          "delta_kl_std": 0.0006538361415941583,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0003262088212565989,
+          "delta_kl_mean": 0.00016150962177187,
+          "delta_kl_std": 0.00018924013739606853,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00012840064040375854,
+          "delta_kl_mean": 0.00015042772114218423,
+          "delta_kl_std": 4.51298088113232e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 3.1862324167450384e-05,
+          "delta_kl_mean": 1.1154422254273222e-05,
+          "delta_kl_std": 2.246641844472868e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 9.787979946357384e-06,
+          "delta_kl_mean": -5.567813690893577e-07,
+          "delta_kl_std": 6.885753246861507e-06,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L25.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.004283874848254848,
+          "delta_kl_mean": 0.018925314290287,
+          "delta_kl_std": 0.003186571156124515,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.001450493888071891,
+          "delta_kl_mean": 0.0024156498951238376,
+          "delta_kl_std": 0.0006624863659478254,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0004610931418858044,
+          "delta_kl_mean": 0.0011709883648862158,
+          "delta_kl_std": 0.00020579664736423894,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00014343476132333555,
+          "delta_kl_mean": 0.00011302152887999011,
+          "delta_kl_std": 5.643569509101848e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 5.910217121080086e-05,
+          "delta_kl_mean": 1.1969629706102874e-05,
+          "delta_kl_std": 1.5875833057808726e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 1.4475247260975488e-05,
+          "delta_kl_mean": 3.6012621201349183e-06,
+          "delta_kl_std": 7.429414637550192e-06,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L26.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0009137832524140216,
+          "delta_kl_mean": 0.002462046470343808,
+          "delta_kl_std": 0.0025176412301173,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00011179663918234328,
+          "delta_kl_mean": 0.00014206539850430012,
+          "delta_kl_std": 0.0002555438312202845,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": -1.714656080320509e-05,
+          "delta_kl_mean": -7.91913544793809e-05,
+          "delta_kl_std": 8.524599777858399e-05,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 3.6400900325250785e-05,
+          "delta_kl_mean": 3.6117216328183374e-05,
+          "delta_kl_std": 1.2584839055585789e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 4.128393656099849e-06,
+          "delta_kl_mean": 6.98414662140962e-06,
+          "delta_kl_std": 7.3235194766802346e-06,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 4.781888959928815e-06,
+          "delta_kl_mean": 6.4301237150779e-06,
+          "delta_kl_std": 7.239712744284264e-06,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L26.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.00020009308383377167,
+          "delta_kl_mean": 0.03966291141008936,
+          "delta_kl_std": 0.02944830538938418,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.00035144157074065707,
+          "delta_kl_mean": 0.0017811289222825419,
+          "delta_kl_std": 0.0009743798414071404,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0007009119348908438,
+          "delta_kl_mean": 0.002274586927447966,
+          "delta_kl_std": 0.0005286387840378366,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0002955956892533723,
+          "delta_kl_mean": 0.0003544698821659315,
+          "delta_kl_std": 0.00012015582445413356,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 7.093034298656653e-05,
+          "delta_kl_mean": 2.212359871303811e-05,
+          "delta_kl_std": 2.923224929076699e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 3.5897028411224774e-05,
+          "delta_kl_mean": 1.1326155678996447e-05,
+          "delta_kl_std": 1.4062239024119423e-05,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L26.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0023588607504687192,
+          "delta_kl_mean": 0.010381028449430507,
+          "delta_kl_std": 0.003931462086714687,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0009660874643633577,
+          "delta_kl_mean": 0.0018149330421830666,
+          "delta_kl_std": 0.0004060020973798855,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.00018901116454124456,
+          "delta_kl_mean": 0.0005266962250656407,
+          "delta_kl_std": 0.00030663808373727273,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.00020562169139337616,
+          "delta_kl_mean": 0.00011367684825144039,
+          "delta_kl_std": 4.405659024283814e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 5.276298709394611e-05,
+          "delta_kl_mean": 3.3139303064416264e-05,
+          "delta_kl_std": 1.794905850555604e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -7.390742893895186e-06,
+          "delta_kl_mean": 2.0609277538145994e-06,
+          "delta_kl_std": 8.515077055668233e-06,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L26.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005376031787980434,
+          "delta_kl_mean": 0.02350287613179445,
+          "delta_kl_std": 0.005532722987925782,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0011562462076763202,
+          "delta_kl_mean": 0.003803482958327752,
+          "delta_kl_std": 0.0005536213172256062,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0006504469020392478,
+          "delta_kl_mean": 0.000911023872899928,
+          "delta_kl_std": 0.00016756368215693795,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0001497571652469415,
+          "delta_kl_mean": 4.02376229600749e-05,
+          "delta_kl_std": 5.161508716642637e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 9.947158723981608e-05,
+          "delta_kl_mean": 3.181984202020447e-05,
+          "delta_kl_std": 1.0710244460946053e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 4.256249406353607e-05,
+          "delta_kl_mean": 1.7579551604107567e-05,
+          "delta_kl_std": 6.093012993099703e-06,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    },
+    "L27.attn_o": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0002995746925778947,
+          "delta_kl_mean": -0.005681045826812184,
+          "delta_kl_std": 0.018132820447205534,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.000258780877494591,
+          "delta_kl_mean": 0.0004363399534281316,
+          "delta_kl_std": 0.00023871223520741954,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 2.5557166553585864e-05,
+          "delta_kl_mean": 0.00015672504581430713,
+          "delta_kl_std": 4.498788526176854e-05,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 1.2613111926670917e-05,
+          "delta_kl_mean": -9.117538987032009e-06,
+          "delta_kl_std": 2.2408383136826566e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 1.886979342670403e-05,
+          "delta_kl_mean": 6.4296282387229955e-06,
+          "delta_kl_std": 9.491913010776748e-06,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -6.096803547434027e-07,
+          "delta_kl_mean": 4.923759521743479e-06,
+          "delta_kl_std": 2.4553917970817866e-06,
+          "n_samples": 8
+        }
+      },
+      "params": 4194304
+    },
+    "L27.attn_qkv": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0030331327302248606,
+          "delta_kl_mean": 0.040893495607236305,
+          "delta_kl_std": 0.03962197551038929,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0002999175212483607,
+          "delta_kl_mean": 0.0020444001037470856,
+          "delta_kl_std": 0.0006586284474261075,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 5.0789916037574656e-05,
+          "delta_kl_mean": 0.0005301168609050007,
+          "delta_kl_std": 0.00042837931698413734,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 4.0443528549177765e-05,
+          "delta_kl_mean": 1.606989091122016e-05,
+          "delta_kl_std": 5.5413068979651756e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 5.2564421473805245e-05,
+          "delta_kl_mean": 2.515617892772374e-06,
+          "delta_kl_std": 1.3922106178084572e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": -8.776507186517013e-06,
+          "delta_kl_mean": -2.0643209361217177e-05,
+          "delta_kl_std": 4.142504314925995e-06,
+          "n_samples": 8
+        }
+      },
+      "params": 8388608
+    },
+    "L27.mlp_down": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.0034614420356638906,
+          "delta_kl_mean": 0.018656892918654792,
+          "delta_kl_std": 0.0053212919367268165,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.001314689919629311,
+          "delta_kl_mean": 0.002321995641828634,
+          "delta_kl_std": 0.0010864638321240784,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0005244663383953685,
+          "delta_kl_mean": 0.0007304745568791008,
+          "delta_kl_std": 0.0002400352383022017,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0001306202870776374,
+          "delta_kl_mean": 0.0001436838696283805,
+          "delta_kl_std": 3.583943716538133e-05,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 8.405292022498068e-05,
+          "delta_kl_mean": 5.0804419816268687e-05,
+          "delta_kl_std": 1.639270525739142e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 2.52504619102506e-05,
+          "delta_kl_mean": -6.459248370562832e-06,
+          "delta_kl_std": 7.930783023682505e-06,
+          "n_samples": 8
+        }
+      },
+      "params": 12582912
+    },
+    "L27.mlp_gate_up": {
+      "by_bits": {
+        "2": {
+          "delta_ear_mean": 0.005155662870360497,
+          "delta_kl_mean": 0.020435376950373025,
+          "delta_kl_std": 0.007719854602934669,
+          "n_samples": 8
+        },
+        "3": {
+          "delta_ear_mean": 0.0017146388340089497,
+          "delta_kl_mean": 0.003822145796037714,
+          "delta_kl_std": 0.0008388945787527139,
+          "n_samples": 8
+        },
+        "4": {
+          "delta_ear_mean": 0.0011250718714321678,
+          "delta_kl_mean": 0.0034444232645170565,
+          "delta_kl_std": 0.0008113310264170696,
+          "n_samples": 8
+        },
+        "5": {
+          "delta_ear_mean": 0.0004502563998612791,
+          "delta_kl_mean": 0.0013534502250999074,
+          "delta_kl_std": 0.00010184937453269077,
+          "n_samples": 8
+        },
+        "6": {
+          "delta_ear_mean": 0.00016392803844705872,
+          "delta_kl_mean": 0.00010671742458009354,
+          "delta_kl_std": 2.8065328716931784e-05,
+          "n_samples": 8
+        },
+        "7": {
+          "delta_ear_mean": 0.00013610647803762033,
+          "delta_kl_mean": 0.00032424639144826783,
+          "delta_kl_std": 9.729462403193084e-06,
+          "n_samples": 8
+        }
+      },
+      "params": 25165824
+    }
+  },
+  "metric_note": "truncated over teacher top-K; ranking signal only, final candidates use full-vocabulary gate metrics",
+  "n_groups": 112,
+  "n_sequences": 8,
+  "permutations": 8,
+  "seed": 20260726,
+  "seq_len": 1024,
+  "shards": [
+    "sensitivity_p8_shardA.json",
+    "sensitivity_p8_shardB.json"
+  ],
+  "split": "allocation_calib",
+  "topk": 64
+}

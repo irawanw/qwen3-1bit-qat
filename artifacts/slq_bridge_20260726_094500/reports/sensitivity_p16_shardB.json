@@ -1,0 +1,2593 @@
+{
+  "bits": [
+    5,
+    6,
+    7
+  ],
+  "groups": {
+    "L00.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00019276549972279539,
+          "delta_kl_mean": 0.00012030611715970407,
+          "delta_kl_std": 0.0003580897488965103,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 8.929649755751862e-05,
+          "delta_kl_mean": 7.357102552955048e-05,
+          "delta_kl_std": 0.000158571568857601,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 6.0874113006446906e-05,
+          "delta_kl_mean": 1.2397388133328737e-05,
+          "delta_kl_std": 6.78275926001077e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L00.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00023802191397778727,
+          "delta_kl_mean": 0.00018460947095269944,
+          "delta_kl_std": 0.00030304422821196135,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00017247405103458513,
+          "delta_kl_mean": 5.506097991383645e-05,
+          "delta_kl_std": 0.000117762078373175,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 0.00010262043711496,
+          "delta_kl_mean": 3.4523941326125366e-05,
+          "delta_kl_std": 0.00011072831840629574,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L00.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 5.67107606143924e-05,
+          "delta_kl_mean": 3.920820289503573e-05,
+          "delta_kl_std": 0.00033888788496652526,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 3.544582765939441e-05,
+          "delta_kl_mean": -5.284631110451032e-05,
+          "delta_kl_std": 0.0001331644019534838,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -1.601972421475667e-05,
+          "delta_kl_mean": -1.207882386403754e-05,
+          "delta_kl_std": 0.00011672944939840364,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L00.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00011077864079180738,
+          "delta_kl_mean": 0.00016372408426547857,
+          "delta_kl_std": 0.00022901121004331943,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 1.3506890275488681e-05,
+          "delta_kl_mean": 8.121321026967752e-05,
+          "delta_kl_std": 9.968735172833046e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -2.975244792442766e-05,
+          "delta_kl_mean": -4.0843863885044956e-05,
+          "delta_kl_std": 0.00012001382049413846,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L01.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": -1.7083168959985962e-07,
+          "delta_kl_mean": 1.938141373059908e-05,
+          "delta_kl_std": 0.00021307316425801025,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 2.5606574900340073e-05,
+          "delta_kl_mean": 1.7619569570131912e-05,
+          "delta_kl_std": 0.00018641965008929032,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 4.7112023958593985e-05,
+          "delta_kl_mean": 3.375798563508438e-05,
+          "delta_kl_std": 0.00012794794269587907,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L01.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 5.51136124984572e-05,
+          "delta_kl_mean": -9.962239003178465e-06,
+          "delta_kl_std": 0.00037278535448678714,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 3.293928629261034e-05,
+          "delta_kl_mean": 1.1886340062537267e-05,
+          "delta_kl_std": 0.00012987201157597475,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 1.4705042685220215e-05,
+          "delta_kl_mean": 1.8398245598097478e-06,
+          "delta_kl_std": 0.00011217532764536143,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L01.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 6.624936824436295e-05,
+          "delta_kl_mean": 0.00015603208446461912,
+          "delta_kl_std": 0.00031028499665061964,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 5.4964921341625617e-05,
+          "delta_kl_mean": 2.674888562272787e-06,
+          "delta_kl_std": 0.0001701397327850196,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -2.414856255344988e-05,
+          "delta_kl_mean": -2.02914371946326e-05,
+          "delta_kl_std": 7.805275490735605e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L01.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.000290814033351669,
+          "delta_kl_mean": 0.00021489488585913085,
+          "delta_kl_std": 0.0003257336098302478,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 7.383075277826029e-05,
+          "delta_kl_mean": -5.885059496921321e-06,
+          "delta_kl_std": 0.00010060764561454,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 4.938271038693043e-05,
+          "delta_kl_mean": 5.157854295820944e-05,
+          "delta_kl_std": 9.383176306492474e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L02.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 6.873516742784275e-05,
+          "delta_kl_mean": 7.124216102777337e-06,
+          "delta_kl_std": 0.0003743770675686665,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 1.6010401885188652e-05,
+          "delta_kl_mean": 3.798903905598129e-05,
+          "delta_kl_std": 0.00019042913933810994,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -2.7134038602619204e-05,
+          "delta_kl_mean": -1.08705170339707e-05,
+          "delta_kl_std": 5.2351804458054615e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L02.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00010691570047058341,
+          "delta_kl_mean": 0.0002710671561933104,
+          "delta_kl_std": 0.00026281257311747185,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 4.795243197053961e-05,
+          "delta_kl_mean": 2.9559257096143954e-05,
+          "delta_kl_std": 0.00011881259110345473,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -3.830218944379793e-05,
+          "delta_kl_mean": -1.513821271795305e-05,
+          "delta_kl_std": 0.00013635075794086023,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L02.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0024261558510341313,
+          "delta_kl_mean": 0.00259696716672121,
+          "delta_kl_std": 0.0005741256580472292,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0006326731815132838,
+          "delta_kl_mean": 0.0005046735308975171,
+          "delta_kl_std": 0.00015425041113553342,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 0.0006084472436242994,
+          "delta_kl_mean": 0.0003691516505492413,
+          "delta_kl_std": 0.0001065577810742948,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L02.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0003586859530600728,
+          "delta_kl_mean": 0.00027395650505007284,
+          "delta_kl_std": 0.0003105048285906376,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 2.4938629985656047e-05,
+          "delta_kl_mean": -1.93717416998588e-06,
+          "delta_kl_std": 0.0001241882857469862,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 0.00014254680943044662,
+          "delta_kl_mean": 7.404098678689782e-05,
+          "delta_kl_std": 0.00013172849904390663,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L03.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 1.5026196939382785e-05,
+          "delta_kl_mean": 5.530737288559262e-06,
+          "delta_kl_std": 0.0002743453007402626,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 2.8980325976667165e-05,
+          "delta_kl_mean": -6.3809008589734e-06,
+          "delta_kl_std": 0.0001277962696812098,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 4.096278230698164e-05,
+          "delta_kl_mean": 3.9593205775406465e-05,
+          "delta_kl_std": 9.98580306703215e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L03.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.000497728032683574,
+          "delta_kl_mean": 0.0004458471406424162,
+          "delta_kl_std": 0.00036008447062028487,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0001867148417065631,
+          "delta_kl_mean": 9.217125569394666e-05,
+          "delta_kl_std": 0.0001736117499080833,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 4.171369595495911e-05,
+          "delta_kl_mean": 1.7542512982697718e-05,
+          "delta_kl_std": 0.0001079971883232246,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L03.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00016930073004430696,
+          "delta_kl_mean": 0.00026655901484701184,
+          "delta_kl_std": 0.0004560782367896114,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00012827245837197798,
+          "delta_kl_mean": 2.4512854658744626e-05,
+          "delta_kl_std": 0.0001432388336025536,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 1.6723560098332035e-05,
+          "delta_kl_mean": -2.584709020701117e-05,
+          "delta_kl_std": 0.00010712378573644394,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L03.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0001921945070358297,
+          "delta_kl_mean": 0.00022771667321745106,
+          "delta_kl_std": 0.00026681854394485096,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 6.94720975814439e-05,
+          "delta_kl_mean": 4.736774836376467e-05,
+          "delta_kl_std": 0.00015731534085915044,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 6.899409513201615e-05,
+          "delta_kl_mean": 9.922912018419103e-06,
+          "delta_kl_std": 0.00011648242273808803,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L04.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": -2.6726419741572582e-05,
+          "delta_kl_mean": -5.8501785874133294e-05,
+          "delta_kl_std": 0.0002709194508604374,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 1.505416392814235e-05,
+          "delta_kl_mean": -1.0547510831674194e-05,
+          "delta_kl_std": 0.00015498458063645525,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 4.06313734902658e-06,
+          "delta_kl_mean": 2.151057656712363e-05,
+          "delta_kl_std": 7.727749295962627e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L04.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.000344731124848105,
+          "delta_kl_mean": 0.00030162898352040137,
+          "delta_kl_std": 0.00037224982924340133,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0001341839806192277,
+          "delta_kl_mean": -3.9604351034648366e-05,
+          "delta_kl_std": 0.0001528144154426352,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 6.729626585662979e-05,
+          "delta_kl_mean": 1.3439882361627873e-05,
+          "delta_kl_std": 0.00012599398932499513,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L04.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00019292118262684982,
+          "delta_kl_mean": 0.00029531258295170925,
+          "delta_kl_std": 0.0001986456149482657,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 8.12967734835704e-05,
+          "delta_kl_mean": 6.22823688416457e-05,
+          "delta_kl_std": 0.00013111076180811473,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 3.089513247315351e-05,
+          "delta_kl_mean": 2.3421090035239563e-05,
+          "delta_kl_std": 0.00010744034249826319,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L04.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.000369792576526036,
+          "delta_kl_mean": 0.0004469547042930878,
+          "delta_kl_std": 0.00023484159177777626,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00018289571633437612,
+          "delta_kl_mean": 0.00011885774634570922,
+          "delta_kl_std": 0.00013414756285338598,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 6.271387474976464e-05,
+          "delta_kl_mean": 2.964161120661018e-05,
+          "delta_kl_std": 7.982561689145535e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L05.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 5.5820478139137486e-05,
+          "delta_kl_mean": -5.640993107570916e-05,
+          "delta_kl_std": 0.0002878901810363038,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 4.187357390732227e-05,
+          "delta_kl_mean": 6.496021501312112e-05,
+          "delta_kl_std": 0.0001249165965026991,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 2.7505067320042487e-05,
+          "delta_kl_mean": 4.3535676424301414e-05,
+          "delta_kl_std": 6.641354751826689e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L05.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0008200151829425989,
+          "delta_kl_mean": 0.000658449440450751,
+          "delta_kl_std": 0.0006500972488472695,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0003267453213241442,
+          "delta_kl_mean": 0.00018892386960746941,
+          "delta_kl_std": 0.0001270023591460234,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 0.00012490756350876792,
+          "delta_kl_mean": 1.4256516071846695e-05,
+          "delta_kl_std": 0.00015209188382006323,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L05.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 3.358019645147148e-05,
+          "delta_kl_mean": -0.00015280911797258863,
+          "delta_kl_std": 0.00036840936433911805,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 8.254829623015325e-05,
+          "delta_kl_mean": 3.2147207708878243e-05,
+          "delta_kl_std": 0.00011049997595089676,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 6.862120194868482e-05,
+          "delta_kl_mean": 2.819287874267043e-05,
+          "delta_kl_std": 9.914005304858593e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L05.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0003497854588901117,
+          "delta_kl_mean": 0.00042937525078282855,
+          "delta_kl_std": 0.000283368560115306,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00010899737666662801,
+          "delta_kl_mean": 3.196909841157322e-05,
+          "delta_kl_std": 7.159875617661845e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 5.294850145269592e-06,
+          "delta_kl_mean": -4.226144569136663e-05,
+          "delta_kl_std": 0.00012648467644236355,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L06.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 7.082336925458288e-05,
+          "delta_kl_mean": -5.558701005617755e-05,
+          "delta_kl_std": 0.00030840240508941367,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 1.5959828247105734e-06,
+          "delta_kl_mean": -6.941046209810582e-07,
+          "delta_kl_std": 0.00012706261879234958,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -6.954457869398634e-06,
+          "delta_kl_mean": -8.902669133653099e-06,
+          "delta_kl_std": 8.64016820121211e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L06.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00031304126377796476,
+          "delta_kl_mean": 2.4335005503596063e-05,
+          "delta_kl_std": 0.000436940129593006,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00040857183618630416,
+          "delta_kl_mean": 0.0002628419110606098,
+          "delta_kl_std": 0.00011812928631891262,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 0.0001723656789531583,
+          "delta_kl_mean": 0.0001142349086527987,
+          "delta_kl_std": 7.570437950722704e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L06.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00019127625757180827,
+          "delta_kl_mean": 0.00011669980218217128,
+          "delta_kl_std": 0.00022103030439121112,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0001562751050335695,
+          "delta_kl_mean": 0.00010908454852788638,
+          "delta_kl_std": 0.00013163279035215616,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 4.5888468200756816e-05,
+          "delta_kl_mean": 3.1270892113512814e-05,
+          "delta_kl_std": 0.0001543733859594649,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L06.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00011500491890854142,
+          "delta_kl_mean": -1.2943063674171582e-05,
+          "delta_kl_std": 0.0003043209010552462,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 9.362159236785822e-05,
+          "delta_kl_mean": -3.1620255234002165e-05,
+          "delta_kl_std": 0.00017666309182852325,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 6.715969372820402e-05,
+          "delta_kl_mean": 4.2008064500168195e-05,
+          "delta_kl_std": 0.00010446615201208101,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L07.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": -4.631473172094641e-05,
+          "delta_kl_mean": -8.029418322417021e-05,
+          "delta_kl_std": 0.00028117888012168103,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 6.814622925635505e-06,
+          "delta_kl_mean": -1.0912490390488803e-05,
+          "delta_kl_std": 0.00011542115538444021,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 1.8073433422055585e-05,
+          "delta_kl_mean": 8.602525853622036e-06,
+          "delta_kl_std": 6.801948102660466e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L07.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0003372434297264984,
+          "delta_kl_mean": 0.0003398676134986424,
+          "delta_kl_std": 0.0005110933692681843,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0003212598295388794,
+          "delta_kl_mean": 0.00013606710798031525,
+          "delta_kl_std": 0.00012011738519692941,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 5.8017751222001757e-05,
+          "delta_kl_mean": -3.0388838027987168e-05,
+          "delta_kl_std": 8.170491009979251e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L07.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00011162277773563156,
+          "delta_kl_mean": 8.431688781357951e-05,
+          "delta_kl_std": 0.0003991906606555707,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 3.6175766065793535e-05,
+          "delta_kl_mean": 2.5862423003899748e-05,
+          "delta_kl_std": 0.00016341215426501356,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 5.304568673857729e-05,
+          "delta_kl_mean": 2.6915620528580304e-05,
+          "delta_kl_std": 9.17029004843514e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L07.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00018429453188837513,
+          "delta_kl_mean": -1.98233129778913e-05,
+          "delta_kl_std": 0.0002860046558785137,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00011915591921390911,
+          "delta_kl_mean": 9.311088051315499e-06,
+          "delta_kl_std": 0.00012070963040793332,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 6.781761713849088e-06,
+          "delta_kl_mean": 2.072879345632386e-05,
+          "delta_kl_std": 8.074394594555983e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L08.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": -2.8582262503254463e-06,
+          "delta_kl_mean": -8.140448462636398e-06,
+          "delta_kl_std": 0.00024241664705123507,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 3.822737774889645e-05,
+          "delta_kl_mean": 4.4079141894797896e-05,
+          "delta_kl_std": 8.440454811235977e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -1.682051232601567e-05,
+          "delta_kl_mean": -1.2670578136912624e-05,
+          "delta_kl_std": 9.288492599636608e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L08.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0008670784977291221,
+          "delta_kl_mean": 0.0010186561650959798,
+          "delta_kl_std": 0.00024323324996401632,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00020376701392269686,
+          "delta_kl_mean": -4.837653378456124e-06,
+          "delta_kl_std": 0.00011780978735868945,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -0.00011281556980585056,
+          "delta_kl_mean": -8.333074477458427e-05,
+          "delta_kl_std": 8.971629823900624e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L08.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 7.833180655951455e-05,
+          "delta_kl_mean": -9.874205042645501e-05,
+          "delta_kl_std": 0.00023390148325229827,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 6.235846093440717e-05,
+          "delta_kl_mean": 5.648827500266271e-05,
+          "delta_kl_std": 0.0001339381111996549,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 3.2769852952412026e-05,
+          "delta_kl_mean": 1.6296987161440463e-06,
+          "delta_kl_std": 0.00012601704436648688,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L08.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0002125637971760741,
+          "delta_kl_mean": 0.00019551149477503083,
+          "delta_kl_std": 0.0002431856866348461,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0001585341385499442,
+          "delta_kl_mean": 9.04907193285243e-05,
+          "delta_kl_std": 9.29853601207765e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 5.449997015363056e-05,
+          "delta_kl_mean": 3.4189535070935334e-06,
+          "delta_kl_std": 9.52956286465933e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L09.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 8.689436628206426e-05,
+          "delta_kl_mean": 0.00013160184599306202,
+          "delta_kl_std": 0.00025576110039242324,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 5.719342422860069e-05,
+          "delta_kl_mean": 5.0833268511679924e-05,
+          "delta_kl_std": 0.00010437415460475712,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -3.34224160232488e-05,
+          "delta_kl_mean": -3.7889749930128226e-05,
+          "delta_kl_std": 6.497242609760689e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L09.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.003983981448534284,
+          "delta_kl_mean": 0.003925173381459103,
+          "delta_kl_std": 0.00047794788299741894,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0009112111051527566,
+          "delta_kl_mean": 0.000596646761739279,
+          "delta_kl_std": 0.00013224572229770758,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 0.00019622012200825462,
+          "delta_kl_mean": 3.0031003047032052e-05,
+          "delta_kl_std": 9.448296779692152e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L09.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00020433544296904332,
+          "delta_kl_mean": 0.00010382472238169224,
+          "delta_kl_std": 0.0002554608254808287,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 4.598938241848205e-05,
+          "delta_kl_mean": 4.882028099706574e-06,
+          "delta_kl_std": 0.00013404461402561737,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 2.467154524311843e-05,
+          "delta_kl_mean": 4.758234288295901e-06,
+          "delta_kl_std": 8.709889088397478e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L09.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00016300489476000352,
+          "delta_kl_mean": 0.00016328474945540808,
+          "delta_kl_std": 0.00028004713123686026,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 6.372022022831797e-05,
+          "delta_kl_mean": 2.609007578308558e-05,
+          "delta_kl_std": 0.00010626078113441385,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -7.918153690097962e-06,
+          "delta_kl_mean": -3.7992572027712813e-05,
+          "delta_kl_std": 9.95120483258899e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L10.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 7.558614743882752e-05,
+          "delta_kl_mean": 0.00016605287036045501,
+          "delta_kl_std": 0.00017652059425391785,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 1.8644659167260658e-05,
+          "delta_kl_mean": -1.680228433809359e-05,
+          "delta_kl_std": 9.867308877214156e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 2.2417872066263222e-05,
+          "delta_kl_mean": 4.187158434897595e-05,
+          "delta_kl_std": 0.00010570137453571917,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L10.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0005316226247002592,
+          "delta_kl_mean": 0.0003824923202288016,
+          "delta_kl_std": 0.0004126352987021122,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00014768900642879446,
+          "delta_kl_mean": 2.2520905884960613e-05,
+          "delta_kl_std": 0.0001851262745515377,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 0.00010112210569262342,
+          "delta_kl_mean": 3.8649355182433285e-05,
+          "delta_kl_std": 0.00010587211003873796,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L10.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.000138888494243615,
+          "delta_kl_mean": 8.010089589521307e-05,
+          "delta_kl_std": 0.00023082916428294995,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00014763936502376618,
+          "delta_kl_mean": 4.559222398050861e-05,
+          "delta_kl_std": 0.0001018507866776685,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 8.444865311596494e-06,
+          "delta_kl_mean": -3.2047232551971996e-06,
+          "delta_kl_std": 8.278740733705628e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L10.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00023594023778175655,
+          "delta_kl_mean": 0.00020776058179403702,
+          "delta_kl_std": 0.0003010533598961628,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0001595043600013321,
+          "delta_kl_mean": 0.00011412689543328278,
+          "delta_kl_std": 9.53841326747866e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -3.069610073654777e-05,
+          "delta_kl_mean": -2.45084046460833e-05,
+          "delta_kl_std": 9.854461532465712e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L11.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00013278702953113675,
+          "delta_kl_mean": 0.0002588107564030456,
+          "delta_kl_std": 0.00019939232702048275,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 5.3094628968894386e-05,
+          "delta_kl_mean": 2.8171585777179013e-05,
+          "delta_kl_std": 7.840839963204561e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -9.099992023066383e-06,
+          "delta_kl_mean": -2.593740653374088e-06,
+          "delta_kl_std": 9.019877489698607e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L11.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0036137691341187675,
+          "delta_kl_mean": 0.005780370299793591,
+          "delta_kl_std": 0.0012946780102779999,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0002667558973952003,
+          "delta_kl_mean": 0.00018399304852348436,
+          "delta_kl_std": 9.364977727712642e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 8.975865204665506e-05,
+          "delta_kl_mean": 7.056402487913381e-05,
+          "delta_kl_std": 8.144794347367605e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L11.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 4.03430804479174e-05,
+          "delta_kl_mean": 7.171962726114692e-05,
+          "delta_kl_std": 0.0002048743319524907,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 4.0598978394992824e-05,
+          "delta_kl_mean": 9.375678008706294e-05,
+          "delta_kl_std": 0.0001270458163069691,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 2.902670456633727e-05,
+          "delta_kl_mean": 2.755022986463383e-06,
+          "delta_kl_std": 8.048464717059188e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L11.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00012643362886163162,
+          "delta_kl_mean": 0.00018506760274051822,
+          "delta_kl_std": 0.00031872936974968266,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 6.346735203835441e-05,
+          "delta_kl_mean": 1.689357426334356e-05,
+          "delta_kl_std": 6.875852980466011e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 7.538851405168578e-05,
+          "delta_kl_mean": 2.799250652288921e-05,
+          "delta_kl_std": 7.610921467501873e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L12.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 3.226528186370259e-05,
+          "delta_kl_mean": 1.9615197147745538e-05,
+          "delta_kl_std": 0.00019044241937703587,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 3.164697835406072e-05,
+          "delta_kl_mean": 3.084364714272099e-05,
+          "delta_kl_std": 7.421657959866016e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 4.1766367117099246e-05,
+          "delta_kl_mean": 1.3973098646536167e-05,
+          "delta_kl_std": 6.0513548577085275e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L12.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0014202643699310416,
+          "delta_kl_mean": 0.002170881875977285,
+          "delta_kl_std": 0.0005969016098981893,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00012066147544166628,
+          "delta_kl_mean": 1.995367435456236e-05,
+          "delta_kl_std": 0.00010890535718411718,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 8.815660970767913e-05,
+          "delta_kl_mean": 8.119408191224506e-05,
+          "delta_kl_std": 8.921286396249204e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L12.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 6.596806694917495e-05,
+          "delta_kl_mean": 0.0001517012428568783,
+          "delta_kl_std": 0.0002054420256554125,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 8.358657068756326e-05,
+          "delta_kl_mean": 1.7799741114223088e-05,
+          "delta_kl_std": 0.0001077310440645018,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -1.105115560494363e-05,
+          "delta_kl_mean": -6.236512232608217e-06,
+          "delta_kl_std": 5.509880497965066e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L12.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00012780704106753193,
+          "delta_kl_mean": 3.404034513757964e-05,
+          "delta_kl_std": 0.00027669016380379866,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.000121605361311998,
+          "delta_kl_mean": 0.00010237882155260449,
+          "delta_kl_std": 8.29656785189159e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 6.702055795934636e-06,
+          "delta_kl_mean": 9.163078885682051e-06,
+          "delta_kl_std": 7.912525344117728e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L13.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 1.1364385878918914e-05,
+          "delta_kl_mean": 0.00010325261731955286,
+          "delta_kl_std": 0.000277414054501735,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 2.833988193493009e-07,
+          "delta_kl_mean": -1.307203933298011e-05,
+          "delta_kl_std": 9.691436148408308e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 4.337283756259552e-05,
+          "delta_kl_mean": 3.4699909912944824e-05,
+          "delta_kl_std": 5.551608778125235e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L13.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0020017770728058062,
+          "delta_kl_mean": 0.0022856762000238525,
+          "delta_kl_std": 0.0006101797789953183,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00030349659663374273,
+          "delta_kl_mean": 0.00017685222030705598,
+          "delta_kl_std": 7.560224622757479e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -4.684097722595232e-05,
+          "delta_kl_mean": -8.831095138886981e-05,
+          "delta_kl_std": 7.325299675785137e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L13.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 3.1802195141615586e-05,
+          "delta_kl_mean": 9.155425426066746e-05,
+          "delta_kl_std": 0.00017505645895302333,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 6.296744211443245e-05,
+          "delta_kl_mean": 4.353111870186312e-05,
+          "delta_kl_std": 8.889955549271066e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -1.508539373225315e-05,
+          "delta_kl_mean": -3.42438434444566e-06,
+          "delta_kl_std": 4.6604019162161945e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L13.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00013939166698288125,
+          "delta_kl_mean": 1.2136159604916394e-05,
+          "delta_kl_std": 0.0001624787493223843,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0001166628952250226,
+          "delta_kl_mean": 4.375351048716487e-05,
+          "delta_kl_std": 0.00013066373769660545,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -1.8942973714214384e-06,
+          "delta_kl_mean": -8.346723781339595e-06,
+          "delta_kl_std": 7.493828170196711e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L14.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 3.8628704037493855e-05,
+          "delta_kl_mean": 1.518196337123881e-07,
+          "delta_kl_std": 0.00021548440229682077,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 4.162559994038556e-05,
+          "delta_kl_mean": 3.466712790454855e-05,
+          "delta_kl_std": 6.640784915940537e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -8.082459748773307e-07,
+          "delta_kl_mean": -4.573661744328748e-05,
+          "delta_kl_std": 8.404141980870775e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L14.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0034869877823636777,
+          "delta_kl_mean": 0.004659079895140868,
+          "delta_kl_std": 0.0006785194650950049,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0003076350117941634,
+          "delta_kl_mean": 0.00020559777936762528,
+          "delta_kl_std": 0.00011501918104887361,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 3.3248787634769517e-05,
+          "delta_kl_mean": -8.156285839717934e-05,
+          "delta_kl_std": 7.581189901331054e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L14.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 9.567180570152489e-05,
+          "delta_kl_mean": 0.0001298794873379251,
+          "delta_kl_std": 0.00020341143024269815,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 4.595209310015447e-05,
+          "delta_kl_mean": 2.272876197124446e-05,
+          "delta_kl_std": 8.006900018889573e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 2.1343706639968818e-05,
+          "delta_kl_mean": 5.122282069343898e-06,
+          "delta_kl_std": 6.47227781782105e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L14.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00021386472826946668,
+          "delta_kl_mean": 0.0003312569615027826,
+          "delta_kl_std": 0.00018972065893000886,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00010045322854500272,
+          "delta_kl_mean": 4.063817712943541e-05,
+          "delta_kl_std": 7.92800136145221e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -1.168554013317169e-06,
+          "delta_kl_mean": 3.1887538155735444e-06,
+          "delta_kl_std": 5.262253195030287e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L15.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 5.4562662820091534e-05,
+          "delta_kl_mean": 0.00010684508473438422,
+          "delta_kl_std": 0.00020085265293420584,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 3.709774446161024e-05,
+          "delta_kl_mean": 2.0303456023980024e-05,
+          "delta_kl_std": 8.502890135587976e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 4.377043491933519e-05,
+          "delta_kl_mean": 2.7328512218497713e-05,
+          "delta_kl_std": 5.76226810922846e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L15.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0035458487382965323,
+          "delta_kl_mean": 0.00393045509874981,
+          "delta_kl_std": 0.0006472117102642611,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00034443211112672456,
+          "delta_kl_mean": 0.00030183719943586144,
+          "delta_kl_std": 0.00010535862860569142,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 1.131008330909622e-05,
+          "delta_kl_mean": -0.00010488811216452761,
+          "delta_kl_std": 7.90793649204481e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L15.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00014168519311871797,
+          "delta_kl_mean": 0.000250788405878999,
+          "delta_kl_std": 0.00013790187197320898,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 4.034028374905185e-05,
+          "delta_kl_mean": 3.1088576274301442e-06,
+          "delta_kl_std": 6.204105498677383e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 3.759928579322169e-05,
+          "delta_kl_mean": 2.5327090105225713e-05,
+          "delta_kl_std": 3.873098665058857e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L15.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0001426199897176933,
+          "delta_kl_mean": 9.232211464520774e-05,
+          "delta_kl_std": 0.0002543466684211959,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 6.0504715696671485e-05,
+          "delta_kl_mean": 1.8807102865534936e-05,
+          "delta_kl_std": 4.954190129940094e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 3.849656001565782e-06,
+          "delta_kl_mean": -1.546423576129479e-05,
+          "delta_kl_std": 5.061251110074871e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L16.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 5.643808247407511e-05,
+          "delta_kl_mean": 6.783455573860006e-05,
+          "delta_kl_std": 0.00014639970668412248,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 2.8016164039454394e-05,
+          "delta_kl_mean": 1.102459905664539e-05,
+          "delta_kl_std": 4.566993228831306e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -7.798128696806517e-07,
+          "delta_kl_mean": -5.0304471087238756e-06,
+          "delta_kl_std": 4.459325218563546e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L16.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0019000175528279054,
+          "delta_kl_mean": 0.00279169241539981,
+          "delta_kl_std": 0.0006386730417498446,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00041251261795954147,
+          "delta_kl_mean": 0.00017467736035998722,
+          "delta_kl_std": 9.24481786893637e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 0.00012909888288958893,
+          "delta_kl_mean": 2.1514602966846995e-05,
+          "delta_kl_std": 6.8476585594253e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L16.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00022757111639802596,
+          "delta_kl_mean": 0.0002217874329679172,
+          "delta_kl_std": 0.00011641968685941183,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 4.7200353031399966e-05,
+          "delta_kl_mean": 9.710581282213783e-06,
+          "delta_kl_std": 6.448636923988473e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 1.852976145515217e-05,
+          "delta_kl_mean": 2.847493110444917e-05,
+          "delta_kl_std": 4.323032367011157e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L16.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0002287606456529076,
+          "delta_kl_mean": 0.0001311982093781293,
+          "delta_kl_std": 0.0001699709394843106,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 7.771326999159861e-05,
+          "delta_kl_mean": 7.631796294275142e-06,
+          "delta_kl_std": 7.167455417553969e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -2.8831867878026385e-05,
+          "delta_kl_mean": -3.451662781518157e-05,
+          "delta_kl_std": 5.420405987769264e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L17.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00011383683101173075,
+          "delta_kl_mean": 0.00012166752129017493,
+          "delta_kl_std": 0.00014306568078647166,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 5.757750420741503e-05,
+          "delta_kl_mean": 4.814990763374953e-05,
+          "delta_kl_std": 7.944250134750732e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 1.3598715221913027e-05,
+          "delta_kl_mean": 1.0477392620180347e-05,
+          "delta_kl_std": 4.09403130439411e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L17.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.002398860070013227,
+          "delta_kl_mean": 0.0032539026923696143,
+          "delta_kl_std": 0.0009380064173232669,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0002594718951750147,
+          "delta_kl_mean": 0.00015776822268817188,
+          "delta_kl_std": 6.964707565151769e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 8.719850728472478e-05,
+          "delta_kl_mean": 7.510614629884048e-05,
+          "delta_kl_std": 5.383548343865377e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L17.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0001319808810803652,
+          "delta_kl_mean": 0.00011549091338929331,
+          "delta_kl_std": 0.00014157880740312066,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 1.612250289843853e-05,
+          "delta_kl_mean": 2.8329749363142454e-06,
+          "delta_kl_std": 5.627294588271378e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 2.9542928567022342e-05,
+          "delta_kl_mean": 4.422939384769481e-06,
+          "delta_kl_std": 3.577224405252491e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L17.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00016020796282665423,
+          "delta_kl_mean": 0.00027316249588382394,
+          "delta_kl_std": 0.0001061131759724997,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 4.903731807585909e-05,
+          "delta_kl_mean": -5.4077432777200935e-05,
+          "delta_kl_std": 7.716145962941362e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 5.575685323964963e-06,
+          "delta_kl_mean": 6.739050605109436e-06,
+          "delta_kl_std": 5.801161666196013e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L18.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 4.9134736420021474e-05,
+          "delta_kl_mean": 3.2935818299499364e-05,
+          "delta_kl_std": 0.0001263723608800032,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": -1.6706546846836923e-05,
+          "delta_kl_mean": -1.23330376580729e-05,
+          "delta_kl_std": 4.703275653193432e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -1.3039841563360077e-05,
+          "delta_kl_mean": -4.477016407020522e-06,
+          "delta_kl_std": 3.7280273989824815e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L18.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0012755680643568162,
+          "delta_kl_mean": 0.0011087424742678798,
+          "delta_kl_std": 0.00030052617666025583,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 7.094805541275201e-05,
+          "delta_kl_mean": 8.872644962125718e-06,
+          "delta_kl_std": 6.261662970491149e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 0.00011034049130137502,
+          "delta_kl_mean": 2.7757906776016252e-05,
+          "delta_kl_std": 4.995776690501879e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L18.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0001059818361045517,
+          "delta_kl_mean": 7.766812053378837e-05,
+          "delta_kl_std": 0.00012379418061573942,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 7.079307168342264e-05,
+          "delta_kl_mean": 2.1532329731599944e-05,
+          "delta_kl_std": 5.8528872663507435e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -5.024502587339108e-06,
+          "delta_kl_mean": -5.288029664022155e-06,
+          "delta_kl_std": 3.430072378767277e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L18.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00027828435627479803,
+          "delta_kl_mean": 0.000262432096581559,
+          "delta_kl_std": 0.00013146915034374082,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 4.5513710551475794e-05,
+          "delta_kl_mean": -1.1873853239044305e-05,
+          "delta_kl_std": 8.68527401372255e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 1.5872664465586828e-05,
+          "delta_kl_mean": 2.6409429127491026e-06,
+          "delta_kl_std": 4.426740992389285e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L19.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 4.553818166665863e-05,
+          "delta_kl_mean": 5.577520151210114e-05,
+          "delta_kl_std": 9.823051953639956e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 4.246507571939451e-05,
+          "delta_kl_mean": 2.9120574063937397e-05,
+          "delta_kl_std": 4.067789214381018e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -7.627063948856261e-06,
+          "delta_kl_mean": -5.007478525044569e-06,
+          "delta_kl_std": 2.9370394553304533e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L19.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.000741247324416841,
+          "delta_kl_mean": 0.0008667835252011746,
+          "delta_kl_std": 0.00020797861910873197,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00016361923627956215,
+          "delta_kl_mean": 0.0001073285293155865,
+          "delta_kl_std": 6.887496377443982e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 3.813205692892313e-05,
+          "delta_kl_mean": 3.2330524856415894e-05,
+          "delta_kl_std": 3.0232918588385666e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L19.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 9.374907522491371e-05,
+          "delta_kl_mean": 0.0001048658054298336,
+          "delta_kl_std": 9.684992569452256e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 7.413093179085839e-05,
+          "delta_kl_mean": 3.0930549587293444e-05,
+          "delta_kl_std": 3.920292692902222e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -9.255674927120816e-06,
+          "delta_kl_mean": -1.2437290253021165e-05,
+          "delta_kl_std": 1.7059596507600734e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L19.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.000138366443786897,
+          "delta_kl_mean": 8.91892170262237e-05,
+          "delta_kl_std": 0.00013754005746544683,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0001028206341427626,
+          "delta_kl_mean": 2.7220610179596927e-05,
+          "delta_kl_std": 5.213166284578689e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 1.2976216663941609e-05,
+          "delta_kl_mean": -3.2656937885395886e-06,
+          "delta_kl_std": 3.3272676428025174e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L20.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": -3.561129900964133e-06,
+          "delta_kl_mean": -4.5167208482618034e-05,
+          "delta_kl_std": 0.00011579674355635532,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 2.224121392064432e-05,
+          "delta_kl_mean": 6.4636969607493764e-06,
+          "delta_kl_std": 2.9248085694526733e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -1.6234836969913902e-06,
+          "delta_kl_mean": -2.7362203188167612e-06,
+          "delta_kl_std": 2.961539721770451e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L20.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.000957579207210589,
+          "delta_kl_mean": 0.0015656106294162815,
+          "delta_kl_std": 0.00033886901848129744,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0003028754964252284,
+          "delta_kl_mean": 0.00011282298579185708,
+          "delta_kl_std": 8.522132889521117e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 0.00010567373311182182,
+          "delta_kl_mean": 5.2569518940029855e-05,
+          "delta_kl_std": 2.796741398961582e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L20.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0001494457994388465,
+          "delta_kl_mean": 0.0001713702325888506,
+          "delta_kl_std": 5.950103153661811e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 3.940688549949889e-05,
+          "delta_kl_mean": 1.105974689635694e-06,
+          "delta_kl_std": 2.686859676315013e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 2.9904168838405798e-05,
+          "delta_kl_mean": 1.5413725565671058e-05,
+          "delta_kl_std": 2.1273021052302613e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L20.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 7.668525009679045e-05,
+          "delta_kl_mean": 7.95994049192158e-05,
+          "delta_kl_std": 0.00011832953815836855,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 7.957866814129605e-05,
+          "delta_kl_mean": 3.936715925454669e-05,
+          "delta_kl_std": 3.8068663283206796e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 4.2713515802803026e-05,
+          "delta_kl_mean": 1.9349104495862884e-05,
+          "delta_kl_std": 2.716317003158306e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L21.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 1.4403232264953436e-05,
+          "delta_kl_mean": 9.85480188587807e-06,
+          "delta_kl_std": 6.549720524750278e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": -1.2750616287943162e-06,
+          "delta_kl_mean": -4.666350223852251e-06,
+          "delta_kl_std": 3.0433266147851775e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -1.8260113071967565e-05,
+          "delta_kl_mean": -5.946540897794125e-06,
+          "delta_kl_std": 1.7419876954153975e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L21.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0011385065136533673,
+          "delta_kl_mean": 0.001146810561717138,
+          "delta_kl_std": 0.0002761494068273316,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0003931000318928221,
+          "delta_kl_mean": 0.00023914780507577936,
+          "delta_kl_std": 5.0864465410697116e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 0.0001132681689071241,
+          "delta_kl_mean": 4.317733942360805e-05,
+          "delta_kl_std": 3.6775559050476254e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L21.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 8.076446846434077e-05,
+          "delta_kl_mean": 0.0001323165099809307,
+          "delta_kl_std": 6.609025574470945e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 8.47236618385025e-05,
+          "delta_kl_mean": 2.175561460335883e-05,
+          "delta_kl_std": 2.0599378956160835e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 2.4830024846017595e-05,
+          "delta_kl_mean": 1.3241619188047166e-05,
+          "delta_kl_std": 1.9521699710188192e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L21.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00016014527016024183,
+          "delta_kl_mean": 0.00014112179530811837,
+          "delta_kl_std": 8.591780536350544e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0001079071302218168,
+          "delta_kl_mean": 5.077663501806529e-05,
+          "delta_kl_std": 2.332269346394064e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 3.418801234028601e-05,
+          "delta_kl_mean": 2.210764093770628e-05,
+          "delta_kl_std": 2.343451653492844e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L22.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 1.9737702310958227e-05,
+          "delta_kl_mean": 2.422513720649487e-05,
+          "delta_kl_std": 4.2311887304666924e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 1.514039547676621e-05,
+          "delta_kl_mean": -7.160828209381616e-08,
+          "delta_kl_std": 2.7368123649580297e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -9.760945190527559e-06,
+          "delta_kl_mean": -7.71224144381907e-06,
+          "delta_kl_std": 1.8907727956138403e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L22.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0005879395168897211,
+          "delta_kl_mean": 0.0006532627405946523,
+          "delta_kl_std": 0.00018262972707251774,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.0003500234113527345,
+          "delta_kl_mean": 0.0002277722046915387,
+          "delta_kl_std": 5.260501413159949e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 0.00011075044074482926,
+          "delta_kl_mean": 6.160899644666597e-05,
+          "delta_kl_std": 2.1764424480104526e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L22.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00012699436698608568,
+          "delta_kl_mean": 4.875053769297954e-05,
+          "delta_kl_std": 5.603977690426236e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 3.212195104634885e-05,
+          "delta_kl_mean": 1.0858220366884418e-06,
+          "delta_kl_std": 2.1957778933391217e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -9.322329583644207e-06,
+          "delta_kl_mean": -6.2367938256814305e-06,
+          "delta_kl_std": 1.4157731994959503e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L22.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 7.289432477156771e-05,
+          "delta_kl_mean": -1.5624993428849855e-05,
+          "delta_kl_std": 9.904888197290361e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 4.453789570232902e-05,
+          "delta_kl_mean": 2.67105115821562e-05,
+          "delta_kl_std": 3.263295715691089e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 5.652827601301813e-06,
+          "delta_kl_mean": 9.024411622883267e-07,
+          "delta_kl_std": 1.6480474834080412e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L23.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": -1.178062789482237e-05,
+          "delta_kl_mean": -2.9649038344825552e-05,
+          "delta_kl_std": 5.377906296959842e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": -1.1759186536820787e-05,
+          "delta_kl_mean": -4.179571675116752e-06,
+          "delta_kl_std": 2.2299880447454233e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 1.6889264506686485e-05,
+          "delta_kl_mean": 4.450627796093336e-06,
+          "delta_kl_std": 1.10374148257054e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L23.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0017452326221782874,
+          "delta_kl_mean": 0.0017428718787688086,
+          "delta_kl_std": 0.00014269660877332409,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00032708978140226497,
+          "delta_kl_mean": 0.00018776394620279195,
+          "delta_kl_std": 4.172791723894322e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 0.00010536376565316308,
+          "delta_kl_mean": 2.8148708743965455e-05,
+          "delta_kl_std": 2.6362939132642735e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L23.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00011191759640868937,
+          "delta_kl_mean": 8.993657181341647e-05,
+          "delta_kl_std": 6.328387783989492e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 2.3844654609028737e-05,
+          "delta_kl_mean": 1.6302327927700857e-05,
+          "delta_kl_std": 3.1056692043247885e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 2.133624877631579e-05,
+          "delta_kl_mean": 6.738048557097385e-06,
+          "delta_kl_std": 1.5602519093948423e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L23.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00018419221932119978,
+          "delta_kl_mean": 0.0001910177536512694,
+          "delta_kl_std": 6.721592566164796e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": -1.5839337137307785e-05,
+          "delta_kl_mean": -3.214692139318927e-05,
+          "delta_kl_std": 3.31623657293898e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 3.967583470793068e-06,
+          "delta_kl_mean": -1.4892770869626127e-06,
+          "delta_kl_std": 1.4622734939227284e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L24.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 3.781696218897734e-05,
+          "delta_kl_mean": 3.500856829666988e-05,
+          "delta_kl_std": 2.4580010403535694e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 6.3042253809278415e-06,
+          "delta_kl_mean": 6.6118887152235184e-06,
+          "delta_kl_std": 2.1036209509072712e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 6.531224106320899e-06,
+          "delta_kl_mean": 5.817167799581144e-07,
+          "delta_kl_std": 1.238772861349578e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L24.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0007272412233921,
+          "delta_kl_mean": 0.0005075561936684354,
+          "delta_kl_std": 0.0001378147052592352,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00027673964626277747,
+          "delta_kl_mean": 0.00010057180392294611,
+          "delta_kl_std": 3.7665686955652274e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 7.612754172944824e-05,
+          "delta_kl_mean": 2.8742397610755414e-05,
+          "delta_kl_std": 2.4568900365614295e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L24.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00015759910889268786,
+          "delta_kl_mean": 0.00013184655190992604,
+          "delta_kl_std": 5.926536877842504e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 4.880775570986068e-05,
+          "delta_kl_mean": 2.7631717744963473e-05,
+          "delta_kl_std": 1.557269954510929e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 4.384524661421585e-06,
+          "delta_kl_mean": -4.928593431850932e-07,
+          "delta_kl_std": 9.53984672777807e-06,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L24.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0001451857278773408,
+          "delta_kl_mean": 0.00016951922487507567,
+          "delta_kl_std": 4.476367181515386e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 6.468647968967817e-05,
+          "delta_kl_mean": 2.2835330582448766e-05,
+          "delta_kl_std": 1.7250248652989057e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -4.710107022104504e-06,
+          "delta_kl_mean": -5.063053014763737e-06,
+          "delta_kl_std": 8.031368409172765e-06,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L25.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 2.520012133049032e-05,
+          "delta_kl_mean": 3.089832211639801e-05,
+          "delta_kl_std": 2.4520954756321104e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 1.9417480289739275e-05,
+          "delta_kl_mean": 1.340218026961173e-05,
+          "delta_kl_std": 1.2607019356544465e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 2.429072807959287e-05,
+          "delta_kl_mean": 9.325072057781938e-06,
+          "delta_kl_std": 9.566314426981042e-06,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L25.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0005939922724301702,
+          "delta_kl_mean": 0.0005058290697233651,
+          "delta_kl_std": 0.00014386227427874913,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00011244267662247759,
+          "delta_kl_mean": 4.595524530388056e-06,
+          "delta_kl_std": 2.4037669747497344e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 7.340052726796664e-05,
+          "delta_kl_mean": 2.256210689466599e-05,
+          "delta_kl_std": 1.602933510205433e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L25.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00011599564948506363,
+          "delta_kl_mean": 0.00014904541266628634,
+          "delta_kl_std": 6.681652582096272e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 3.656870225774572e-05,
+          "delta_kl_mean": 1.1179840339225596e-05,
+          "delta_kl_std": 1.963434931982952e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 1.1947264536148194e-05,
+          "delta_kl_mean": -1.0106716221261784e-07,
+          "delta_kl_std": 8.164029971734116e-06,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L25.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00010498737659624807,
+          "delta_kl_mean": 0.00010346301969228122,
+          "delta_kl_std": 4.6857364119129795e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 4.679879368456319e-05,
+          "delta_kl_mean": 1.5541505890616987e-05,
+          "delta_kl_std": 1.4478327764340623e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 2.218830970024399e-05,
+          "delta_kl_mean": 6.811945487035913e-06,
+          "delta_kl_std": 1.099205118879772e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L26.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 3.976742659612953e-05,
+          "delta_kl_mean": 4.224440245411212e-05,
+          "delta_kl_std": 2.467722457229866e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 1.5440108372892503e-05,
+          "delta_kl_mean": 7.421137534722877e-06,
+          "delta_kl_std": 9.874876652034249e-06,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 8.209476489592915e-06,
+          "delta_kl_mean": 6.015669692850304e-06,
+          "delta_kl_std": 7.09501148978655e-06,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L26.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00042393713286428825,
+          "delta_kl_mean": 0.00038066784178024263,
+          "delta_kl_std": 0.00012405047824481206,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 9.153642029823689e-05,
+          "delta_kl_mean": 3.0206298860261573e-05,
+          "delta_kl_std": 3.1103703513376464e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 3.664491230209732e-05,
+          "delta_kl_mean": 1.2475243582502304e-05,
+          "delta_kl_std": 1.370262649946703e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L26.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00016973748118531,
+          "delta_kl_mean": 0.00012062162151541946,
+          "delta_kl_std": 4.706919612582909e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 5.6859917887716604e-05,
+          "delta_kl_mean": 3.4637468455510535e-05,
+          "delta_kl_std": 1.5598629841937213e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -5.220038450361175e-06,
+          "delta_kl_mean": 4.6944443818330275e-06,
+          "delta_kl_std": 7.37195425209607e-06,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L26.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00013069276819015208,
+          "delta_kl_mean": 4.390513234000528e-05,
+          "delta_kl_std": 6.288795303902473e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 7.901047215317508e-05,
+          "delta_kl_mean": 2.9700235937078458e-05,
+          "delta_kl_std": 1.2990733277609801e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 3.3686004892223564e-05,
+          "delta_kl_mean": 1.4260612628017545e-05,
+          "delta_kl_std": 9.979973129632557e-06,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    },
+    "L27.attn_o": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 1.5375551240523477e-05,
+          "delta_kl_mean": -2.4618521079654347e-06,
+          "delta_kl_std": 2.3588469726946028e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 1.5604647490043144e-05,
+          "delta_kl_mean": 5.419847996084373e-06,
+          "delta_kl_std": 7.898859970739417e-06,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -1.92459494252617e-06,
+          "delta_kl_mean": 4.120954227718375e-06,
+          "delta_kl_std": 3.4849341706949295e-06,
+          "n_samples": 16
+        }
+      },
+      "params": 4194304
+    },
+    "L27.attn_qkv": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 3.543976814517069e-05,
+          "delta_kl_mean": 1.9803043738924673e-05,
+          "delta_kl_std": 4.7207694693187636e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 4.948176013874067e-05,
+          "delta_kl_mean": 5.4746318175180044e-06,
+          "delta_kl_std": 1.5610307056104665e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": -4.1377159857095e-06,
+          "delta_kl_mean": -2.151135431933973e-05,
+          "delta_kl_std": 5.62993341395136e-06,
+          "n_samples": 16
+        }
+      },
+      "params": 8388608
+    },
+    "L27.mlp_down": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.00014185695704128226,
+          "delta_kl_mean": 0.0001416256080471706,
+          "delta_kl_std": 3.901221411608084e-05,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 9.224515040483217e-05,
+          "delta_kl_mean": 4.939465268714429e-05,
+          "delta_kl_std": 1.292021882176134e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 2.7693611435883336e-05,
+          "delta_kl_mean": -6.1899987923369276e-06,
+          "delta_kl_std": 8.704550337749668e-06,
+          "n_samples": 16
+        }
+      },
+      "params": 12582912
+    },
+    "L27.mlp_gate_up": {
+      "by_bits": {
+        "5": {
+          "delta_ear_mean": 0.0005159221902737154,
+          "delta_kl_mean": 0.001366618701155759,
+          "delta_kl_std": 0.00010950380887411425,
+          "n_samples": 16
+        },
+        "6": {
+          "delta_ear_mean": 0.00016386184990699326,
+          "delta_kl_mean": 0.00010812373475452934,
+          "delta_kl_std": 2.6475682775395592e-05,
+          "n_samples": 16
+        },
+        "7": {
+          "delta_ear_mean": 0.00013806137055129286,
+          "delta_kl_mean": 0.0003182854151074662,
+          "delta_kl_std": 1.1460395571524362e-05,
+          "n_samples": 16
+        }
+      },
+      "params": 25165824
+    }
+  },
+  "metric_note": "truncated over teacher top-K; ranking signal only, final candidates use full-vocabulary gate metrics",
+  "n_groups": 112,
+  "n_sequences": 8,
+  "permutations": 16,
+  "seed": 20260726,
+  "seq_len": 1024,
+  "split": "allocation_calib",
+  "topk": 64
+}

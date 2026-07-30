@@ -1,0 +1,4 @@
+[supervisor 20:56:54] === 6h self-distillation run start; budget 21600s ===
+[supervisor 20:56:54] launching teacher_selfdistill (21600s left, fails=0)
+[supervisor 02:57:01] time budget reached -> SIGTERM 1034727
+[supervisor 02:57:43] === DONE: clean stop after 21600s ===

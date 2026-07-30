@@ -1,0 +1,1246 @@
+{
+  "bits": [
+    4
+  ],
+  "groups": {
+    "L00.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.000282708761106254,
+          "delta_kl_mean": -0.00011149463737424037,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L00.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0006416667422027844,
+          "delta_kl_mean": 0.0008678371054868794,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L00.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00010166811139400433,
+          "delta_kl_mean": 0.0012301699848482617,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L00.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00012762370666297151,
+          "delta_kl_mean": -0.00017327894276972233,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L01.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": -0.00023843069220963464,
+          "delta_kl_mean": -0.00033265855991379545,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L01.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00048669350106478326,
+          "delta_kl_mean": 0.0005539939295214798,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L01.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0002446847830857024,
+          "delta_kl_mean": 0.0009727608476199912,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L01.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": -1.9470423561873673e-05,
+          "delta_kl_mean": 0.00034661472396962933,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L02.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 7.334207405274018e-05,
+          "delta_kl_mean": -3.1702915633312e-05,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L02.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0012064804725665512,
+          "delta_kl_mean": 0.0011775356184638413,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L02.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0026182129025517087,
+          "delta_kl_mean": 0.011778426624590665,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L02.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00044067859882601645,
+          "delta_kl_mean": 0.0019673187673295844,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L03.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": -1.971641283349257e-05,
+          "delta_kl_mean": 0.00017836924349323713,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L03.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": -0.000871785978718842,
+          "delta_kl_mean": -0.0020511535883066395,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L03.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0009908224235352092,
+          "delta_kl_mean": 0.000506028467466264,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L03.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.004712148125019078,
+          "delta_kl_mean": 0.0019953660284768217,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L04.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": -4.878787221007652e-05,
+          "delta_kl_mean": 0.0008524310955723979,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L04.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.000360955712151112,
+          "delta_kl_mean": -0.0012587886003383314,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L04.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0001074973117100031,
+          "delta_kl_mean": -0.0010397193137179628,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L04.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0005365100556836699,
+          "delta_kl_mean": 0.0015564654359132846,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L05.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00011374394836571877,
+          "delta_kl_mean": 5.565320915516814e-05,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L05.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.002719023778605112,
+          "delta_kl_mean": 0.006898997408853358,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L05.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0016360150119649752,
+          "delta_kl_mean": 0.001214241946564689,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L05.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0007255490838344869,
+          "delta_kl_mean": 0.0008109068952074985,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L06.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00011381849056935067,
+          "delta_kl_mean": -2.928483643413471e-05,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L06.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.005037614294069792,
+          "delta_kl_mean": 0.009800520534916049,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L06.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": -6.828065843289544e-06,
+          "delta_kl_mean": 0.0010967003058734992,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L06.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.001715350279181349,
+          "delta_kl_mean": 0.0015233181486143735,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L07.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00011096352417405697,
+          "delta_kl_mean": -6.185884759898896e-05,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L07.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0018980606742526884,
+          "delta_kl_mean": 0.0034926292892776545,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L07.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0014135810766326973,
+          "delta_kl_mean": 0.0008690391567548897,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L07.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0005571060665188199,
+          "delta_kl_mean": 0.0009240531082786857,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L08.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0004713527155784103,
+          "delta_kl_mean": 0.0006111552206317997,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L08.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0058947676382358205,
+          "delta_kl_mean": 0.003880878512778979,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L08.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0001724161167638849,
+          "delta_kl_mean": 0.00018555464602472427,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L08.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0003167820023395329,
+          "delta_kl_mean": 0.0012517033638928532,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L09.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00038953519298445816,
+          "delta_kl_mean": 0.0012446889425407198,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L09.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0074123425430125955,
+          "delta_kl_mean": 0.009147847170473365,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L09.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0005442698990709705,
+          "delta_kl_mean": 0.0007564850300768866,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L09.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0001519617361153136,
+          "delta_kl_mean": 0.0009537796072687232,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L10.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0008725388549745139,
+          "delta_kl_mean": 0.00048047711806117974,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L10.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0015256031000968617,
+          "delta_kl_mean": 0.0049212818676865056,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L10.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0009635847023655719,
+          "delta_kl_mean": 0.0006506747016105409,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L10.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0010099872240626473,
+          "delta_kl_mean": 0.0019583820889039205,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L11.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0003791887351345391,
+          "delta_kl_mean": 0.0004305855844681239,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L11.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.009160223039814452,
+          "delta_kl_mean": 0.01631305202601535,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L11.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": -2.7207904288339968e-05,
+          "delta_kl_mean": -0.0002743749427515929,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L11.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0005387910471116308,
+          "delta_kl_mean": 0.001547566960366925,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L12.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0003906086007152698,
+          "delta_kl_mean": 0.0005335712293094708,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L12.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0037818614249701676,
+          "delta_kl_mean": 0.008421655160133351,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L12.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0005193355319904613,
+          "delta_kl_mean": 0.0004072608630949562,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L12.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0007636252413975031,
+          "delta_kl_mean": 0.002487195662073116,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L13.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0003370574816996541,
+          "delta_kl_mean": 0.0010232147380789813,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L13.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.007448256976673173,
+          "delta_kl_mean": 0.006523359444995129,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L13.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0002848928476695267,
+          "delta_kl_mean": 0.0011213868201273985,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L13.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": -0.0003461963558523129,
+          "delta_kl_mean": 0.0004393209989442537,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L14.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0006874729262716928,
+          "delta_kl_mean": 8.64922796509353e-05,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L14.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.005924509977444203,
+          "delta_kl_mean": 0.024318590709274446,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L14.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.000309499229054766,
+          "delta_kl_mean": 0.0006226007100949837,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L14.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.000583225654635644,
+          "delta_kl_mean": 0.0005758413175984689,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L15.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00022290355121434846,
+          "delta_kl_mean": 0.0010550610309818798,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L15.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.005108056676405237,
+          "delta_kl_mean": 0.008423885835573977,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L15.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0002976470186935032,
+          "delta_kl_mean": 0.0010527185422359586,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L15.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0006319613473031449,
+          "delta_kl_mean": 0.0009171365235687012,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L16.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00018344090866584395,
+          "delta_kl_mean": 0.0002623512853222598,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L16.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0035983981536432674,
+          "delta_kl_mean": 0.005846166121534546,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L16.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00018740655389370975,
+          "delta_kl_mean": 0.0019495507013407576,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L16.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.004439890180847672,
+          "delta_kl_mean": 0.001205000205626998,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L17.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00019661997024988942,
+          "delta_kl_mean": 0.000404168759314788,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L17.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.004414188029070787,
+          "delta_kl_mean": 0.004837015633706528,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L17.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0006362997035486151,
+          "delta_kl_mean": 0.001390315523133595,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L17.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0004016632094986372,
+          "delta_kl_mean": 0.00045645685386937196,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L18.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": -7.400549966407599e-05,
+          "delta_kl_mean": 0.00024403719769261478,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L18.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0017537618766602092,
+          "delta_kl_mean": 0.003964262469896868,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L18.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": -4.253378133400876e-05,
+          "delta_kl_mean": -0.00047938091089858026,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L18.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00015390728762743056,
+          "delta_kl_mean": -6.249618343917573e-05,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L19.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": -3.27389357901442e-05,
+          "delta_kl_mean": 7.174687089718523e-05,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L19.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0019244187974207794,
+          "delta_kl_mean": 0.0033962406294486824,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L19.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00043622097505491286,
+          "delta_kl_mean": 0.0007470601002181193,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L19.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0006668470985550234,
+          "delta_kl_mean": 0.0016141005359047722,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L20.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 3.929864970075858e-05,
+          "delta_kl_mean": 0.00017603700430030012,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L20.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0030505353203621466,
+          "delta_kl_mean": 0.01252609890265527,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L20.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00014569273679843064,
+          "delta_kl_mean": 0.0002718861649312343,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L20.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0006795043647144228,
+          "delta_kl_mean": 0.0006094621808341374,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L21.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": -5.8731802160871815e-05,
+          "delta_kl_mean": -0.0001947312571679849,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L21.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0044198308738779835,
+          "delta_kl_mean": 0.006945808515003621,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L21.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0007561113872817105,
+          "delta_kl_mean": 0.0007099269015298712,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L21.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0005192162644647169,
+          "delta_kl_mean": 0.0012870792301329093,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L22.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00016572222688693294,
+          "delta_kl_mean": 0.00014695899336292575,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L22.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0009401411793554804,
+          "delta_kl_mean": 0.004648407086780965,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L22.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00010592447121549053,
+          "delta_kl_mean": 0.0001873077854739752,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L22.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0004153864291684961,
+          "delta_kl_mean": 0.0008208363826063964,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L23.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": -1.1710580174462137e-05,
+          "delta_kl_mean": -1.8672821984144772e-05,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L23.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0015006538245756484,
+          "delta_kl_mean": 0.005277984947126335,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L23.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0002489038718055392,
+          "delta_kl_mean": 0.0009563317459620746,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L23.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00046316052741057767,
+          "delta_kl_mean": 0.0009674143080718317,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L24.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": -9.660669577415959e-06,
+          "delta_kl_mean": 0.00021456880108228216,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L24.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0010031367955583015,
+          "delta_kl_mean": 0.0027219644685343714,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L24.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0003384812377870139,
+          "delta_kl_mean": 0.0007695588007984172,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L24.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0005161004003572112,
+          "delta_kl_mean": 0.00032040917937442223,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L25.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 9.696449835117082e-05,
+          "delta_kl_mean": -8.773617355434249e-06,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L25.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0015191701079323439,
+          "delta_kl_mean": 0.003678503069111244,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L25.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0004558404830239393,
+          "delta_kl_mean": 0.0003247685006145841,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L25.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0001451038533906157,
+          "delta_kl_mean": 0.0014101251137215998,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L26.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": -6.412865769644949e-05,
+          "delta_kl_mean": -1.0781132074234867e-05,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L26.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0008293565564697625,
+          "delta_kl_mean": 0.0016440273670667999,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L26.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 7.642812127883758e-05,
+          "delta_kl_mean": 0.00031913660419355394,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L26.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.0005838741718062757,
+          "delta_kl_mean": 0.0011904781250238472,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    },
+    "L27.attn_o": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.00012580487689684006,
+          "delta_kl_mean": 0.00022588244402298174,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 4194304
+    },
+    "L27.attn_qkv": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 7.492982298795692e-05,
+          "delta_kl_mean": 0.00034036063309350606,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 8388608
+    },
+    "L27.mlp_down": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.000705377963559406,
+          "delta_kl_mean": 0.001459170156533851,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 12582912
+    },
+    "L27.mlp_gate_up": {
+      "by_bits": {
+        "4": {
+          "delta_ear_mean": 0.004119604694942325,
+          "delta_kl_mean": 0.002311352467501984,
+          "delta_kl_std": 0.0,
+          "n_samples": 1
+        }
+      },
+      "params": 25165824
+    }
+  },
+  "metric_note": "truncated over teacher top-K; ranking signal only, final candidates use full-vocabulary gate metrics",
+  "n_groups": 112,
+  "n_sequences": 2,
+  "permutations": 1,
+  "seed": 20260726,
+  "split": "allocation_calib",
+  "topk": 64
+}
