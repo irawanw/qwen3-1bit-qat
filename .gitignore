@@ -46,3 +46,16 @@ artifacts/*/logs/
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+
+# process bookkeeping and raw run output from earlier work in this directory
+*.pid
+*.out
+*_transcript*.txt
+teacher_gsm8k_think*.txt
+transcript_step*.txt
+smoke_out.jsonl
+smoke_progress.txt
+smoke_prompts.jsonl
+trend_v6.tsv
+eval_track*_log.jsonl
+_oldruns/
