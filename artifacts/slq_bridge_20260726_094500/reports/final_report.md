@@ -154,3 +154,28 @@ rounding — see `FINAL-PLAN.md`. Carry forward from this work:
 - The gradual transition is the tanh schedule itself (`t(0)=0` is exactly the identity —
   phase 0 *is* the FP16 model), not an intermediate low-bit checkpoint.
 
+
+---
+
+## Artifact retention (2026-07-30)
+
+The PTQ phase is closed and its candidate model weights were pruned to reclaim disk. All
+measurements survive: every number in this report traces to rows in
+`metrics_distribution.jsonl`, `metrics_task.jsonl` and `quantization.jsonl`, which are
+tracked in git along with `splits.jsonl` (every source document by byte offset).
+
+**Retained** — the two bridge-pass models, kept because this report names W8 as the
+labelled ablation arm for the 1-bit line:
+
+| model | size |
+|---|---:|
+| `w8_g128_asym_actorder` | 1.4 GB |
+| `w8_g128_asym_actorder__emb8` | 304 MB |
+
+**Deleted** — 26 ladder rungs and mixed-allocation candidates (~20 GB): the W2-W7 uniform
+ladder, damping variants, the embedding sweeps at 4/5/6 bits, and the mixed_b* /
+seqmixed_b6 allocations. They are reproducible from `quantize_gptq.py` plus the recorded
+per-candidate configs; regenerating one costs GPU time, not information.
+
+Note the 1-bit line does **not** initialise from these weights (see "Next stage: 1-bit"),
+so none of them are on the critical path.
