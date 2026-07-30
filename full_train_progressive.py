@@ -192,6 +192,10 @@ def main():
                          "Binary QAT trains all 1.72B params with FP32 latents, which does "
                          "not fit one 24GB card.")
     ap.add_argument("--dev2", default="cuda:1")
+    ap.add_argument("--paged-optimizer", action="store_true",
+                    help="keep AdamW8bit state in CPU memory (PagedAdamW8bit). Frees "
+                         "~3.2 GB of VRAM, which is what lets full binary QAT run on ONE "
+                         "24 GB card without freezing the embedding.")
     ap.add_argument("--binary-layers", default="all",
                     help="binary: 'all', or a comma list of decoder-layer indices to "
                          "binarize (diagnostic / curriculum knob)")
@@ -282,9 +286,18 @@ def main():
     model.train()
     model.config.use_cache = False
 
-    from bitsandbytes.optim import AdamW8bit
+    # Paged optimizer state lives in CPU memory and is faulted in per step. Binary QAT
+    # keeps all 1.72B params trainable with FP32 latents: 6.41 GB latents + 6.41 GB grads
+    # + 3.20 GB AdamW8bit state = 16.02 GB, and the measured peak with activations was
+    # 22.3 GB -- which OOM'd a 24 GB card on a 1.16 GB allocation. Paging the 3.20 GB of
+    # optimizer state off-GPU covers that shortfall without freezing the embedding, so the
+    # model stays end-to-end 1.125 bpw on a single card.
+    from bitsandbytes.optim import AdamW8bit, PagedAdamW8bit
     params = [p for p in model.parameters() if p.requires_grad]
-    opt = AdamW8bit(params, lr=args.lr, weight_decay=args.weight_decay, betas=(0.9, 0.95))
+    OptCls = PagedAdamW8bit if args.paged_optimizer else AdamW8bit
+    opt = OptCls(params, lr=args.lr, weight_decay=args.weight_decay, betas=(0.9, 0.95))
+    print(f"[full] optimizer {OptCls.__name__} over {sum(p.numel() for p in params)/1e6:.1f}M "
+          f"trainable params", flush=True)
 
     # the cache set gathers per shard; nothing is concatenated in memory
 

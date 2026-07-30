@@ -1,0 +1,57 @@
+{
+  "benchmarks_checked": {
+    "arc_challenge_test": 1172,
+    "gsm8k_test": 1319,
+    "humaneval": 164,
+    "humaneval_plus": 164,
+    "ifeval": 541,
+    "mmlu_pro_test": 12032
+  },
+  "examples": [],
+  "field": "q",
+  "guard_selftest": [
+    {
+      "case": "gsm8k_test_verbatim",
+      "expected_flag": true,
+      "flagged_as": "exact_match",
+      "pass": true
+    },
+    {
+      "case": "gsm8k_test_recased_padded",
+      "expected_flag": true,
+      "flagged_as": "13gram_overlap",
+      "pass": true
+    },
+    {
+      "case": "gsm8k_test_embedded_in_chat",
+      "expected_flag": true,
+      "flagged_as": "13gram_overlap",
+      "pass": true
+    },
+    {
+      "case": "humaneval_verbatim",
+      "expected_flag": true,
+      "flagged_as": "exact_match",
+      "pass": true
+    },
+    {
+      "case": "clean_negative_control",
+      "expected_flag": false,
+      "flagged_as": null,
+      "pass": true
+    },
+    {
+      "case": "arc_challenge_test_verbatim",
+      "expected_flag": true,
+      "flagged_as": "exact_match",
+      "pass": true
+    }
+  ],
+  "hit_rate": 0.0,
+  "hits_by_category": {},
+  "prompts_file": "prompts_v6_mcq.jsonl",
+  "reasons": {},
+  "rows_checked": 20000,
+  "total_hits": 0,
+  "verdict": "CLEAN"
+}

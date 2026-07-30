@@ -3973,3 +3973,4 @@
 {"elapsed_min": 7.1, "iso": "2026-07-29T17:30:58", "label": "pilot1bit_20M", "msg": "arc done", "phase": "eval_task", "score": 0.0633, "seed": 43, "ts": 1785321058.9728115, "unparsed": 0.7667}
 {"iso": "2026-07-29T17:30:58", "label": "pilot1bit_20M", "mean_scores": {"arc_challenge": 0.06333333333333334, "gsm8k": 0.008}, "msg": "done", "phase": "eval_task", "runtime_min": 7.1, "ts": 1785321058.9859118}
 {"hits": 5, "iso": "2026-07-30T08:19:29", "msg": "done", "phase": "audit_prompts", "prompts": "prompts_v6.jsonl", "rows": 60000, "ts": 1785374369.8945816, "verdict": "HITS FOUND -- drop them before generating"}
+{"hits": 0, "iso": "2026-07-30T09:49:56", "msg": "done", "phase": "audit_prompts", "prompts": "prompts_v6_mcq.jsonl", "rows": 20000, "ts": 1785379796.2855916, "verdict": "CLEAN"}
