@@ -1,0 +1,75 @@
+{
+  "baseline_to_beat": {
+    "pilot_20M": {
+      "arc_c": 0.063,
+      "ear": 0.27181,
+      "general_damage_repaired": 0.39,
+      "gsm8k": 0.008,
+      "kl": 4.344
+    }
+  },
+  "budget_tokens": 40000000,
+  "caches": [
+    {
+      "dir": "teacher_cache_v6_npy",
+      "ids_sha256_64mb": "ccfd66bb868acc31",
+      "len": 576,
+      "n_seqs": 235008,
+      "real_tokens": 63593371,
+      "topk": 50
+    },
+    {
+      "dir": "teacher_cache_v6b_npy",
+      "ids_sha256_64mb": "f77b06ca3282b450",
+      "len": 576,
+      "n_seqs": 50985,
+      "real_tokens": 14373663,
+      "topk": 50
+    }
+  ],
+  "checkpoint": "ckpt/binary_40M.ckpt",
+  "command": "python3 full_train_progressive.py --quant binary --cache teacher_cache_v6_npy teacher_cache_v6b_npy --exclude-idx artifacts/slq_bridge_20260726_094500/splits/train_exclude_idx.npy --ramp logt --phases 20 --hard-frac 0.15 --progressive-tokens 40000000 --grad-checkpointing --paged-optimizer --dev cuda:0 --ckpt /home/green-gpu/bonsai-pilot/ckpt/binary_40M.ckpt --no-resume --max-steps 18500 --bs 8 --max-train-len 384 --lr 1e-5 --min-lr 5e-6 --warmup-steps 300 --sched-start 0 --sched-total 18500 --log-every 50 --save-every 500 --snapshot-every 6000 --gen-every 1000000",
+  "corpora": [
+    {
+      "by_category": {
+        "academic": 16423,
+        "academic_mcq": 7941,
+        "general": 10000,
+        "science": 11442,
+        "science_mcq": 5179
+      },
+      "file": "corpus_v6_all.jsonl",
+      "records": 50985,
+      "sha256_64mb": "8bcf5ee353283fb2"
+    }
+  ],
+  "eval_split_exclusion": {
+    "excluded_rows": 18120,
+    "file": "artifacts/slq_bridge_20260726_094500/splits/train_exclude_idx.npy",
+    "note": "eval splits were drawn FROM corpus_v5; excluded so the covered domains cannot score on memorisation"
+  },
+  "git_commit": "795bb8953174d50c0a71725203032df0b4f203f4",
+  "git_dirty": false,
+  "hypothesis": "corpus v6 adds the science/academic/general coverage the pilot lacked; expect `general` damage-repair to rise from 39% toward the 62-78% the covered domains reached, and ARC-C unparseable rate (76.7%) to fall.",
+  "log": "logs/binary_40M.log",
+  "max_steps": 18500,
+  "optim": {
+    "bs": 8,
+    "grad_checkpointing": true,
+    "lr": 1e-05,
+    "max_train_len": 384,
+    "min_lr": 5e-06,
+    "paged_optimizer": true,
+    "rationale": "lr from the hold-phase-0 probe (2e-4 destroys this model); grad checkpointing makes one 24GB card match the two-GPU pipeline at ~1091 tok/s",
+    "warmup": 300
+  },
+  "pid": 385074,
+  "run_label": "binary_40M",
+  "schedule": {
+    "hard_frac": 0.15,
+    "phases": 20,
+    "ramp": "logt",
+    "rationale": "geometric in temperature: 37.6% of the run below the measured death threshold t=0.15 vs 2.1% for phase-linear (reports/stage_c_pacing.md)"
+  },
+  "started_iso": "2026-07-30T13:52:13"
+}

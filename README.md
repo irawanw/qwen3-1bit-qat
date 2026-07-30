@@ -3,10 +3,23 @@
 Training **Qwen3-1.7B** down to **`Q1_0_g128` — 1.125 bits per weight, end to end, ~242 MB**,
 and measuring honestly what that costs.
 
-The target is the shipped reference [`prism-ml/Bonsai-1.7B-gguf`](https://huggingface.co/prism-ml/Bonsai-1.7B-gguf)
-(Q1_0_g128, ~248 MB). **The reference scores GSM8K 66.3 where this project's BF16 baseline
-scores 80.46** — so a *working* 1-bit model of this size already costs ~14 points on GSM8K.
-That is the bar, not parity with full precision.
+The target is PrismML's shipped **1-bit Bonsai 1.7B** (`Q1_0_g128`, 0.24 GB). Read from
+[its whitepaper](artifacts/slq_bridge_20260726_094500/reports/reference_model_facts.md)
+rather than assumed:
+
+| | size | avg score (6 benchmarks) |
+|---|---:|---:|
+| Qwen3 1.7B (FP16) | 3.44 GB | **66.57** |
+| 1-bit Bonsai 1.7B | **0.24 GB** | **49.60** |
+
+**The bar is ~74.5% retention, not near-lossless.** A working 1-bit model of this size gives
+up a quarter of its average benchmark capability for 14x compression; the reference's own
+selling point is intelligence *per gigabyte*, not parity. Its GSM8K of 66.3 is its strongest
+single result (MATH-500 34.4, IFBench 13.8), so quoting GSM8K alone overstates it.
+
+**The method is not disclosed** — the whitepaper credits *"proprietary Caltech intellectual
+property"* and gives no recipe, budget or data description. What follows is therefore an
+independent reconstruction from public research, not a reproduction of theirs.
 
 Status: **the quantization method works and is verified; the trained model is not there yet.**
 A 20M-token pilot produced a real 1-bit model that is 107x better than cold conversion and

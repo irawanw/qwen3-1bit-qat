@@ -3976,3 +3976,4 @@
 {"hits": 0, "iso": "2026-07-30T09:49:56", "msg": "done", "phase": "audit_prompts", "prompts": "prompts_v6_mcq.jsonl", "rows": 20000, "ts": 1785379796.2855916, "verdict": "CLEAN"}
 {"hits": 0, "iso": "2026-07-30T12:14:06", "msg": "done", "phase": "audit_prompts", "prompts": "corpus_v6.jsonl", "rows": 37865, "ts": 1785388446.435445, "verdict": "CLEAN"}
 {"hits": 0, "iso": "2026-07-30T12:14:09", "msg": "done", "phase": "audit_prompts", "prompts": "corpus_v6_mcq.jsonl", "rows": 13120, "ts": 1785388449.6305466, "verdict": "CLEAN"}
+{"budget_tokens": 40000000, "caches": ["teacher_cache_v6_npy", "teacher_cache_v6b_npy"], "corpus_tokens": 77967034, "iso": "2026-07-30T13:53:42", "label": "binary_40M", "max_steps": 18500, "msg": "started", "phase": "train_binary", "pid": 385074, "total_seqs": 285993, "ts": 1785394422.726949}
