@@ -192,6 +192,10 @@ def main():
                          "Binary QAT trains all 1.72B params with FP32 latents, which does "
                          "not fit one 24GB card.")
     ap.add_argument("--dev2", default="cuda:1")
+    ap.add_argument("--grad-checkpointing", action="store_true",
+                    help="recompute decoder-block activations in backward. Trades ~30%% "
+                         "compute for a large activation saving, which is what limits "
+                         "batch size on a single card.")
     ap.add_argument("--paged-optimizer", action="store_true",
                     help="keep AdamW8bit state in CPU memory (PagedAdamW8bit). Frees "
                          "~3.2 GB of VRAM, which is what lets full binary QAT run on ONE "
@@ -285,6 +289,10 @@ def main():
             model = model.to(args.dev)
     model.train()
     model.config.use_cache = False
+    if args.grad_checkpointing:
+        model.gradient_checkpointing_enable()
+        model.config.use_cache = False
+        print("[full] gradient checkpointing ON", flush=True)
 
     # Paged optimizer state lives in CPU memory and is faulted in per step. Binary QAT
     # keeps all 1.72B params trainable with FP32 latents: 6.41 GB latents + 6.41 GB grads

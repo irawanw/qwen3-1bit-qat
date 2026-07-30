@@ -20,7 +20,7 @@ import torch
 import torch.nn.functional as F
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-MODEL = "/home/green-gpu/bonsai-reveng/models/qwen3-orig"
+MODEL = os.environ.get("BQT_MODEL", "/home/green-gpu/bonsai-pilot/models/qwen3-orig")
 
 
 class HiddenWriter:
@@ -140,13 +140,25 @@ def main():
             done = b + len(chunk)
             print(f"[cache {done}/{N}] {done/max(dt,1e-9):.0f} seq/s | eta {dt/max(done,1)*(N-done):.0f}s", flush=True)
 
-    np.savez(args.out, ids=all_ids, att=all_att, idx=all_idx, val=all_val,
-             meta=np.array([N, L, K], dtype=np.int64))
+    meta = np.array([N, L, K], dtype=np.int64)
+    if args.out.endswith(".npz"):
+        np.savez(args.out, ids=all_ids, att=all_att, idx=all_idx, val=all_val, meta=meta)
+    else:
+        # directory of .npy files: the trainer memory-maps these, and writing them directly
+        # avoids materialising a second full copy during an npz extract step
+        os.makedirs(args.out, exist_ok=True)
+        for name, arr in (("ids", all_ids), ("att", all_att), ("idx", all_idx),
+                          ("val", all_val), ("meta", meta)):
+            np.save(os.path.join(args.out, name + ".npy"), arr)
     if hwriter is not None:
         hwriter.close()
     dt = time.time() - t0
     print(f"[cache DONE] {N} seqs in {dt:.0f}s -> {args.out}", flush=True)
-    print(f"[cache] file size {os.path.getsize(args.out)/1e6:.0f} MB")
+    if os.path.isdir(args.out):
+        tot = sum(os.path.getsize(os.path.join(args.out, f)) for f in os.listdir(args.out))
+        print(f"[cache] dir size {tot/1e9:.2f} GB (memory-mappable .npy)")
+    else:
+        print(f"[cache] file size {os.path.getsize(args.out)/1e6:.0f} MB")
 
 
 if __name__ == "__main__":

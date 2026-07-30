@@ -12,19 +12,19 @@ export CUDA_VISIBLE_DEVICES=3
 say() { echo "[$(date +%H:%M:%S)] $*"; }
 
 say "PASS 1/2: open-ended (22,581 prompts)"
-python3 teacher_selfdistill.py --prompts prompts_v6_open_remaining.jsonl \
+python3 data/teacher_selfdistill.py --prompts prompts_v6_open_remaining.jsonl \
   --out corpus_v6.jsonl --progress selfdistill_v6_open_progress.txt \
   --bs 96 --max-new 320 --budget-sec 14400 >> logs/selfdistill_v6.log 2>&1
 say "  corpus_v6.jsonl now $(wc -l < corpus_v6.jsonl) records"
 
 say "PASS 2/2: MCQ authoring (20,000 prompts)"
-python3 teacher_selfdistill.py --prompts prompts_v6_mcq.jsonl \
+python3 data/teacher_selfdistill.py --prompts prompts_v6_mcq.jsonl \
   --out corpus_v6_mcq_raw.jsonl --progress selfdistill_v6_mcq_progress.txt \
   --bs 96 --max-new 400 --budget-sec 14400 >> logs/selfdistill_v6_mcq.log 2>&1
 say "  raw MCQ $(wc -l < corpus_v6_mcq_raw.jsonl) records"
 
 say "reformat + balance"
-python3 reformat_mcq.py --raw corpus_v6_mcq_raw.jsonl --out corpus_v6_mcq.jsonl --balance
+python3 data/reformat_mcq.py --raw corpus_v6_mcq_raw.jsonl --out corpus_v6_mcq.jsonl --balance
 
 say "contamination audit of the GENERATED text (both halves)"
 python3 -m slq_bridge.audit_prompts --run artifacts/slq_bridge_20260726_094500 \
