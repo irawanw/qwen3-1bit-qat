@@ -50,6 +50,55 @@ def load_cache(path):
     return z["ids"], z["att"], z["idx"], z["val"], z["meta"]
 
 
+class CacheSet:
+    """One or more teacher caches addressed by a single global sequence index.
+
+    Corpus v6 (science/academic/general, added after the 20M pilot showed training only
+    repairs covered domains) is cached separately rather than by rebuilding the 39 GB
+    v5 cache. The shards stay memory-mapped and are never concatenated -- materialising
+    them would cost 50+ GB of RAM -- so a batch gathers per shard and stitches the small
+    per-batch slices together.
+    """
+
+    def __init__(self, paths):
+        self.shards, self.sizes, names = [], [], []
+        L = K = None
+        for p in paths:
+            ids, att, idx, val, meta = load_cache(p)
+            n, l, k = (int(x) for x in meta)
+            if L is None:
+                L, K = l, k
+            elif (l, k) != (L, K):
+                raise SystemExit(f"cache {p} has (len,topk)=({l},{k}) but the first has "
+                                 f"({L},{K}); rebuild it with matching --max-len/--topk")
+            self.shards.append((ids, att, idx, val))
+            self.sizes.append(n)
+            names.append(f"{os.path.basename(p.rstrip('/'))}:{n:,}")
+        self.L, self.K = L, K
+        self.offsets = np.cumsum([0] + self.sizes)
+        self.N = int(self.offsets[-1])
+        self.tokens = sum(int(a.sum()) for _, a, _, _ in self.shards)
+        print(f"[full] cache set: {' + '.join(names)} = {self.N:,} seqs, len {L}, top-{K} "
+              f"| {self.tokens:,} real tok/epoch", flush=True)
+
+    def gather(self, sel):
+        """sel: global indices -> (ids, att, idx, val) numpy arrays for those rows."""
+        sel = np.asarray(sel)
+        shard_of = np.searchsorted(self.offsets, sel, side="right") - 1
+        out = [None] * len(sel)
+        for s in np.unique(shard_of):
+            m = np.flatnonzero(shard_of == s)               # positions in the request
+            local = sel[m] - self.offsets[s]
+            order = np.argsort(local)                       # read ascending for mmap locality
+            ids, att, idx, val = self.shards[s]
+            take = local[order]
+            got = (ids[take], att[take], idx[take], val[take])
+            # row j of `got` is local[order[j]], which the caller asked for at m[order[j]]
+            for j, o in enumerate(order):
+                out[m[o]] = tuple(g[j] for g in got)
+        return tuple(np.stack([o[c] for o in out]) for c in range(4))
+
+
 SYS = "You are a helpful, precise assistant."
 
 
@@ -83,7 +132,10 @@ def quick_sample(model, tok, dev, prompt, max_new=48, tools=None):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default=MODEL)
-    ap.add_argument("--cache", default="/home/green-gpu/bonsai-pilot/teacher_cache_v6.npz")
+    ap.add_argument("--cache", nargs="+",
+                    default=["/home/green-gpu/bonsai-pilot/teacher_cache_v6.npz"],
+                    help="one or more teacher caches; they are addressed as a single "
+                         "index space and must share --max-len/--topk")
     ap.add_argument("--ckpt", default="/home/green-gpu/bonsai-pilot/progressive_train.ckpt")
     ap.add_argument("--resume", action="store_true", default=True)
     ap.add_argument("--no-resume", dest="resume", action="store_false")
@@ -165,10 +217,9 @@ def main():
 
     tok = AutoTokenizer.from_pretrained(args.model)
 
-    ids_np, att_np, idx_np, val_np, meta_np = load_cache(args.cache)
-    N, L, K = [int(x) for x in meta_np]
-    tok_per_epoch = int(att_np.sum())
-    print(f"[full] cache {N} seqs, len {L}, top-{K} | {tok_per_epoch} real tok/epoch", flush=True)
+    cache = CacheSet(args.cache if isinstance(args.cache, list) else [args.cache])
+    N, L, K = cache.N, cache.L, cache.K
+    tok_per_epoch = cache.tokens
 
     # ---- optional teacher hidden-state cache (per-layer feature distillation) ----
     # Ragged int8 memmaps written by cache_teacher.py --hidden-layers. Indexed by the
@@ -235,13 +286,7 @@ def main():
     params = [p for p in model.parameters() if p.requires_grad]
     opt = AdamW8bit(params, lr=args.lr, weight_decay=args.weight_decay, betas=(0.9, 0.95))
 
-    ids_t = torch.from_numpy(ids_np).long()
-    att_t = torch.from_numpy(att_np).bool()
-    # keep idx (int32) and val (float16) in their NATIVE dtype -- up-converting the whole
-    # cache to int64/float32 here doubles/quadruples RAM (OK at 80k, OOM-kills at 235k).
-    # We cast only the tiny trimmed per-batch slice inside next_batch() instead.
-    idx_t = torch.from_numpy(idx_np)
-    val_t = torch.from_numpy(val_np)
+    # the cache set gathers per shard; nothing is concatenated in memory
 
     start_step, tok_count, losses = 0, 0, []
     rng = np.random.default_rng(0)
@@ -308,7 +353,13 @@ def main():
         if ptr + args.bs > P:
             order = pool[rng.permutation(P)]; ptr = 0
         sel = order[ptr:ptr + args.bs]; ptr += args.bs
-        b_ids, b_att, b_idx, b_val = ids_t[sel], att_t[sel], idx_t[sel], val_t[sel]
+        n_ids, n_att, n_idx, n_val = cache.gather(sel)
+        # keep idx (int32) and val (float16) native until the trimmed slice below --
+        # up-converting the whole cache would double/quadruple RAM
+        b_ids = torch.from_numpy(n_ids.astype(np.int64))
+        b_att = torch.from_numpy(n_att.astype(bool))
+        b_idx = torch.from_numpy(n_idx)
+        b_val = torch.from_numpy(n_val)
         # trim to this batch's real max length -- cache pads every seq to the
         # global L (576), but most examples are far shorter (mean ~280); training
         # at the fixed 576 for every step wastes memory/compute on pure padding.
